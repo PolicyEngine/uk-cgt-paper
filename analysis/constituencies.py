@@ -27,7 +27,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from uk_cgt_paper.geography import (  # noqa: E402
+from uk_cgt_paper.geography import (
     aggregate_original_households,
     allocate_donors,
     reconcile_to_national,
