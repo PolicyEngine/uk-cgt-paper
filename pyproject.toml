@@ -36,3 +36,6 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 88
+
+[tool.ruff.lint.per-file-ignores]
+"analysis/*.py" = ["E402"]

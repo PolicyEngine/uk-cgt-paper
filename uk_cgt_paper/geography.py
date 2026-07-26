@@ -13,6 +13,32 @@ import numpy as np
 import pandas as pd
 
 
+def weighted_isotonic(values: np.ndarray, weights: np.ndarray) -> np.ndarray:
+    """Return a non-decreasing weighted least-squares fit (PAVA)."""
+    if values.ndim != 1 or weights.ndim != 1 or len(values) != len(weights):
+        raise ValueError("values and weights must be equal-length vectors")
+    if np.any(weights <= 0):
+        raise ValueError("weights must be positive")
+    blocks = [[i, i, float(values[i]), float(weights[i])] for i in range(len(values))]
+    i = 0
+    while i < len(blocks) - 1:
+        if blocks[i][2] <= blocks[i + 1][2]:
+            i += 1
+            continue
+        total_weight = blocks[i][3] + blocks[i + 1][3]
+        mean = (
+            blocks[i][2] * blocks[i][3] + blocks[i + 1][2] * blocks[i + 1][3]
+        ) / total_weight
+        blocks[i : i + 2] = [
+            [blocks[i][0], blocks[i + 1][1], mean, total_weight]
+        ]
+        i = max(i - 1, 0)
+    fitted = np.empty(len(values), dtype=float)
+    for start, end, mean, _ in blocks:
+        fitted[start : end + 1] = mean
+    return fitted
+
+
 def aggregate_original_households(
     weights: np.ndarray, values: np.ndarray
 ) -> np.ndarray:

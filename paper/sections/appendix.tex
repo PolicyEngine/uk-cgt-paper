@@ -8,16 +8,19 @@ an unreformed branch, runs each elasticity scenario and writes aggregate JSON.
 No access token, licensed microdata or individual record is committed.
 
 The constituency program reads the original-household calibration matrix,
-the policy-year input and cached baseline and reform outputs. For outcome
-$y_h$, the unbenchmarked projection in constituency $c$ is
+the policy-year input and cached baseline, static-reform and central-reform
+outputs. Let $\widehat{\delta}_{d(h)}$ be the isotonic-smoothed national
+static CGT increment for the baseline income decile of household $h$. The
+allocation basis in constituency $c$ is
 \[
-  \widetilde{Y}_c=\sum_{h=1}^{52{,}576}w_{ch}y_h.
+  A_c=\sum_{h=1}^{52{,}576}w_{ch}\widehat{\delta}_{d(h)}.
 \]
-It is multiplied by
-$\sum_h w_h y_h/\sum_c\widetilde{Y}_c$, calculated separately for CGT and
-net income, before appended donor totals are allocated. This guarantees that
-local estimates sum to the corresponding national simulation total. The
-methodology JSON records dimensions, benchmark factors, donor-code coverage,
+The displayed allocation is
+$Y_c=A_c\Delta B/\sum_j A_j$, where $\Delta B$ is the central national
+behavioural result. This guarantees that local values sum to the national
+simulation while imposing proportional behavioural adjustment across seats.
+Synthetic donor locations and local net-income effects are not used. The
+methodology JSON records dimensions, raw and fitted decile profiles,
 reconciliation error and concentration diagnostics. The CSV preserves all
 650 values so users can audit aggregations without reverse-engineering the
 figure.

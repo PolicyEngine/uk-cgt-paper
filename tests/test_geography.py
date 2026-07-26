@@ -6,6 +6,7 @@ from uk_cgt_paper.geography import (
     aggregate_original_households,
     allocate_donors,
     reconcile_to_national,
+    weighted_isotonic,
 )
 
 
@@ -37,3 +38,11 @@ def test_national_reconciliation_preserves_shares():
     assert np.allclose(local, [4, 6])
     with pytest.raises(ValueError):
         reconcile_to_national(np.zeros(2), 1)
+
+
+def test_weighted_isotonic_pools_violations():
+    fitted = weighted_isotonic(
+        np.array([1.0, 4.0, 2.0, 5.0]), np.array([1.0, 1.0, 2.0, 1.0])
+    )
+    assert np.allclose(fitted, [1.0, 8 / 3, 8 / 3, 5.0])
+    assert np.all(np.diff(fitted) >= 0)

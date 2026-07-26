@@ -1,16 +1,12 @@
-"""Build synthetic 2024 Westminster constituency incidence estimates.
+"""Build an income-profile allocation for 2024 Westminster constituencies.
 
 The 650 x 52,576 matrix was calibrated by PolicyEngine UK Data against the
-original Enhanced FRS 2024-25 household universe. The CGT dataset subsequently
-appends 270 synthetic HMRC size-band donor households. Original-household
-outcomes are projected with the matrix. Donor outcomes are added using their
-retained OA-derived constituency code; the 21 Northern Ireland donors without
-an OA code are spread over NI seats in proportion to matrix household mass.
-
-Outputs are model-based synthetic projections, not observed constituency data.
-Sampling, calibration, imputation and donor-location uncertainty are not
-quantified, so named-seat rankings are descriptive and should not be treated as
-precise.
+original Enhanced FRS household universe. Synthetic upper-tail donor locations
+are not used: they are arbitrary locations inherited from sampled survey
+clones. Instead, national static CGT increments are averaged by baseline
+household-income decile, monotonically smoothed, and projected through the
+matrix. Constituency shares are scaled to the central national behavioural
+total. This is an allocation by local income profile, not observed local CGT.
 """
 
 from __future__ import annotations
@@ -28,9 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from uk_cgt_paper.geography import (
-    aggregate_original_households,
-    allocate_donors,
-    reconcile_to_national,
+    weighted_isotonic,
 )
 
 UK_DATA = Path(
@@ -55,25 +49,10 @@ BOUNDARIES = Path(
 INPUT = SIM_DATA / "enhanced_frs_2024_25_year_2026.h5"
 BASELINE = SIM_DATA / "enhanced_frs_2024_25_baseline_2026.h5"
 REFORM = SIM_DATA / "enhanced_frs_2024_25_burnham_e07_2026.h5"
+STATIC = SIM_DATA / "enhanced_frs_2024_25_burnham_e000_2026.h5"
 WEIGHTS = UK_DATA / "parliamentary_constituency_weights.h5"
 CONSTITUENCIES = UK_DATA / "constituencies_2024.csv"
 OUT = ROOT / "results" / "constituencies"
-
-REGION_NAMES = {
-    "EAST_MIDLANDS": "East Midlands",
-    "EAST_OF_ENGLAND": "Eastern",
-    "LONDON": "London",
-    "NORTH_EAST": "North East",
-    "NORTH_WEST": "North West",
-    "NORTHERN_IRELAND": "Northern Ireland",
-    "SCOTLAND": "Scotland",
-    "SOUTH_EAST": "South East",
-    "SOUTH_WEST": "South West",
-    "WALES": "Wales",
-    "WEST_MIDLANDS": "West Midlands",
-    "YORKSHIRE": "Yorkshire and the Humber",
-}
-
 
 def person_cgt_by_household(person: pd.DataFrame, household_ids: pd.Series) -> np.ndarray:
     totals = person.groupby("household_id", sort=False)["capital_gains_tax"].sum()
@@ -114,14 +93,22 @@ def draw_map(table: pd.DataFrame, path: Path) -> None:
         extend="max",
     )
     colorbar.outline.set_visible(False)
-    colorbar.set_label("Additional CGT liability per household (£), 2026–27")
+    colorbar.set_label("Income-profile allocation per household (£), 2026–27")
     fig.tight_layout()
     fig.savefig(path, dpi=200, bbox_inches="tight")
     plt.close(fig)
 
 
 def main() -> None:
-    for path in (INPUT, BASELINE, REFORM, WEIGHTS, CONSTITUENCIES, BOUNDARIES):
+    for path in (
+        INPUT,
+        BASELINE,
+        REFORM,
+        STATIC,
+        WEIGHTS,
+        CONSTITUENCIES,
+        BOUNDARIES,
+    ):
         if not path.exists():
             raise FileNotFoundError(path)
 
@@ -130,6 +117,7 @@ def main() -> None:
     reform_household = pd.read_hdf(REFORM, "household")
     baseline_person = pd.read_hdf(BASELINE, "person")
     reform_person = pd.read_hdf(REFORM, "person")
+    static_person = pd.read_hdf(STATIC, "person")
     constituencies = pd.read_csv(CONSTITUENCIES)
     with h5py.File(WEIGHTS) as file:
         weights = np.asarray(file["2025"], dtype=np.float64)
@@ -152,141 +140,81 @@ def main() -> None:
     reform_cgt = person_cgt_by_household(
         reform_person, reform_household["household_id"]
     )
+    static_cgt = person_cgt_by_household(
+        static_person, reform_household["household_id"]
+    )
     delta_cgt = reform_cgt - base_cgt
-    delta_income = (
-        reform_household["household_net_income"]
-        - baseline_household["household_net_income"]
-    ).to_numpy(float)
+    static_delta = static_cgt - base_cgt
     constituency_households = weights.sum(axis=1)
-
-    original_cgt = aggregate_original_households(weights, delta_cgt[:n_original])
-    original_income = aggregate_original_households(
-        weights, delta_income[:n_original]
-    )
     national_weights = input_household["household_weight"].to_numpy(float)
-    original_cgt, cgt_reconciliation_factor = reconcile_to_national(
-        original_cgt,
-        float(np.dot(national_weights[:n_original], delta_cgt[:n_original])),
+    decile = baseline_household["household_income_decile"].to_numpy()
+    raw_means = []
+    decile_weights = []
+    for value in range(1, 11):
+        selected = decile == value
+        raw_means.append(
+            np.average(static_delta[selected], weights=national_weights[selected])
+        )
+        decile_weights.append(national_weights[selected].sum())
+    fitted_means = weighted_isotonic(
+        np.asarray(raw_means), np.asarray(decile_weights)
     )
-    original_income, income_reconciliation_factor = reconcile_to_national(
-        original_income,
-        float(np.dot(national_weights[:n_original], delta_income[:n_original])),
+    expected = np.full(
+        len(decile),
+        np.average(static_delta, weights=national_weights),
+        dtype=float,
     )
+    for value, mean in enumerate(fitted_means, start=1):
+        expected[decile == value] = mean
+    allocation_basis = weights @ expected[:n_original]
+    simulation_total = float(np.dot(national_weights, delta_cgt))
+    allocated_cgt = allocation_basis * simulation_total / allocation_basis.sum()
 
-    donor = input_household.iloc[n_original:].copy()
-    donor_regions = donor["region"].astype(str).map(REGION_NAMES)
-    donor_weights = donor["household_weight"].to_numpy(float)
-    donor_cgt = allocate_donors(
-        constituencies["code"],
-        constituencies["region"],
-        constituency_households,
-        donor["constituency_code_oa"].astype(str),
-        donor_regions,
-        donor_weights,
-        delta_cgt[n_original:],
-    )
-    donor_income = allocate_donors(
-        constituencies["code"],
-        constituencies["region"],
-        constituency_households,
-        donor["constituency_code_oa"].astype(str),
-        donor_regions,
-        donor_weights,
-        delta_income[n_original:],
-    )
-    donor_households = allocate_donors(
-        constituencies["code"],
-        constituencies["region"],
-        constituency_households,
-        donor["constituency_code_oa"].astype(str),
-        donor_regions,
-        donor_weights,
-        np.ones(len(donor)),
-    )
-
-    denominator = constituency_households + donor_households
+    denominator = constituency_households
     table = constituencies[["code", "name", "region", "country"]].copy()
-    table["additional_cgt_m"] = (original_cgt + donor_cgt) / 1e6
-    table["additional_cgt_per_household"] = (
-        original_cgt + donor_cgt
-    ) / denominator
-    table["net_income_change_per_household"] = (
-        original_income + donor_income
-    ) / denominator
+    table["additional_cgt_m"] = allocated_cgt / 1e6
+    table["additional_cgt_per_household"] = allocated_cgt / denominator
     table["households"] = denominator
-    table["donor_revenue_share_pct"] = np.divide(
-        100 * donor_cgt,
-        original_cgt + donor_cgt,
-        out=np.zeros_like(donor_cgt),
-        where=(original_cgt + donor_cgt) != 0,
+    table["interpretation"] = (
+        "income-profile allocation; not observed constituency CGT"
     )
-    table["interpretation"] = "synthetic projection; local uncertainty not quantified"
     table = table.sort_values("additional_cgt_per_household", ascending=False)
 
     OUT.mkdir(parents=True, exist_ok=True)
     table.to_csv(OUT / "constituency_incidence.csv", index=False)
     region = (
-        table.assign(
-            net_income_change_total=(
-                table["net_income_change_per_household"] * table["households"]
-            )
-        )
-        .groupby("region", as_index=False)
+        table.groupby("region", as_index=False)
         .agg(
             seats=("code", "size"),
             additional_cgt_m=("additional_cgt_m", "sum"),
             households=("households", "sum"),
-            net_income_change_total=("net_income_change_total", "sum"),
         )
     )
     region["additional_cgt_per_household"] = (
         1e6 * region["additional_cgt_m"] / region["households"]
     )
-    region["net_income_change_per_household"] = (
-        region["net_income_change_total"] / region["households"]
-    )
-    region.drop(columns="net_income_change_total").sort_values(
+    region.sort_values(
         "additional_cgt_per_household", ascending=False
     ).to_csv(OUT / "region_summary.csv", index=False)
     draw_map(table, OUT / "additional_cgt_map.png")
 
-    matrix_total = float((original_cgt + donor_cgt).sum())
-    simulation_total = float(np.dot(national_weights, delta_cgt))
+    matrix_total = float(allocated_cgt.sum())
     notes = {
         "geography": "2024 Westminster constituencies (650 seats)",
         "matrix_year": 2025,
         "matrix_shape": list(weights.shape),
         "original_households": n_original,
-        "cgt_donors": len(donor),
-        "donors_with_oa_constituency_code": int(
-            donor["constituency_code_oa"].astype(str).ne("").sum()
+        "allocation_method": (
+            "project isotonic-smoothed national static CGT burden by baseline "
+            "household income decile through constituency weights, then scale "
+            "shares to the central behavioural national total"
         ),
-        "donors_without_code": int(
-            donor["constituency_code_oa"].astype(str).eq("").sum()
-        ),
-        "missing_donor_rule": (
-            "allocate within region/country in proportion to calibrated "
-            "constituency household mass"
-        ),
-        "original_cgt_national_reconciliation_factor": cgt_reconciliation_factor,
-        "original_income_national_reconciliation_factor": (
-            income_reconciliation_factor
-        ),
-        "national_reconciliation_rule": (
-            "preserve matrix-implied constituency shares for original "
-            "households, benchmark each outcome to its national simulation "
-            "aggregate, then add donor totals exactly"
-        ),
+        "raw_static_cgt_per_household_by_income_decile": raw_means,
+        "fitted_static_cgt_per_household_by_income_decile": fitted_means.tolist(),
         "matrix_projection_revenue_bn": matrix_total / 1e9,
         "national_simulation_revenue_bn": simulation_total / 1e9,
         "reconciliation_difference_pct": (
             100 * (matrix_total - simulation_total) / simulation_total
-        ),
-        "constituencies_with_negative_cgt_change": int(
-            table["additional_cgt_m"].lt(0).sum()
-        ),
-        "constituencies_donor_majority": int(
-            table["donor_revenue_share_pct"].gt(50).sum()
         ),
         "top_10_constituency_revenue_share_pct": float(
             100
@@ -299,9 +227,8 @@ def main() -> None:
             / table["additional_cgt_m"].sum()
         ),
         "interpretation": (
-            "Synthetic small-area projection. Not observed local tax data; "
-            "sampling, calibration, gains-imputation and donor-location "
-            "uncertainty are not quantified."
+            "Income-profile allocation, not a direct estimate of local CGT. "
+            "It deliberately does not use synthetic donor locations."
         ),
     }
     (OUT / "methodology.json").write_text(json.dumps(notes, indent=2) + "\n")

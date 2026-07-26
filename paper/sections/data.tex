@@ -167,18 +167,26 @@ the same national microdata to local demographic, income and administrative
 targets. The matrix is a small-area estimation device, not a sample of
 hundreds of households interviewed in every constituency.
 
-The matrix predates the appended CGT donors. For original households, we
-multiply the matrix by household outcome vectors and preserve the implied
-relative distribution across seats. We benchmark each projected outcome to
-the corresponding national simulation aggregate. For donors, 249 retain an
-OA-derived constituency code and are added to that seat with their calibrated
-national weight. The 21 donors without a code are all in Northern Ireland and
-are distributed over its 18 seats in proportion to calibrated household mass.
-This preserves donor totals exactly.
+The matrix predates the appended CGT donors. Their geographic fields cannot
+repair that mismatch: a donor inherits the location of the survey household
+sampled as its clone, while its multi-million-pound gain is assigned
+synthetically. Treating that inherited code as the observed location of an
+upper-tail taxpayer creates false hotspots. We therefore do not use donor
+locations.
+
+Instead, we estimate the national static CGT increment per household within
+each baseline household-income decile, apply weighted isotonic regression so
+that expected exposure is weakly increasing with income, and attach those ten
+expected values to original households. The constituency matrix projects this
+income-profile exposure. We then scale the 650 shares to the central national
+behavioural total. This preserves the national score while making the local
+estimand explicit: it is an income-profile allocation of national revenue,
+not a prediction of tax paid by residents.
 
 The method combines multiple modeled layers: survey sampling, imputation of
 gains, synthetic tail construction, national calibration, local calibration,
-donor location and behavioural response. We do not estimate their joint
+income smoothing, local calibration and behavioural response. We do not
+estimate their joint
 uncertainty. Constituency outputs are therefore synthetic projections and
 rankings are descriptive diagnostics, not estimates of observed local tax
 payments.
