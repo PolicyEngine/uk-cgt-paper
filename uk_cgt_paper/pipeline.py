@@ -2,7 +2,7 @@
 
 import json
 import os
-from datetime import date
+from datetime import UTC, datetime
 from pathlib import Path
 
 from .metrics import cgt_revenue, government_balance, validation
@@ -94,7 +94,7 @@ def build() -> dict:
 
     result = {
         "metadata": {
-            "generated": date.today().isoformat(),
+            "generated": datetime.now(UTC).date().isoformat(),
             "policyengine_uk_version": "2.89.3",
             "policyengine_uk_data_version": "1.56.13",
             "dataset": DATASET,
