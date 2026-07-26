@@ -1,0 +1,85 @@
+\section{Constituency-level incidence}
+\label{sec:geography}
+
+\subsection{Small-area projection}
+
+We apply the method in Section~\ref{sec:data} to the central 2026--27
+simulation. The matrix projection for original households is benchmarked to
+their national outcome, after which donor outcomes are added exactly. The
+resulting 650-seat CGT total is \pounds2.182 billion, equal to the national
+simulation. The benchmarking factor is 2.52 for original-household CGT and
+0.19 for original-household net-income change. Factors this far from one
+show that local weights and the newest national CGT weights represent
+materially different distributions; local levels should consequently be
+treated with caution.
+
+\begin{table}[ht]
+\centering
+\caption{Regional aggregation of constituency projections}
+\label{tab:regions}
+\begin{tabular}{lrr}
+\toprule
+Region & Additional CGT & Additional CGT per household\\
+ & \pounds million & \pounds\\
+\midrule
+Scotland & 581.5 & 213.0\\
+Wales & 201.7 & 128.3\\
+London & 313.4 & 76.9\\
+South West & 176.1 & 65.8\\
+South East & 275.4 & 65.1\\
+West Midlands & 147.7 & 54.1\\
+North West & 173.4 & 50.4\\
+Northern Ireland & 39.0 & 48.4\\
+Yorkshire and the Humber & 104.5 & 40.2\\
+Eastern & 95.8 & 33.2\\
+East Midlands & 48.6 & 21.4\\
+North East & 25.0 & 19.8\\
+\bottomrule
+\end{tabular}
+\begin{minipage}{.92\textwidth}
+\footnotesize\emph{Notes:} Synthetic projections on 2024 Westminster
+boundaries. Regional totals aggregate constituency numerators and
+denominators rather than averaging seat-level ratios. Values can be dominated
+by the location assigned to synthetic upper-tail donors.
+\end{minipage}
+\end{table}
+
+\subsection{Spatial concentration and instability}
+
+The median seat has a projected additional CGT liability of about \pounds8
+per household, compared with a mean of \pounds70. The 90th and 95th
+percentiles are approximately \pounds229 and \pounds541. The top ten seats
+account for 25.6 per cent of projected revenue and the top 50 account for
+73.5 per cent. This concentration is qualitatively consistent with taxable
+gains being a sparse upper-tail flow, but the exact spatial pattern is highly
+sensitive to donor placement.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.72\textwidth]{../results/constituencies/additional_cgt_map.png}
+\caption{Synthetic additional CGT liability per household, 2026--27}
+\label{fig:cgt-map}
+\begin{minipage}{.9\textwidth}
+\footnotesize\emph{Notes:} 2024 Westminster constituencies. The colour scale
+is capped at the 95th percentile. Estimates combine calibrated local weights,
+national benchmarking and synthetic donor assignment; they are not observed
+constituency tax data.
+\end{minipage}
+\end{figure}
+
+Under the central behavioural response, 250 constituencies have a negative
+projected CGT change even though the national change is positive. This occurs
+when the modeled reduction in realised gains outweighs the higher rate for
+households carrying local weight in that seat. In 120 seats, synthetic donors
+account for more than half of the projected CGT change. Donor shares can lie
+outside zero to 100 per cent where original and donor contributions have
+opposite signs. These diagnostics rule out treating a named-seat ranking as a
+stable policy estimate.
+
+The map and full constituency CSV are useful for showing the degree of
+possible geographic concentration and for identifying where better tax-record
+small-area evidence would be valuable. They do not establish that residents
+of any named constituency would pay the displayed amount. A defensible
+ranking would require repeated gains imputations, repeated donor-location
+draws, calibration uncertainty and validation against HMRC constituency-level
+tax records that are not available in the present data.

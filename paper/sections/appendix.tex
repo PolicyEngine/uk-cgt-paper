@@ -7,6 +7,21 @@ Enhanced FRS dataset per year through the PolicyEngine interface, registers
 an unreformed branch, runs each elasticity scenario and writes aggregate JSON.
 No access token, licensed microdata or individual record is committed.
 
+The constituency program reads the original-household calibration matrix,
+the policy-year input and cached baseline and reform outputs. For outcome
+$y_h$, the unbenchmarked projection in constituency $c$ is
+\[
+  \widetilde{Y}_c=\sum_{h=1}^{52{,}576}w_{ch}y_h.
+\]
+It is multiplied by
+$\sum_h w_h y_h/\sum_c\widetilde{Y}_c$, calculated separately for CGT and
+net income, before appended donor totals are allocated. This guarantees that
+local estimates sum to the corresponding national simulation total. The
+methodology JSON records dimensions, benchmark factors, donor-code coverage,
+reconciliation error and concentration diagnostics. The CSV preserves all
+650 values so users can audit aggregations without reverse-engineering the
+figure.
+
 \begin{table}[ht]
 \centering
 \caption{Elasticity conventions at selected rates}
@@ -27,4 +42,3 @@ Retention elasticity & Tax rate & Equivalent local MTR elasticity\\
 The analysis uses licensed household data through an authorised access path;
 only non-disclosive aggregates are distributed. The author declares no
 conflict of interest. All errors and interpretations are the author's.
-

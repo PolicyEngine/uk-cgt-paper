@@ -1,16 +1,21 @@
-\section{Data and methods}
+\section{Empirical framework}
+\label{sec:methods}
 
-\subsection{Microsimulation}
+\subsection{Policy counterfactual}
+
+The baseline is the legislated UK tax--benefit system in each year. The
+counterfactual sets the basic, higher and additional CGT rates to 20, 40 and
+45 per cent from 2026--27. It leaves the annual exempt amount, reliefs, loss
+rules, asset exemptions, treatment at death and all non-CGT policy unchanged.
+The estimand is therefore a rate-only reform, not a comprehensive redesign.
+
+\subsection{Microsimulation design}
 
 We use PolicyEngine UK 2.89.3 through the certified \texttt{policyengine}
-interface and Enhanced FRS 2024--25 from PolicyEngine UK Data 1.56.13. The
-enhanced data fuse survey and administrative information, impute capital
-gains and calibrate household weights upstream. This repository does not
-locally reweight the data.
-
-One baseline and one reform simulation are run for each year from 2026--27 to
-2030--31. Aggregate tax and government-balance changes use the model's native
-weighted operations. Licensed microdata are not distributed; committed
+interface. One baseline and one central reform simulation are run for each
+year from 2026--27 to 2030--31. Additional 2026--27 simulations vary the
+realisation elasticity. Aggregate tax and government-balance changes use
+native weighted operations. Licensed microdata are not distributed; committed
 aggregate outputs permit figures and the paper to be rebuilt.
 
 The aggregate result-producing run used PolicyEngine UK 2.89.2. Upstream
@@ -19,29 +24,22 @@ changes'' in its changelog. PolicyEngine UK Data 1.56.13 is likewise a
 metadata-only release. We label the project with the latest versions while
 recording the result-run version separately in machine-readable metadata.
 
-\subsection{Capital-gains data}
-
-FRS respondents do not provide a tax-record-quality distribution of realised
-gains. PolicyEngine UK Data imputes gains using the relationship between
-income and the probability and amount of gains documented by
-\citet{advani2020}. Its latest pipeline adds synthetic donor households in
-HMRC size-of-gain bands and calibration targets for taxpayer counts and gains
-in each band. This is essential because calibration cannot create a
-multi-million-pound tail if no survey record carries such a gain.
-
-We define a modelled CGT taxpayer as a person with gains above the annual
-exempt amount. Validation reports their weighted count, total gains, mean,
-median, upper-tail share and baseline tax against HMRC statistics. Remaining
-differences are treated as model error, particularly for the breadth and
-income-rank distribution of affected households.
-
-\subsection{Behaviour}
+\subsection{Realisation response}
 
 The model changes realised gains according to the relative change in the
 marginal CGT rate. We run elasticities of 0, $-0.35$, $-0.7$ and $-1.4$.
 The static case holds realisations fixed. The central case approximately maps
 the CenTax retention-rate elasticity of one into PolicyEngine's convention.
 The cases are scenarios, not confidence intervals.
+
+Let $G_i^0$ denote baseline gains and $t_i^0$ and $t_i^1$ baseline and reform
+marginal rates. PolicyEngine applies the elasticity to the relative marginal
+rate change. In stylised log-linear form,
+\begin{equation}
+\Delta\log G_i \simeq \varepsilon_t\Delta\log t_i.
+\end{equation}
+The model caps responses where necessary to maintain valid gains. The static
+case, $\varepsilon_t=0$, isolates the mechanical rate effect.
 
 A technical implementation detail is load-bearing. PolicyEngine UK's
 behavioural formula compares the reform with an unreformed simulation branch.
@@ -51,7 +49,25 @@ therefore uses a first-class policy modifier that clones and registers the
 unreformed branch before changing parameters. It refuses to write results
 unless static and central yields differ by more than \pounds1 billion.
 
-\subsection{Estimand and limitations}
+\subsection{Outcomes}
+
+The central fiscal outcome is
+\begin{equation}
+\Delta B_y = \sum_h w_{hy}\left(B_{hy}^{1}-B_{hy}^{0}\right),
+\end{equation}
+where $B$ is the modeled government balance and $w$ is the household grossing
+weight. Because only CGT parameters change, $\Delta B_y$ is numerically almost
+identical to the change in CGT liability. The five-year score sums annual cash
+effects without discounting.
+
+Distributional outcomes are changes in household net income grouped by
+baseline income. A behavioral reduction in realised gains lowers measured
+cash income even when it represents deferral rather than loss of economic
+income. Distributional income changes therefore combine extra tax paid and
+gains not realised in the year. They are not equivalent-variation welfare
+measures.
+
+\subsection{Identification and scope}
 
 The fiscal estimand is the weighted change in the modelled government balance.
 The experiment is annual, first-round and partial equilibrium. It excludes

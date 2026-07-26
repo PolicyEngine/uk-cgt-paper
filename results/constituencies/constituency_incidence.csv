@@ -1,0 +1,651 @@
+code,name,region,country,additional_cgt_m,additional_cgt_per_household,net_income_change_per_household,households,donor_revenue_share_pct,interpretation
+S14000085,Glasgow North,Scotland,Scotland,102.30185530753904,2226.629254325015,-1677.6206400427861,45944.71895526722,0.0,synthetic projection; local uncertainty not quantified
+S14000106,West Dunbartonshire,Scotland,Scotland,71.54104276575353,1602.6587020007285,-12352.556666131886,44638.97564493492,91.10679221055511,synthetic projection; local uncertainty not quantified
+W07000090,Cardiff North,Wales,Wales,65.06047882260165,1391.7233796870726,-11199.23561494716,46748.1395887956,94.86474249019138,synthetic projection; local uncertainty not quantified
+W07000096,Dwyfor Meirionnydd,Wales,Wales,63.329157991343656,1257.5545210129676,-11405.972115813871,50358.9760389328,108.2386164332315,synthetic projection; local uncertainty not quantified
+S14000084,Glasgow East,Scotland,Scotland,49.518441571587935,991.5964185065827,-1133.9091657630909,49938.10046850145,0.08426959215059827,synthetic projection; local uncertainty not quantified
+W07000098,Llanelli,Wales,Wales,45.123619154117705,942.1868197812161,-8859.217069175947,47892.43301513791,111.26206919326297,synthetic projection; local uncertainty not quantified
+W07000109,Torfaen,Wales,Wales,44.910882514546955,915.4174689227539,-8323.20040129491,49060.54782567918,107.4406775643251,synthetic projection; local uncertainty not quantified
+S14000063,Airdrie and Shotts,Scotland,Scotland,21.005035859111548,869.9578363054592,-7146.882018137854,24144.889536619186,93.8442955075383,synthetic projection; local uncertainty not quantified
+W07000083,Bangor Aberconwy,Wales,Wales,37.589992099187796,802.3688529998909,-7520.93395384267,46848.76781874895,110.58027990622834,synthetic projection; local uncertainty not quantified
+E14001231,Exeter,South West,England,37.65195104982893,786.4010186778647,-6750.073603774713,47878.81774763111,101.2683138323159,synthetic projection; local uncertainty not quantified
+E14001482,South Cotswolds,South West,England,35.0401346427185,776.6045345199907,-6512.915900769213,45119.662692127284,98.01528735945784,synthetic projection; local uncertainty not quantified
+E14001539,Tatton,North West,England,35.48331938699406,757.1164137656344,-6240.130637979743,46866.39827356581,96.04647566032845,synthetic projection; local uncertainty not quantified
+E14001202,Dover and Deal,South East,England,35.08285394110212,746.5812584774031,-6435.857438032144,46991.34024962131,101.31534105320918,synthetic projection; local uncertainty not quantified
+E14001128,Brigg and Immingham,Yorkshire and the Humber,England,33.27741659551674,745.6442277570953,-6429.983425126841,44629.08094335487,101.2980892212908,synthetic projection; local uncertainty not quantified
+E14001543,The Wrekin,West Midlands,England,35.33935545629652,744.2600785191147,-6335.792168272277,47482.5353075671,100.06702242282806,synthetic projection; local uncertainty not quantified
+E14001485,South Dorset,South West,England,35.782867159857766,741.336263149246,-6517.160064846727,48268.06530123018,102.33048800304361,synthetic projection; local uncertainty not quantified
+E14001392,North East Hampshire,South East,England,33.763412437238486,740.0300696454725,-6024.515606462305,45624.37909234362,94.95273450142308,synthetic projection; local uncertainty not quantified
+E14001536,Swindon North,South West,England,31.74601300606135,714.1798604126832,-5958.137620608032,44451.00564403646,97.3796837733104,synthetic projection; local uncertainty not quantified
+E14001296,Hove and Portslade,South East,England,33.83464912396008,709.115214296766,-5992.22072167194,47713.89534705458,98.22913997462086,synthetic projection; local uncertainty not quantified
+E14001101,Bishop Auckland,North East,England,33.52128137017128,708.1666078592448,-6163.8111077636295,47335.303582732566,102.09265810791743,synthetic projection; local uncertainty not quantified
+E14001315,Kingston upon Hull West and Haltemprice,Yorkshire and the Humber,England,32.77181403130424,690.7349709480521,-6025.667619190363,47444.84557705838,101.26049500380743,synthetic projection; local uncertainty not quantified
+E14001462,Scunthorpe,Yorkshire and the Humber,England,37.68722892285304,689.8978098241437,-5974.382853444777,54627.262742665596,101.55095565689419,synthetic projection; local uncertainty not quantified
+E14001270,Harrow East,London,England,35.52189193971523,679.6580608480516,-5697.484396963605,52264.357602692675,97.44461698691971,synthetic projection; local uncertainty not quantified
+E14001265,Hampstead and Highgate,London,England,41.374300783407996,667.7051062709351,-5118.822826398528,61964.9309176011,88.93706886360765,synthetic projection; local uncertainty not quantified
+E14001494,South Suffolk,Eastern,England,29.65034130804823,655.8118540029795,-5629.652888890173,45211.65808008332,99.1603649097605,synthetic projection; local uncertainty not quantified
+E14001178,Congleton,North West,England,28.89401581113657,641.3505620034141,-5378.38968554956,45051.82894184906,97.21202513033293,synthetic projection; local uncertainty not quantified
+S14000101,Paisley and Renfrewshire North,Scotland,Scotland,28.1899697808378,641.0527252456515,-776.0107653533643,43974.49487487227,0.4943025091412378,synthetic projection; local uncertainty not quantified
+E14001122,Brent East,London,England,36.56312194475763,625.6389084788073,-5176.90915371532,58441.25333198672,97.05935467116385,synthetic projection; local uncertainty not quantified
+S14000087,Glasgow South,Scotland,Scotland,29.199453182743436,600.808640619392,-740.7034403616464,48600.255070634186,0.06870366562625456,synthetic projection; local uncertainty not quantified
+E14001586,Wimbledon,London,England,29.099857176384315,577.7344902173273,-4406.891372378001,50368.91109865671,87.85695265901062,synthetic projection; local uncertainty not quantified
+S14000100,North East Fife,Scotland,Scotland,26.27106015474988,568.789566689354,-3497.849029547967,46187.661823090166,61.90889995487274,synthetic projection; local uncertainty not quantified
+E14001094,Birmingham Hall Green and Moseley,West Midlands,England,29.19737999266984,563.6026862664822,-4948.322864177534,51804.898564420175,102.61250459528308,synthetic projection; local uncertainty not quantified
+E14001182,Coventry South,West Midlands,England,35.3541403986924,561.1036398085232,-4909.389108132514,63008.2178949276,102.18665483777653,synthetic projection; local uncertainty not quantified
+E14001410,Nottingham East,East Midlands,England,30.91556050572108,515.4542015196355,-4648.084237654823,59977.31789667718,103.73470346320325,synthetic projection; local uncertainty not quantified
+E14001523,"Stone, Great Wyrley and Penkridge",West Midlands,England,20.453914259919767,464.8987420372059,-4067.5599368617604,43996.49302187795,98.57912137242664,synthetic projection; local uncertainty not quantified
+E14001344,Lowestoft,Eastern,England,19.80414095042522,442.2007607512334,-4010.096837331807,44785.40678397054,104.41280008447069,synthetic projection; local uncertainty not quantified
+E14001593,Wokingham,South East,England,18.4123253219126,418.4631389461405,-3375.905207976656,43999.87384380447,88.07573239913764,synthetic projection; local uncertainty not quantified
+E14001337,Liverpool Garston,North West,England,17.02620272935386,393.29515526937877,-3587.349925648927,43291.15805581724,101.68142382477674,synthetic projection; local uncertainty not quantified
+E14001164,Chester South and Eddisbury,North West,England,17.380692620861943,385.06975969857587,-3405.6319993365346,45136.47769813752,97.95777830791494,synthetic projection; local uncertainty not quantified
+E14001534,Sutton and Cheam,London,England,17.520771595141788,380.3347778816653,-3139.3765125600644,46066.7091574599,90.99067766483331,synthetic projection; local uncertainty not quantified
+E14001533,Sussex Weald,South East,England,16.346132167940382,364.47614497110754,-3334.6066333977883,44848.29087850498,97.87613265266332,synthetic projection; local uncertainty not quantified
+E14001252,Gosport,South East,England,16.089866287114006,355.18377536931916,-3250.6645942653668,45300.11617333535,100.31284933500157,synthetic projection; local uncertainty not quantified
+S14000048,North Ayrshire and Arran,Scotland,Scotland,16.577799982871625,351.66322908621044,-708.0314171846884,47141.124268092215,4.336951975141004,synthetic projection; local uncertainty not quantified
+W07000091,Cardiff South and Penarth,Wales,Wales,17.786479417219756,350.6329396464982,-3593.8639231674506,50726.77836586535,115.55899985544356,synthetic projection; local uncertainty not quantified
+E14001395,North Herefordshire,West Midlands,England,15.798598937970306,350.4061630555916,-3208.54880203595,45086.5327259209,101.48361419332157,synthetic projection; local uncertainty not quantified
+E14001294,Horsham,South East,England,15.721213411191172,344.89855906575923,-2906.201145914242,45582.13711815979,92.35329664406034,synthetic projection; local uncertainty not quantified
+E14001143,Burton and Uttoxeter,West Midlands,England,15.941421027205669,337.00225454830826,-3100.8142889885467,47303.60349835735,98.66853531638347,synthetic projection; local uncertainty not quantified
+E14001580,Westmorland and Lonsdale,North West,England,15.26167607567798,336.76972321764964,-3179.5110918611854,45317.8389371261,102.7815863260368,synthetic projection; local uncertainty not quantified
+E14001552,Torridge and Tavistock,South West,England,15.156837252137969,317.7265134938514,-3052.61621765097,47704.03667439381,106.35840135187742,synthetic projection; local uncertainty not quantified
+E14001419,Oxford East,South East,England,15.959510462022738,314.556103104198,-2837.3830847309287,50736.61043141829,100.4796324622525,synthetic projection; local uncertainty not quantified
+E14001603,Yeovil,South West,England,14.534059638047482,314.20375106068803,-2934.3083599816937,46256.798618678,102.76078878948874,synthetic projection; local uncertainty not quantified
+S14000096,Lothian East,Scotland,Scotland,13.001089617612125,312.8341204222876,-594.6293876293371,41559.0524462685,0.07185333873681288,synthetic projection; local uncertainty not quantified
+E14001269,Harrogate and Knaresborough,Yorkshire and the Humber,England,14.538627182605138,309.4383905470593,-2709.3571400680585,46983.915463437326,94.97434172214292,synthetic projection; local uncertainty not quantified
+E14001371,Mitcham and Morden,London,England,16.013891283359868,308.20773170409353,-2644.099565603179,51958.110183733515,93.39598105703595,synthetic projection; local uncertainty not quantified
+E14001195,Derbyshire Dales,East Midlands,England,14.157118700773243,308.1835644262253,-2848.1044209682545,45937.293012788985,101.37772106663651,synthetic projection; local uncertainty not quantified
+E14001213,East Ham,London,England,16.487347833024366,308.043411686634,-2777.5971323592075,53522.80622640485,98.24717861954541,synthetic projection; local uncertainty not quantified
+E14001286,Heywood and Middleton North,North West,England,13.700838288346173,301.44795148172744,-2868.5562969991784,45450.09584905626,102.26515585923251,synthetic projection; local uncertainty not quantified
+E14001353,Manchester Rusholme,North West,England,14.121862912262097,281.79828185462236,-2684.81434807509,50113.37478468893,103.48155505901484,synthetic projection; local uncertainty not quantified
+S14000108,"Berwickshire, Roxburgh and Selkirk",Scotland,Scotland,13.469707415235545,280.99870009907966,-508.66760667662993,47935.123580593616,0.0,synthetic projection; local uncertainty not quantified
+S14000064,Alloa and Grangemouth,Scotland,Scotland,13.006083778847216,277.4651654822664,-536.6742068125377,46874.65453993529,0.0,synthetic projection; local uncertainty not quantified
+S14000088,Glasgow South West,Scotland,Scotland,11.464678160609733,273.8980141007125,-1544.9400712018864,41857.470921253785,22.96399592902426,synthetic projection; local uncertainty not quantified
+E14001076,Barrow and Furness,North West,England,14.19589705013486,271.0243336058202,-2651.230714780554,52378.68076739367,107.12411849136443,synthetic projection; local uncertainty not quantified
+E14001277,Hazel Grove,North West,England,13.604932620623044,260.65927455531914,-2593.751244603033,52194.31629215134,109.23985177782349,synthetic projection; local uncertainty not quantified
+S14000102,Paisley and Renfrewshire South,Scotland,Scotland,13.118416585488818,257.31630210134233,-491.048844446725,50981.67694140971,0.0,synthetic projection; local uncertainty not quantified
+E14001275,Havant,South East,England,12.32107463851151,229.70481382751746,-2281.872951845865,53638.73065265082,109.36032735277072,synthetic projection; local uncertainty not quantified
+S14000110,Kilmarnock and Loudoun,Scotland,Scotland,12.216330418073179,228.79594759268284,-461.95166700633104,53393.99821810424,0.0,synthetic projection; local uncertainty not quantified
+W07000105,Newport West and Islwyn,Wales,Wales,11.081815135165694,219.6089412372492,-2694.5197415730404,50461.58445431292,134.48997377950545,synthetic projection; local uncertainty not quantified
+S14000097,Mid Dunbartonshire,Scotland,Scotland,9.544306631430379,218.5421524806482,-431.3129168149999,43672.61200227961,0.0,synthetic projection; local uncertainty not quantified
+E14001142,Burnley,North West,England,10.999299102905766,214.0122893267531,-2197.957731653841,51395.642453560606,110.43582892568857,synthetic projection; local uncertainty not quantified
+S14000086,Glasgow North East,Scotland,Scotland,11.230049590232774,213.88324326149055,-488.76492806144734,52505.513844780624,0.0,synthetic projection; local uncertainty not quantified
+S14000082,Edinburgh West,Scotland,Scotland,9.298300769085936,206.88700111328745,-499.9918338319279,44943.86171702668,1.1125386176504375,synthetic projection; local uncertainty not quantified
+S14000073,Dumfries and Galloway,Scotland,Scotland,8.433469959528123,192.0992289321504,-674.609709830109,43901.63357973099,11.139819732399406,synthetic projection; local uncertainty not quantified
+S14000077,East Kilbride and Strathaven,Scotland,Scotland,8.880738593544063,187.07047225934286,-464.1616112592265,47472.690298404545,0.0,synthetic projection; local uncertainty not quantified
+S14000061,Aberdeen South,Scotland,Scotland,8.338147288164249,172.7073428908574,-447.87421096878995,48279.05489480868,0.0,synthetic projection; local uncertainty not quantified
+S14000109,Central Ayrshire,Scotland,Scotland,6.262065717151872,160.99579978276475,-441.3348406869268,38895.83284533769,0.0,synthetic projection; local uncertainty not quantified
+S14000069,"Caithness, Sutherland and Easter Ross",Scotland,Scotland,6.101937174645802,157.9447690824322,-454.6567896024541,38633.3603201583,0.0,synthetic projection; local uncertainty not quantified
+S14000081,Edinburgh South West,Scotland,Scotland,6.667003519904024,152.4334846681834,-599.4733655867952,43737.13252319023,13.348125801391479,synthetic projection; local uncertainty not quantified
+S14000092,Hamilton and Clyde Valley,Scotland,Scotland,7.429894021099116,150.5542742610738,-401.8326112881724,49350.26957929507,0.0,synthetic projection; local uncertainty not quantified
+S14000045,Midlothian,Scotland,Scotland,5.272723368774546,130.8110279255174,-349.7568342469374,40307.94232254475,0.0,synthetic projection; local uncertainty not quantified
+S14000070,Coatbridge and Bellshill,Scotland,Scotland,7.145905972655948,128.1987930271697,-353.56319972377685,55740.82098527625,0.0,synthetic projection; local uncertainty not quantified
+S14000104,Rutherglen,Scotland,Scotland,5.495356930657348,119.47017407020904,-341.93097914158784,45997.73101048544,0.0,synthetic projection; local uncertainty not quantified
+S14000060,Aberdeen North,Scotland,Scotland,5.40510940722239,119.20880811625769,-369.4817908282048,45341.52712902799,0.0,synthetic projection; local uncertainty not quantified
+E14001463,Sefton Central,North West,England,5.049286331177235,117.41968851273613,-1201.8566016163386,43002.04160931287,92.57959756945013,synthetic projection; local uncertainty not quantified
+S14000083,Falkirk,Scotland,Scotland,6.552178685211798,115.1551000923359,-323.82570002896955,56898.727715559304,0.0,synthetic projection; local uncertainty not quantified
+E14001348,Maidenhead,South East,England,5.057954806139708,112.92858692702318,-768.0067734146751,44788.96746851411,51.440340829363755,synthetic projection; local uncertainty not quantified
+S14000099,"Motherwell, Wishaw and Carluke",Scotland,Scotland,5.749047149358894,103.80611911293408,-274.1166795417813,55382.545831467956,0.0,synthetic projection; local uncertainty not quantified
+S14000066,Arbroath and Broughty Ferry,Scotland,Scotland,6.936512215621031,102.49185118010514,-445.2139256181712,67678.67040894553,13.409427536728085,synthetic projection; local uncertainty not quantified
+S14000107,"Ayr, Carrick and Cumnock",Scotland,Scotland,4.617108234816005,95.42692482847838,-289.75084370355495,48383.705574866384,0.0,synthetic projection; local uncertainty not quantified
+E14001550,Tooting,London,England,4.7721205867968814,91.99964081777402,-252.52638380747504,51871.07845615549,0.0,synthetic projection; local uncertainty not quantified
+E14001309,Kenilworth and Southam,West Midlands,England,3.6276144292935557,88.79582259590161,-808.4734993351402,40853.43570499215,69.37287668696486,synthetic projection; local uncertainty not quantified
+S14000065,Angus and Perthshire Glens,Scotland,Scotland,5.110764870382281,88.78551995378673,-286.5966431346996,57563.0448866263,0.06476800511958287,synthetic projection; local uncertainty not quantified
+E14001125,Brentwood and Ongar,Eastern,England,3.873485092718156,86.1145709425654,-711.2358320012833,44980.60026684217,62.595296253859125,synthetic projection; local uncertainty not quantified
+E14001172,Cities of London and Westminster,London,England,6.514981610345712,85.49250477117705,-371.96228369446686,76205.29574824404,23.273092117850258,synthetic projection; local uncertainty not quantified
+E14001230,Esher and Walton,South East,England,3.6839994232574247,85.14904915018313,-378.38398910223054,43265.30313638272,11.398061494284601,synthetic projection; local uncertainty not quantified
+S14000075,Dundee Central,Scotland,Scotland,4.098537312953976,82.44329794046659,-323.0855832322413,49713.408067610115,0.0,synthetic projection; local uncertainty not quantified
+E14001124,Brentford and Isleworth,London,England,4.126109345751308,82.23242554208774,-565.4348220916575,50176.18437680043,44.104868188900646,synthetic projection; local uncertainty not quantified
+E14001238,Finchley and Golders Green,London,England,4.712281872749748,80.56578962345945,-585.1343337068181,58489.86145079136,54.67871456483085,synthetic projection; local uncertainty not quantified
+S14000103,Perth and Kinross-shire,Scotland,Scotland,3.95280551648207,79.78226186327298,-319.81516833605076,49544.91667905077,-0.03719375930410011,synthetic projection; local uncertainty not quantified
+E14001081,Battersea,London,England,4.057490340491836,78.04236315201784,-247.59645266228387,51990.86978681432,0.720263646310417,synthetic projection; local uncertainty not quantified
+S14000094,"Inverness, Skye and West Ross-shire",Scotland,Scotland,4.2113881487929525,76.96371055916948,-469.69480509168545,54719.141244564205,27.352882615427923,synthetic projection; local uncertainty not quantified
+E14001136,Broadland and Fakenham,Eastern,England,3.382076804134648,76.38037947656098,-901.8868215701127,44279.39252609387,105.58623909779226,synthetic projection; local uncertainty not quantified
+N05000010,Mid Ulster,Northern Ireland,Northern Ireland,3.191220201032503,74.2388745160143,-627.7327033088934,42985.837566060014,64.88449616072344,synthetic projection; local uncertainty not quantified
+E14001278,Hemel Hempstead,Eastern,England,3.562544198710465,72.54545701093241,-669.514347405063,49107.75044360943,68.70218201479672,synthetic projection; local uncertainty not quantified
+E14001435,Queen's Park and Maida Vale,London,England,4.552220183092392,68.72314715733695,-199.75336675708718,66239.98421769589,0.0,synthetic projection; local uncertainty not quantified
+E14001445,Richmond Park,London,England,3.4994042950033677,66.26992169614947,-234.05115179059092,52805.318090585526,0.0,synthetic projection; local uncertainty not quantified
+N05000005,East Antrim,Northern Ireland,Northern Ireland,3.0704990873312585,66.05825186626282,-608.424520057615,46481.688518606104,72.91976145936832,synthetic projection; local uncertainty not quantified
+E14001557,Tynemouth,North East,England,2.9456393407530306,65.62763110583201,-743.4772134940897,44884.133270068094,88.22821208640748,synthetic projection; local uncertainty not quantified
+E14001481,South Cambridgeshire,Eastern,England,2.8644171043747275,65.32416280061915,-285.8872385215539,43849.27386084432,0.0,synthetic projection; local uncertainty not quantified
+N05000006,East Londonderry,Northern Ireland,Northern Ireland,2.8661596609167357,65.09277799974333,-605.6329815482036,44031.91489120402,74.00132728287846,synthetic projection; local uncertainty not quantified
+E14001160,Chelsea and Fulham,London,England,4.323889717991163,64.52848103866289,-201.82267441707944,67007.46164163481,0.0,synthetic projection; local uncertainty not quantified
+E14001205,Dulwich and West Norwood,London,England,2.8037269510965546,61.37974034629545,-242.9796253500532,45678.37751151016,0.0,synthetic projection; local uncertainty not quantified
+E14001556,Twickenham,London,England,2.7897772984502573,60.47601362565114,-250.55708152458874,46130.31070002541,0.0,synthetic projection; local uncertainty not quantified
+E14001220,Eastleigh,South East,England,2.6169874320665225,60.37299432340729,-613.6519006039083,43346.98752968572,62.24757081003224,synthetic projection; local uncertainty not quantified
+S14000098,"Moray West, Nairn and Strathspey",Scotland,Scotland,3.0554847277080985,59.51156326024021,-260.15859931437546,51342.706531614065,0.0,synthetic projection; local uncertainty not quantified
+S14000067,"Argyll, Bute and South Lochaber",Scotland,Scotland,2.73681133673814,58.85912676684378,-286.0574066551161,46497.65443478897,0.50777043012614,synthetic projection; local uncertainty not quantified
+E14001141,Buckingham and Bletchley,South East,England,2.4931762172851597,58.003645735183966,-286.35197117861304,42983.095039711334,0.0,synthetic projection; local uncertainty not quantified
+S14000111,West Aberdeenshire and Kincardine,Scotland,Scotland,2.7725701640517246,57.74564783227846,-260.1379918793319,48013.49137349054,0.0,synthetic projection; local uncertainty not quantified
+E14001434,Putney,London,England,3.362660445999814,57.68611252308985,-219.49366460009037,58292.3740034285,0.6531121995260931,synthetic projection; local uncertainty not quantified
+E14001495,South West Devon,South West,England,2.5081554839764273,57.23459263375135,-654.540725554708,43822.36980398046,81.7743876483179,synthetic projection; local uncertainty not quantified
+S14000089,Glasgow West,Scotland,Scotland,2.7662551837000313,56.93422307027714,-293.0404555428194,48586.861021805555,0.0,synthetic projection; local uncertainty not quantified
+E14001241,Frome and East Somerset,South West,England,2.43310828361377,56.79538599107169,-689.6999130758072,42839.89343775669,90.82522359350321,synthetic projection; local uncertainty not quantified
+E14001175,Clapham and Brixton Hill,London,England,2.699065965552505,56.61114901242397,-224.83389627092748,47677.28641155409,0.0,synthetic projection; local uncertainty not quantified
+N05000007,Fermanagh and South Tyrone,Northern Ireland,Northern Ireland,2.48617330614548,55.672420057452975,-610.5056288286291,44657.18040602137,86.523128751,synthetic projection; local uncertainty not quantified
+N05000002,Belfast North,Northern Ireland,Northern Ireland,2.3389627896791,55.5426496175266,-618.6171760043819,42111.11291566896,86.72528231333705,synthetic projection; local uncertainty not quantified
+E14001293,Hornsey and Friern Barnet,London,England,2.6379430126946923,55.00813905195512,-231.5521901734555,47955.50364289107,0.0,synthetic projection; local uncertainty not quantified
+E14001310,Kensington and Bayswater,London,England,4.097538792222551,54.1776501726084,-191.03544340925654,75631.53402127838,0.5512989399270725,synthetic projection; local uncertainty not quantified
+E14001538,Tamworth,West Midlands,England,2.462223161061895,53.38059699685553,-666.2779398685819,46125.807869981974,92.37629404910825,synthetic projection; local uncertainty not quantified
+N05000017,Upper Bann,Northern Ireland,Northern Ireland,2.282435293160558,53.32744568715432,-625.4614138047921,42800.38662550002,90.32782100176757,synthetic projection; local uncertainty not quantified
+N05000016,Strangford,Northern Ireland,Northern Ireland,2.450524019617758,52.88941839500447,-600.1946573087616,46332.97347526165,91.07591111203695,synthetic projection; local uncertainty not quantified
+E14001465,Sevenoaks,South East,England,2.251815963787105,52.72331644870083,-260.5932574979149,42710.059143910185,0.0,synthetic projection; local uncertainty not quantified
+E14001264,Hammersmith and Chiswick,London,England,2.672310422230186,52.70060753111506,-232.4995160197434,50707.393091292586,0.0,synthetic projection; local uncertainty not quantified
+E14001592,Woking,South East,England,2.3491963944117553,52.47607819220886,-268.2751115986181,44766.9962264928,0.0,synthetic projection; local uncertainty not quantified
+E14001507,St Albans,Eastern,England,2.242801380447462,50.87498208945274,-268.1957177152045,44084.563538596965,0.0,synthetic projection; local uncertainty not quantified
+E14001268,Harpenden and Berkhamsted,Eastern,England,2.2099649318361316,49.91590097949413,-280.3607867138595,44273.76624422753,-2.191223207425199,synthetic projection; local uncertainty not quantified
+E14001289,Hitchin,Eastern,England,2.167062583004002,49.86026884943189,-271.8495777932615,43462.713559529744,0.0,synthetic projection; local uncertainty not quantified
+E14001394,North East Somerset and Hanham,South West,England,2.1552352839043456,49.736063235715235,-636.6989667936356,43333.45149755804,85.39761777004058,synthetic projection; local uncertainty not quantified
+E14001588,Windsor,South East,England,2.342246632593062,49.41937050161463,-252.25667983488205,47395.31501147989,0.0,synthetic projection; local uncertainty not quantified
+E14001085,Bermondsey and Old Southwark,London,England,2.480425432506248,49.18654668771042,-220.01947157781,50428.940422564745,1.5583756213160498,synthetic projection; local uncertainty not quantified
+E14001456,Runnymede and Weybridge,South East,England,2.3004733827738684,49.16417975264297,-247.7811534311247,46791.65592405107,0.0,synthetic projection; local uncertainty not quantified
+N05000015,South Down,Northern Ireland,Northern Ireland,1.9852755255404217,48.64165374196005,-612.9956589284325,40814.30981093168,99.0293626541624,synthetic projection; local uncertainty not quantified
+E14001364,Mid Leicestershire,East Midlands,England,2.2693775094081396,48.43928557534959,-623.4934568628388,46849.93765810225,93.1510302353859,synthetic projection; local uncertainty not quantified
+E14001376,Newbury,South East,England,2.0712373674993336,48.10113053286987,-267.87054341329764,43060.055856357794,0.0,synthetic projection; local uncertainty not quantified
+E14001206,Dunstable and Leighton Buzzard,Eastern,England,2.2902680273354705,47.753933730069164,-517.7607735660391,47959.77730926406,66.10418638657622,synthetic projection; local uncertainty not quantified
+E14001169,Chipping Barnet,London,England,2.3528514857991523,47.19350512228845,-383.20467302414977,49855.408698769286,30.162902316596576,synthetic projection; local uncertainty not quantified
+N05000014,South Antrim,Northern Ireland,Northern Ireland,2.2496951113430037,46.744130338848684,-603.8401310422418,48127.8632212203,103.04934402656812,synthetic projection; local uncertainty not quantified
+N05000018,West Tyrone,Northern Ireland,Northern Ireland,2.322894010698503,46.4714994053752,-581.3819847340304,49985.34672694082,103.6538960469521,synthetic projection; local uncertainty not quantified
+S14000076,Dunfermline and Dollar,Scotland,Scotland,2.2132277133628406,46.46146321187767,-276.3743002103336,47635.77296887711,0.0,synthetic projection; local uncertainty not quantified
+E14001555,Tunbridge Wells,South East,England,2.0911998251996744,45.565800080567804,-245.53271949864228,45894.06575769745,0.0,synthetic projection; local uncertainty not quantified
+E14001393,North East Hertfordshire,Eastern,England,2.0565292579145296,45.493891233585764,-259.55185915768465,45204.51432381105,0.0,synthetic projection; local uncertainty not quantified
+E14001257,Greenwich and Woolwich,London,England,2.3174855332253133,45.493406960183655,-228.27178531230845,50941.12945318874,-1.5388578067971705,synthetic projection; local uncertainty not quantified
+N05000008,Foyle,Northern Ireland,Northern Ireland,1.815984926998763,45.22219195748345,-623.2143736210066,40156.941722464435,106.51743668328841,synthetic projection; local uncertainty not quantified
+S14000068,Bathgate and Linlithgow,Scotland,Scotland,2.25420852366007,45.121294491699295,-490.36349052416176,49958.86197535321,58.6914772924656,synthetic projection; local uncertainty not quantified
+E14001559,Vauxhall and Camberwell Green,London,England,2.209146313172977,45.017983665756496,-220.68221867934253,49072.52909359848,0.0,synthetic projection; local uncertainty not quantified
+N05000011,Newry and Armagh,Northern Ireland,Northern Ireland,2.1129252232092206,44.76232456323353,-604.0279016388617,47203.20590644026,107.61174750221221,synthetic projection; local uncertainty not quantified
+E14001159,Chelmsford,Eastern,England,2.1660059020365003,44.72093068605225,-559.1427788631994,48433.82883156417,65.9295782212798,synthetic projection; local uncertainty not quantified
+E14001532,Surrey Heath,South East,England,1.9803878501264027,44.53288989439,-344.6145802568262,44470.229864329565,13.189730541257928,synthetic projection; local uncertainty not quantified
+E14001082,Beaconsfield,South East,England,1.9941170732036912,44.41510705468548,-278.3346130407491,44897.27044333052,0.0,synthetic projection; local uncertainty not quantified
+E14001249,Godalming and Ash,South East,England,1.930743775753981,44.37772326859713,-268.69519187407843,43507.04888730124,0.1696747989239351,synthetic projection; local uncertainty not quantified
+E14001215,East Surrey,South East,England,1.895489394767346,43.16600441225596,-247.20409934695633,43911.62491354346,0.0,synthetic projection; local uncertainty not quantified
+E14001221,Edmonton and Winchmore Hill,London,England,2.3772768390210257,43.14837713065438,-577.8647129722289,55095.39401267795,94.91656280402358,synthetic projection; local uncertainty not quantified
+E14001187,Croydon South,London,England,1.7893263160538575,42.473806714201835,-263.45202557611725,42127.759541166015,0.0,synthetic projection; local uncertainty not quantified
+N05000009,Lagan Valley,Northern Ireland,Northern Ireland,1.9125114830234633,42.08614510918556,-613.9185206758287,45442.78118278041,114.45457777171018,synthetic projection; local uncertainty not quantified
+E14001074,Barnsley North,Yorkshire and the Humber,England,2.1038488822710377,41.38008423763177,-716.1141913482461,50842.06378579,130.57563701109868,synthetic projection; local uncertainty not quantified
+E14001207,Ealing Central and Acton,London,England,2.547912539285368,41.22859748812424,-202.66560359855254,61799.64137803344,0.0,synthetic projection; local uncertainty not quantified
+S14000072,Cumbernauld and Kirkintilloch,Scotland,Scotland,1.8387217939756817,41.203621728070004,-283.45905651497503,44625.24692879245,0.0,synthetic projection; local uncertainty not quantified
+E14001549,Tonbridge,South East,England,1.7246077387572825,41.20248868952407,-263.8589002459271,41856.882766301744,0.0,synthetic projection; local uncertainty not quantified
+E14001090,Bicester and Woodstock,South East,England,1.8262202416091948,41.19423059581385,-268.395918340516,44331.94200245058,0.0,synthetic projection; local uncertainty not quantified
+E14001474,Sittingbourne and Sheppey,South East,England,2.0469277476774623,41.06657092214834,-606.2764204531755,49844.13603848033,108.43267066235933,synthetic projection; local uncertainty not quantified
+E14001245,Gedling,East Midlands,England,2.0142526398211755,40.708003508566826,-651.8248974546253,49480.5066870274,122.62864830782388,synthetic projection; local uncertainty not quantified
+E14001290,Holborn and St Pancras,London,England,2.4878137999448913,40.57554724725331,-192.82433051800393,61313.12991997413,0.0,synthetic projection; local uncertainty not quantified
+E14001471,Sherwood Forest,East Midlands,England,1.8642094036475194,39.69214771798533,-633.5158126248165,46966.70527613722,117.72092909638107,synthetic projection; local uncertainty not quantified
+E14001306,Islington South and Finsbury,London,England,2.5598648751939437,39.646748639915586,-188.72332479276218,64566.82989173848,0.0,synthetic projection; local uncertainty not quantified
+E14001201,Dorking and Horley,South East,England,1.6834660591623256,39.59423185914956,-270.26451942506253,42517.96234236844,0.0,synthetic projection; local uncertainty not quantified
+S14000079,Edinburgh North and Leith,Scotland,Scotland,1.6375877703583808,39.5649663804816,-274.29968559839506,41389.84359572828,0.0,synthetic projection; local uncertainty not quantified
+N05000001,Belfast East,Northern Ireland,Northern Ireland,1.739503742260553,39.46377190387519,-622.4122246148319,44078.496766542994,122.0601005966627,synthetic projection; local uncertainty not quantified
+E14001591,Witney,South East,England,1.6091010339996517,38.88632537725952,-266.2616918217084,41379.61142866546,0.0,synthetic projection; local uncertainty not quantified
+E14001475,Skipton and Ripon,Yorkshire and the Humber,England,1.7941597480206677,38.84924495526126,-539.3767629211001,46182.61564894812,88.36081609251438,synthetic projection; local uncertainty not quantified
+E14001072,Banbury,South East,England,1.6217202263019501,38.53842931362468,-270.5121238524003,42080.59994102083,1.2389863847146485,synthetic projection; local uncertainty not quantified
+E14001234,Farnham and Bordon,South East,England,1.7037939448899189,38.43697416665103,-259.34377049077386,44326.95293606585,0.0,synthetic projection; local uncertainty not quantified
+E14001384,North Bedfordshire,Eastern,England,1.740550327233818,37.75063840505624,-259.63009275678314,46106.513711320236,0.0,synthetic projection; local uncertainty not quantified
+E14001197,Didcot and Wantage,South East,England,1.6298527494415211,37.30526850763197,-256.3465855618645,43689.61314694956,0.0,synthetic projection; local uncertainty not quantified
+E14001162,Chesham and Amersham,South East,England,1.7004554641364356,37.02352776188047,-262.77421695986214,45929.05017244816,-0.28271184590765863,synthetic projection; local uncertainty not quantified
+E14001587,Winchester,South East,England,1.654931160308659,36.312250542862024,-251.97606126960005,45575.00941328937,0.0,synthetic projection; local uncertainty not quantified
+E14001065,Altrincham and Sale West,North West,England,1.718690003361471,36.15852709840118,-249.23499329583666,47532.08001764724,0.0,synthetic projection; local uncertainty not quantified
+N05000012,North Antrim,Northern Ireland,Northern Ireland,1.542627456788523,36.106625754628595,-611.6176965600754,42724.22095799882,133.4090867766358,synthetic projection; local uncertainty not quantified
+E14001503,Southgate and Wood Green,London,England,2.058418725420109,35.75067983876845,-201.61503074874926,57577.051253384445,0.0,synthetic projection; local uncertainty not quantified
+E14001512,St Neots and Mid Cambridgeshire,Eastern,England,1.636227795871732,34.69328859134709,-242.97216751867876,47162.660627099685,0.0,synthetic projection; local uncertainty not quantified
+E14001496,South West Hertfordshire,Eastern,England,1.5890050908088071,34.2385886976172,-247.53155627557513,46409.77187588904,0.0,synthetic projection; local uncertainty not quantified
+S14000071,Cowdenbeath and Kirkcaldy,Scotland,Scotland,1.997810954673423,34.20038699133031,-211.24357907443397,58414.86399495602,0.0,synthetic projection; local uncertainty not quantified
+E14001200,Doncaster North,Yorkshire and the Humber,England,1.5705397022239231,34.17672207909371,-694.2946219926372,45953.491343882866,150.79587758518235,synthetic projection; local uncertainty not quantified
+N05000013,North Down,Northern Ireland,Northern Ireland,1.6327040648009856,34.14028901752421,-580.7919416833481,47823.381458865755,141.0928878205517,synthetic projection; local uncertainty not quantified
+E14001117,Bracknell,South East,England,1.5012458300561695,34.06648143450351,-252.87172555623525,44068.12112200307,0.0,synthetic projection; local uncertainty not quantified
+E14001406,Northampton North,East Midlands,England,1.8446426814803738,34.027787718549355,-540.8676545880322,54209.89153740415,95.69011574770366,synthetic projection; local uncertainty not quantified
+E14001226,Epping Forest,Eastern,England,1.5980873802541735,34.018742396956114,-240.24219794061705,46976.6742581632,0.0,synthetic projection; local uncertainty not quantified
+N05000004,Belfast West,Northern Ireland,Northern Ireland,1.621482480070688,33.89845900342841,-591.817366780169,47833.51596916826,142.09943785419816,synthetic projection; local uncertainty not quantified
+E14001360,Mid Buckinghamshire,South East,England,1.5552981929532144,33.8778078863492,-251.16097385932298,45909.05639971793,0.0,synthetic projection; local uncertainty not quantified
+N05000003,Belfast South and Mid Down,Northern Ireland,Northern Ireland,1.4208828447227846,33.181063634221246,-605.5483623533548,42822.10059286222,145.17171666380221,synthetic projection; local uncertainty not quantified
+E14001123,Brent West,London,England,1.868034130291258,33.07131555507494,-437.154102571828,56485.02634194726,75.06693806276003,synthetic projection; local uncertainty not quantified
+E14001312,Kingston and Surbiton,London,England,1.7489867377078232,33.007327633194514,-217.69640944837414,52987.83219120465,0.0,synthetic projection; local uncertainty not quantified
+E14001210,Earley and Woodley,South East,England,1.502338425041912,32.99892069797793,-254.79753600228602,45526.89582765568,0.0,synthetic projection; local uncertainty not quantified
+E14001131,Bristol Central,South West,England,1.500761205343699,32.179669157007815,-519.892086098767,46636.93706797715,87.35373434032581,synthetic projection; local uncertainty not quantified
+E14001430,Poplar and Limehouse,London,England,2.1397511931968407,32.08198700393703,-178.41533343036744,66696.34249693621,0.0,synthetic projection; local uncertainty not quantified
+E14001490,South Northamptonshire,East Midlands,England,1.4257577861712858,31.989659909563294,-259.0991777880556,44569.33240934694,0.0,synthetic projection; local uncertainty not quantified
+E14001402,North West Essex,Eastern,England,1.5348649463169108,31.79696443363816,-239.85975935702186,48270.801117517054,0.0,synthetic projection; local uncertainty not quantified
+E14001292,Hornchurch and Upminster,London,England,1.4770603655107883,31.74904645551934,-235.41863171286698,46522.9835352744,0.0,synthetic projection; local uncertainty not quantified
+E14001280,Henley and Thame,South East,England,1.4485786372287766,31.73308001861731,-260.63972365072584,45648.850864111446,0.0,synthetic projection; local uncertainty not quantified
+E14001284,Hertsmere,Eastern,England,1.490123146414332,31.280780700831816,-255.300238525755,47637.019058629405,0.0,synthetic projection; local uncertainty not quantified
+E14001535,Sutton Coldfield,West Midlands,England,1.2764994275005226,31.132393990064685,-254.40037352451498,41002.28938089032,0.0,synthetic projection; local uncertainty not quantified
+E14001527,Streatham and Croydon North,London,England,1.604219910249376,30.647261894472823,-209.4137216687694,52344.64063292695,0.0,synthetic projection; local uncertainty not quantified
+E14001600,Wycombe,South East,England,1.3532938335995686,30.323196469842635,-255.32860674223227,44628.996647680644,0.0,synthetic projection; local uncertainty not quantified
+E14001583,Whitehaven and Workington,North West,England,1.3865871396823177,30.285509065156013,-568.1646754208887,45783.84786926396,105.95398922034914,synthetic projection; local uncertainty not quantified
+E14001383,Normanton and Hemsworth,Yorkshire and the Humber,England,1.5881947404500534,29.90499334810148,-613.1285112351642,53108.011828094255,155.61462461647042,synthetic projection; local uncertainty not quantified
+E14001439,Reading West and Mid Berkshire,South East,England,1.1880540552510288,29.726176703240824,-274.9079369661998,39966.59466541838,0.9108927808779376,synthetic projection; local uncertainty not quantified
+E14001442,Reigate,South East,England,1.496848196420218,29.033428856343512,-245.78496304707446,51556.025429396424,0.0,synthetic projection; local uncertainty not quantified
+E14001283,Hertford and Stortford,Eastern,England,1.5085127047930595,28.60002156709843,-237.98272201159622,52745.15969346184,0.0,synthetic projection; local uncertainty not quantified
+E14001083,Beckenham and Penge,London,England,1.4165046954323586,28.562486566625722,-227.6270078100798,49593.18552774377,0.0,synthetic projection; local uncertainty not quantified
+E14001137,Bromley and Biggin Hill,London,England,1.3381449187739283,28.38816975511333,-242.43096260863788,47137.414293251466,0.0,synthetic projection; local uncertainty not quantified
+E14001333,Lewisham West and East Dulwich,London,England,1.272870645394101,28.194319147950335,-239.852154198744,45146.35160064278,0.0,synthetic projection; local uncertainty not quantified
+S14000062,Aberdeenshire North and Moray East,Scotland,Scotland,1.193518609072488,27.722072719912436,-299.1286128395514,43053.007656790316,0.0,synthetic projection; local uncertainty not quantified
+E14001260,Hackney South and Shoreditch,London,England,1.6680274587550439,27.646158839329534,-183.96952397195437,60334.87214079453,0.0,synthetic projection; local uncertainty not quantified
+E14001224,Ely and East Cambridgeshire,Eastern,England,1.3065385742791287,27.444026811922278,-239.2375045215655,47607.39315819135,0.0,synthetic projection; local uncertainty not quantified
+E14001305,Islington North,London,England,1.6345907256036962,27.402806817486354,-192.68903517830427,59650.485313082114,0.0,synthetic projection; local uncertainty not quantified
+E14001158,Cheadle,North West,England,1.1520233859566005,27.17184021967826,-251.361004058537,42397.69469578611,0.0,synthetic projection; local uncertainty not quantified
+E14001568,Watford,Eastern,England,1.228004819437332,26.59571868722099,-249.68911329290577,46173.02633853536,0.0,synthetic projection; local uncertainty not quantified
+E14001359,Mid Bedfordshire,Eastern,England,1.1736503194946417,26.500282522741294,-252.82724550910643,44288.21913454961,0.0,synthetic projection; local uncertainty not quantified
+E14001258,Guildford,South East,England,1.331157637208119,26.42730851390254,-235.07912546720513,50370.53381761676,0.0,synthetic projection; local uncertainty not quantified
+E14001167,Chingford and Woodford Green,London,England,1.4539996554126107,26.41679053846577,-227.4364481626362,55040.73832494626,0.0,synthetic projection; local uncertainty not quantified
+E14001149,Cambridge,Eastern,England,1.219805061452587,25.826150401506265,-239.51608260618895,47231.393083711155,0.0,synthetic projection; local uncertainty not quantified
+E14001366,Mid Sussex,South East,England,1.1443320688667553,25.744498301667264,-239.89133504587687,44449.577360481955,0.0,synthetic projection; local uncertainty not quantified
+E14001369,Milton Keynes Central,South East,England,1.2853222305089536,25.627434727977153,-242.79761414579275,50154.15097734239,2.863688098174878,synthetic projection; local uncertainty not quantified
+E14001573,Welwyn Hatfield,Eastern,England,1.2794152385070965,25.258809619193652,-309.54209899538955,50652.23808230832,35.86488422344351,synthetic projection; local uncertainty not quantified
+E14001370,Milton Keynes North,South East,England,1.0594200992388463,25.06260751957795,-263.3509981140202,42270.94480936462,0.0,synthetic projection; local uncertainty not quantified
+E14001566,Warwick and Leamington,West Midlands,England,1.1181722384873949,24.953403414876863,-240.84180724959546,44810.41002289718,0.0,synthetic projection; local uncertainty not quantified
+E14001438,Reading Central,South East,England,1.248719201672072,24.88949266719966,-233.36330431406162,50170.53655407298,0.0,synthetic projection; local uncertainty not quantified
+E14001446,Rochdale,North West,England,1.1023329691923964,24.60049916513205,-624.0641358821257,44809.37406159658,182.11974533171102,synthetic projection; local uncertainty not quantified
+E14001086,Bethnal Green and Stepney,London,England,1.5125125999273048,24.565256755747857,-175.47235757381557,61571.21071300842,0.0,synthetic projection; local uncertainty not quantified
+E14001581,Weston-super-Mare,South West,England,1.0303739113499422,24.043757459407967,-482.832953538961,42854.11350906687,110.7437383741114,synthetic projection; local uncertainty not quantified
+E14001594,Wolverhampton North East,West Midlands,England,1.106556400498074,23.875381466628046,-657.0854961297007,46347.17154340632,166.38144873986388,synthetic projection; local uncertainty not quantified
+E14001553,Tottenham,London,England,1.5201164243472445,23.75346081776292,-323.10265181692284,63995.57672920218,72.85019868934262,synthetic projection; local uncertainty not quantified
+E14001421,Peckham,London,England,1.1950071870028678,23.49722352713198,-215.2462640071193,50857.37834612699,0.0,synthetic projection; local uncertainty not quantified
+E14001351,Maldon,Eastern,England,1.057300059641718,23.245748959825242,-230.2098351878001,45483.58762150491,0.0,synthetic projection; local uncertainty not quantified
+E14001382,Newton Aycliffe and Spennymoor,North East,England,1.0458127545903189,23.146535166893617,-573.6463293853758,45182.25933383498,162.6951897789062,synthetic projection; local uncertainty not quantified
+E14001209,Ealing Southall,London,England,1.1518236667411441,22.856413167750237,-232.12926930739866,50393.89419011446,0.0,synthetic projection; local uncertainty not quantified
+E14001279,Hendon,London,England,1.2141732272161834,21.9079007935313,-199.55764432765366,55421.705559972674,0.0,synthetic projection; local uncertainty not quantified
+E14001347,Macclesfield,North West,England,0.9708728723800417,21.707128393837653,-238.37015127155033,44725.99299019482,0.0,synthetic projection; local uncertainty not quantified
+E14001505,Spelthorne,South East,England,0.9554337814193471,21.122559509458313,-244.71061981395533,45232.86020292761,0.0,synthetic projection; local uncertainty not quantified
+E14001138,Bromsgrove,West Midlands,England,0.9449300832184743,21.11849492858912,-240.2954210263367,44744.19632713869,0.0,synthetic projection; local uncertainty not quantified
+E14001331,Lewisham East,London,England,1.1187050232904887,20.91377883776327,-215.9487234578024,53491.290692549665,1.6268166119127005,synthetic projection; local uncertainty not quantified
+E14001349,Maidstone and Malling,South East,England,1.0205933312901099,20.885975088349255,-240.83780579717182,48865.007593513,0.5476987801490888,synthetic projection; local uncertainty not quantified
+E14001565,Warrington South,North West,England,0.9585456686834809,20.86682811745606,-244.51010907787403,45936.3379660761,0.0,synthetic projection; local uncertainty not quantified
+E14001223,Eltham and Chislehurst,London,England,1.0550128142087238,20.8400471134837,-228.8082314952023,50624.30082157161,0.0,synthetic projection; local uncertainty not quantified
+E14001071,Aylesbury,South East,England,1.033221362832942,20.620651523757033,-238.40135956571726,50106.14536803402,0.8341370189823334,synthetic projection; local uncertainty not quantified
+E14001212,East Grinstead and Uckfield,South East,England,0.9041642659764132,20.604469028931216,-242.6473950467685,43881.949333751574,0.0,synthetic projection; local uncertainty not quantified
+E14001214,East Hampshire,South East,England,0.8639178184788152,20.105276730187107,-245.1871345046668,42969.70541975601,0.0,synthetic projection; local uncertainty not quantified
+E14001596,Wolverhampton West,West Midlands,England,1.0023674028020304,20.018663352811487,-527.9878507344787,50071.64490136923,136.4374152589392,synthetic projection; local uncertainty not quantified
+E14001479,Solihull West and Shirley,West Midlands,England,0.8394634360505797,19.82968571058097,-246.92733567587712,42333.67327665957,0.0,synthetic projection; local uncertainty not quantified
+E14001227,Epsom and Ewell,South East,England,1.0413329802172937,19.799386004066758,-231.74848523714024,52594.20569927804,0.5642270827069205,synthetic projection; local uncertainty not quantified
+E14001399,North Somerset,South West,England,0.8510718304595518,19.617974770365606,-249.63167303401005,43382.247169833165,0.0,synthetic projection; local uncertainty not quantified
+E14001132,Bristol East,South West,England,0.9735427477511872,19.56089595614977,-531.80434521261,49769.84438410215,136.75918660706213,synthetic projection; local uncertainty not quantified
+E14001403,North West Hampshire,South East,England,0.9394716761190818,18.89860244756834,-230.80838491207695,49711.17196234595,0.0,synthetic projection; local uncertainty not quantified
+E14001334,Leyton and Wanstead,London,England,0.986814312555666,18.038145186998772,-202.1586024760168,54707.083368356805,0.0,synthetic projection; local uncertainty not quantified
+E14001259,Hackney North and Stoke Newington,London,England,1.0321041888926743,17.947152225383626,-188.02850713697933,57507.96426816471,0.0,synthetic projection; local uncertainty not quantified
+E14001332,Lewisham North,London,England,1.011998189426001,17.864893766165313,-192.53867138231067,56647.31079132669,0.0,synthetic projection; local uncertainty not quantified
+E14001407,Northampton South,East Midlands,England,0.8580471306144664,17.29984382735675,-243.8938725364507,49598.5477775014,0.0,synthetic projection; local uncertainty not quantified
+E14001192,Daventry,East Midlands,England,0.8366442929191172,17.277410190798875,-237.13409339864845,48424.17258604383,0.0,synthetic projection; local uncertainty not quantified
+E14001358,Meriden and Solihull East,West Midlands,England,0.738210855249505,17.000818937238016,-244.2611203609328,43422.07619378576,0.0,synthetic projection; local uncertainty not quantified
+E14001078,Basingstoke,South East,England,0.9047336062842616,16.90226998151003,-221.1416115556947,53527.34320739051,0.0,synthetic projection; local uncertainty not quantified
+E14001563,Walthamstow,London,England,0.8837470401728811,16.541919072508147,-202.60858575396387,53424.69856726751,0.0,synthetic projection; local uncertainty not quantified
+E14001153,Carshalton and Wallington,London,England,0.7432285733595979,16.36784450270829,-239.22615263217176,45407.84666158212,0.0,synthetic projection; local uncertainty not quantified
+E14001235,Faversham and Mid Kent,South East,England,0.7183316440651378,16.297018832303927,-244.40936185492782,44077.487512087915,0.0,synthetic projection; local uncertainty not quantified
+E14001590,Witham,Eastern,England,0.7149544870657553,15.955143494082755,-242.59655230973797,44810.28248545108,0.0,synthetic projection; local uncertainty not quantified
+E14001558,Uxbridge and South Ruislip,London,England,0.8309788059198967,15.936199663283643,-213.73291731643016,52144.10107037239,0.0,synthetic projection; local uncertainty not quantified
+E14001417,Orpington,London,England,0.7705188773151723,15.915284046588162,-244.86198818108235,48413.76849195175,0.0,synthetic projection; local uncertainty not quantified
+S14000078,Edinburgh East and Musselburgh,Scotland,Scotland,0.6981092929196501,15.909730397241718,-243.566180442269,43879.39176145196,9.735538494722796,synthetic projection; local uncertainty not quantified
+E14001570,Weald of Kent,South East,England,0.68702937834676,15.732023492701385,-257.4381471019443,43670.75720840972,6.377618117333105,synthetic projection; local uncertainty not quantified
+E14001516,Stevenage,Eastern,England,0.7035954161954778,15.716419563732144,-241.7030324329002,44768.17466868367,0.0,synthetic projection; local uncertainty not quantified
+E14001111,Bolton South and Walkden,North West,England,0.8086303089549581,15.478068483124996,-504.1960643065397,52243.61875879858,202.59594127716036,synthetic projection; local uncertainty not quantified
+E14001525,Stratford and Bow,London,England,0.9048348892786345,15.370406045563564,-178.3624144406193,58868.63929270115,0.0,synthetic projection; local uncertainty not quantified
+E14001266,"Harborough, Oadby and Wigston",East Midlands,England,0.6752448752228531,15.20575312926106,-244.29641477694489,44407.19703146117,0.0,synthetic projection; local uncertainty not quantified
+E14001161,Cheltenham,South West,England,0.7087908711919678,15.118299309744017,-324.42635474407643,46882.976495586336,60.00371923496722,synthetic projection; local uncertainty not quantified
+E14001139,Broxbourne,Eastern,England,0.7733187713314631,15.017597482754814,-236.61818554189608,51494.173566676676,2.538622534785109,synthetic projection; local uncertainty not quantified
+E14001208,Ealing North,London,England,0.7466548577273394,14.651490853798075,-231.00302344785496,50961.01585688023,0.0,synthetic projection; local uncertainty not quantified
+E14001067,Arundel and South Downs,South East,England,0.6678272040253083,14.567450398354755,-313.1807977516303,45843.79460806213,47.43135013293846,synthetic projection; local uncertainty not quantified
+E14001267,Harlow,Eastern,England,0.6581525823089047,14.447543385670269,-241.75654620063838,45554.63615784608,0.0,synthetic projection; local uncertainty not quantified
+E14001063,Aldershot,South East,England,0.7222529346759092,14.242933426897132,-224.23435631797298,50709.56333419122,0.0,synthetic projection; local uncertainty not quantified
+E14001373,New Forest East,South East,England,0.629822784270825,14.16940555966441,-362.219410033738,44449.48530965345,82.11680597370041,synthetic projection; local uncertainty not quantified
+E14001502,Southend West and Leigh,Eastern,England,0.6735958010233787,14.117347497236524,-241.06610622459195,47714.04834762588,5.737354499963969,synthetic projection; local uncertainty not quantified
+E14001454,"Ruislip, Northwood and Pinner",London,England,0.6940612431246442,14.053977795317705,-231.72130449401803,49385.39488484757,0.0,synthetic projection; local uncertainty not quantified
+E14001526,Stratford-on-Avon,West Midlands,England,0.6265536148648948,14.010073913139566,-238.24519517519005,44721.64948946284,0.0,synthetic projection; local uncertainty not quantified
+E14001546,Thurrock,Eastern,England,0.7112325412409021,13.986669052908201,-219.0159891558326,50850.74498799397,0.93200314375735,synthetic projection; local uncertainty not quantified
+E14001191,Dartford,South East,England,0.6696229074985418,13.969438121164323,-231.63920234255232,47934.84903906286,0.0,synthetic projection; local uncertainty not quantified
+E14001488,South Leicestershire,East Midlands,England,0.5993268681738235,13.630971987391977,-253.36554344410678,43968.02140949108,4.967975749702097,synthetic projection; local uncertainty not quantified
+S14000021,East Renfrewshire,Scotland,Scotland,0.5664960418987153,13.548634050612703,-316.74218946534234,41812.04096165672,15.886458716021085,synthetic projection; local uncertainty not quantified
+E14001335,Lichfield,West Midlands,England,0.5853396438135913,13.465496411121864,-251.263716952688,43469.59264941234,7.834616915027603,synthetic projection; local uncertainty not quantified
+S14000093,Inverclyde and Renfrewshire West,Scotland,Scotland,0.6494500255274813,13.352772560748836,-258.41276713537053,48637.8407609947,0.0,synthetic projection; local uncertainty not quantified
+E14001271,Harrow West,London,England,0.710897108199851,13.156517772545582,-220.39522375177805,54033.83482545195,4.339534953219516,synthetic projection; local uncertainty not quantified
+E14001298,Huntingdon,Eastern,England,0.628157337953481,12.965208631983161,-232.17189566705395,48449.45853041764,0.0,synthetic projection; local uncertainty not quantified
+E14001386,North Cotswolds,South West,England,0.5674446282157145,12.832813406297845,-246.66161676220145,44218.25598564651,0.0,synthetic projection; local uncertainty not quantified
+E14001188,Croydon West,London,England,0.6713330861062144,12.676371742640567,-210.3082553684921,52959.403505657334,0.0,synthetic projection; local uncertainty not quantified
+E14001363,Mid Dorset and North Poole,South West,England,0.5749023657572919,12.541036872051546,-417.73847028951906,45841.69328442821,144.3591513437622,synthetic projection; local uncertainty not quantified
+E14001089,Bexleyheath and Crayford,London,England,0.5849486125280848,12.41186587571558,-235.09738663021815,47128.177051329985,0.0,synthetic projection; local uncertainty not quantified
+E14001186,Croydon East,London,England,0.6094408589630362,12.286111292188082,-221.1698020523677,49604.04838189436,0.0,synthetic projection; local uncertainty not quantified
+E14001233,Fareham and Waterlooville,South East,England,0.5648918833139862,12.275805357624067,-236.13783413961505,46016.68622606108,0.0,synthetic projection; local uncertainty not quantified
+E14001537,Swindon South,South West,England,0.5760677336047991,11.932060764133944,-228.5183772281709,48278.98088956904,0.0,synthetic projection; local uncertainty not quantified
+E14001420,Oxford West and Abingdon,South East,England,0.62480379118791,11.88887014929372,-221.20445310509507,52553.672749552876,0.0,synthetic projection; local uncertainty not quantified
+E14001179,Corby and East Northamptonshire,East Midlands,England,0.6310616036827194,11.647548713589371,-226.62743547592495,54179.77801169874,0.0,synthetic projection; local uncertainty not quantified
+E14001448,Romford,London,England,0.5621471328026486,11.609285394634083,-238.7358343747033,48422.19944583997,2.2114375350314543,synthetic projection; local uncertainty not quantified
+E14001477,Slough,South East,England,0.5768672524612123,11.585751729710566,-221.78813569164475,49791.09391597705,0.0,synthetic projection; local uncertainty not quantified
+E14001449,Romsey and Southampton North,South East,England,0.5331916150267817,11.207151777983613,-233.05128422065596,47576.01445839554,0.0,synthetic projection; local uncertainty not quantified
+E14001437,Rayleigh and Wickford,Eastern,England,0.5153675696410907,10.464207224458985,-231.08019612907847,49250.512588901445,0.0,synthetic projection; local uncertainty not quantified
+E14001545,Thornbury and Yate,South West,England,0.4487923348125669,10.07029291597148,-244.160804973958,44565.96630876372,0.0,synthetic projection; local uncertainty not quantified
+E14001263,Hamble Valley,South East,England,0.4759456948186257,10.042261220511975,-229.86672164891448,47394.275489117485,0.0,synthetic projection; local uncertainty not quantified
+E14001203,Droitwich and Evesham,West Midlands,England,0.4486527804494723,9.698615652699662,-235.07567836633893,46259.465939820744,9.206052387893864,synthetic projection; local uncertainty not quantified
+E14001168,Chippenham,South West,England,0.4653055230829975,9.661282821298872,-232.49178313096314,48161.87784682214,0.0,synthetic projection; local uncertainty not quantified
+E14001361,Mid Cheshire,North West,England,0.42628473116332,9.625888022219625,-243.97776516469307,44285.23687158199,0.0,synthetic projection; local uncertainty not quantified
+E14001254,Gravesham,South East,England,0.4506635301246755,9.514884822808352,-227.97310648757258,47364.05521634687,0.0,synthetic projection; local uncertainty not quantified
+E14001414,Old Bexley and Sidcup,London,England,0.4564942708043556,9.488603757733795,-237.44741304593805,48109.7411652673,0.0,synthetic projection; local uncertainty not quantified
+E14001404,North West Leicestershire,East Midlands,England,0.4334203565234139,9.33991943824792,-235.8028877958414,46405.14935798198,-7.006602837565775,synthetic projection; local uncertainty not quantified
+E14001517,Stockport,North West,England,0.43298865392637753,9.301873941484498,-243.1105221619458,46548.54028878361,1.7388709444328598,synthetic projection; local uncertainty not quantified
+E14001237,Filton and Bradley Stoke,South West,England,0.4472021135095643,9.301488104649586,-232.73779500813393,48078.5556545537,0.0,synthetic projection; local uncertainty not quantified
+E14001229,Erith and Thamesmead,London,England,0.5420170286917906,9.207422284249924,-198.5957887653474,58867.40196753619,0.0,synthetic projection; local uncertainty not quantified
+E14001458,Rutland and Stamford,East Midlands,England,0.40461901425428654,9.199529161146993,-236.72907200942726,43982.57858273247,0.0,synthetic projection; local uncertainty not quantified
+E14001582,Wetherby and Easingwold,Yorkshire and the Humber,England,0.3922808640201074,9.158815909565899,-244.91672587228211,42830.958487809636,0.0,synthetic projection; local uncertainty not quantified
+E14001300,Ilford North,London,England,0.4393130160751236,8.579870018772272,-212.11199334761363,51202.75891288929,0.0,synthetic projection; local uncertainty not quantified
+E14001217,East Wiltshire,South West,England,0.37671535455580696,8.318456104303422,-235.60790602056997,45286.691404300276,0.0,synthetic projection; local uncertainty not quantified
+E14001311,Kettering,East Midlands,England,0.41034471064782985,8.271837195806956,-244.7486561689621,49607.44523064792,9.69656646202484,synthetic projection; local uncertainty not quantified
+E14001077,Basildon and Billericay,Eastern,England,0.4107542676838192,7.915598303797893,-215.96193996182708,51891.75245120004,0.0,synthetic projection; local uncertainty not quantified
+E14001176,Colchester,Eastern,England,0.380728488924198,7.599871973812936,-218.0912865411095,50096.69771228824,0.25518821197978897,synthetic projection; local uncertainty not quantified
+E14001480,South Basildon and East Thurrock,Eastern,England,0.3285798875608135,7.238346385354271,-242.13910082161016,45394.33042685641,0.0,synthetic projection; local uncertainty not quantified
+E14001460,Salisbury,South West,England,0.32474992201369196,7.033854240457951,-257.8170130094559,46169.555255462416,6.172257066960519,synthetic projection; local uncertainty not quantified
+E14001246,Gillingham and Rainham,South East,England,0.31880770982768875,6.966337883698243,-234.63458395868528,45764.03199932678,0.0,synthetic projection; local uncertainty not quantified
+S14000105,Stirling and Strathallan,Scotland,Scotland,0.33319812249353187,6.938085378712943,-224.70451940730197,48024.50594162941,0.0,synthetic projection; local uncertainty not quantified
+E14001357,Melton and Syston,East Midlands,England,0.2858622876509677,6.594079842267436,-241.15838128064595,43351.35371255549,0.0,synthetic projection; local uncertainty not quantified
+E14001576,West Ham and Beckton,London,England,0.41148921585952347,6.5925152287918,-175.30967291457898,62417.6359976246,6.853945931706058,synthetic projection; local uncertainty not quantified
+E14001457,Rushcliffe,East Midlands,England,0.33848785902400674,6.556405176883218,-213.12984674037625,51627.0501733874,0.0,synthetic projection; local uncertainty not quantified
+E14001401,North West Cambridgeshire,Eastern,England,0.3410903037885638,6.38672859636269,-219.95358394432992,53406.105902608484,0.0,synthetic projection; local uncertainty not quantified
+E14001134,Bristol North West,South West,England,0.29751674602459866,6.193991107812087,-223.159583563099,48033.12449857406,0.0,synthetic projection; local uncertainty not quantified
+E14001080,Bath,South West,England,0.3030943929770625,6.181007627326564,-293.1546982643572,49036.404944246635,68.16448120712599,synthetic projection; local uncertainty not quantified
+E14001115,Bournemouth East,South West,England,0.3089399085064706,6.091831413472115,-318.17520254138185,50713.7981237052,146.78795571860638,synthetic projection; local uncertainty not quantified
+E14001589,Wirral West,North West,England,0.24925871088896237,6.046383901251671,-247.43368257868553,41224.4268574086,0.0,synthetic projection; local uncertainty not quantified
+E14001498,South West Wiltshire,South West,England,0.26607944109038634,5.992975129513228,-238.44496853938884,44398.555865857285,0.0,synthetic projection; local uncertainty not quantified
+E14001605,York Outer,Yorkshire and the Humber,England,0.25409577931081445,5.96191293292425,-259.4104556592429,42619.84067355096,-2.5326616547229546,synthetic projection; local uncertainty not quantified
+E14001354,Manchester Withington,North West,England,0.24000455989258765,5.739726956449808,-227.84863953397897,41814.63015812822,0.0,synthetic projection; local uncertainty not quantified
+E14001540,Taunton and Wellington,South West,England,0.25113009533602815,5.443332025788291,-228.1763951951864,46135.362338045146,0.0,synthetic projection; local uncertainty not quantified
+E14001069,Ashford,South East,England,0.2671275388640674,5.366075026153354,-227.533443149968,49780.805814702995,0.0,synthetic projection; local uncertainty not quantified
+E14001529,Stroud,South West,England,0.25266627598710206,5.312603067540463,-230.47770141440228,47559.788069029804,0.0,synthetic projection; local uncertainty not quantified
+E14001121,Braintree,Eastern,England,0.26990319677427455,5.253671488124263,-231.39330132053306,51374.2051409916,0.0,synthetic projection; local uncertainty not quantified
+E14001253,Grantham and Bourne,East Midlands,England,0.22872985929307457,5.0719465966809105,-239.3700313668513,45097.05591986235,15.156733972758877,synthetic projection; local uncertainty not quantified
+E14001476,Sleaford and North Hykeham,East Midlands,England,0.2344665208408587,4.9828355269001054,-224.1181570676877,47054.83846999938,1.2069653010827492,synthetic projection; local uncertainty not quantified
+E14001388,North Dorset,South West,England,0.19981550076717144,4.598921125810082,-239.12088787799308,43448.34262230899,0.0,synthetic projection; local uncertainty not quantified
+E14001528,Stretford and Urmston,North West,England,0.19517698311826534,4.534860392750969,-243.8035059139263,43039.24844748434,0.0,synthetic projection; local uncertainty not quantified
+E14001184,Crawley,South East,England,0.21639198925702763,4.085963446820097,-215.6522285786694,52959.844617659226,0.0,synthetic projection; local uncertainty not quantified
+E14001324,Leeds South West and Morley,Yorkshire and the Humber,England,0.18052632224591222,4.083720662309855,-245.7391418407497,44206.334657523315,0.0,synthetic projection; local uncertainty not quantified
+E14001356,Melksham and Devizes,South West,England,0.17503501859184814,3.8407115008853365,-238.60213401682495,45573.591911681,0.0,synthetic projection; local uncertainty not quantified
+E14001218,East Worthing and Shoreham,South East,England,0.16756767635566092,3.6443108289429285,-228.30666789985946,45980.62136326218,0.0,synthetic projection; local uncertainty not quantified
+E14001362,Mid Derbyshire,East Midlands,England,0.15561952153230418,3.6235117419912672,-239.0338279871847,42947.15530486591,0.0,synthetic projection; local uncertainty not quantified
+E14001322,Leeds North West,Yorkshire and the Humber,England,0.15036831523216476,3.5885656031606334,-241.4438130985977,41902.06669197511,0.0,synthetic projection; local uncertainty not quantified
+E14001236,Feltham and Heston,London,England,0.1901637603574551,3.5645779481672797,-217.55439935474743,53348.184027011506,10.86166186600631,synthetic projection; local uncertainty not quantified
+E14001599,Worthing West,South East,England,0.15667717963365446,3.483774157282549,-229.902359718072,44973.403142719064,0.0,synthetic projection; local uncertainty not quantified
+E14001447,Rochester and Strood,South East,England,0.16138354079915285,3.288936378367743,-219.4693236838374,49068.61131781619,0.0,synthetic projection; local uncertainty not quantified
+E14001489,South Norfolk,Eastern,England,0.14154146256908695,3.278223324831416,-234.86838775510535,43176.27218895033,0.0,synthetic projection; local uncertainty not quantified
+E14001513,Stafford,West Midlands,England,0.14464287766678313,3.180909220083758,-225.5026385890096,45472.18032930046,0.0,synthetic projection; local uncertainty not quantified
+E14001453,Rugby,West Midlands,England,0.16515525174913837,3.1284295565985007,-241.40503246248653,52791.74383223429,0.0,synthetic projection; local uncertainty not quantified
+E14001288,Hinckley and Bosworth,East Midlands,England,0.14030445145642548,2.890961274665027,-219.47688918423157,48532.11030046828,0.0,synthetic projection; local uncertainty not quantified
+E14001473,Shrewsbury,West Midlands,England,0.13536507800350148,2.867737935934965,-228.0294142247831,47202.736452056095,0.0,synthetic projection; local uncertainty not quantified
+E14001519,Stockton West,North East,England,0.11736255512916234,2.8186654650126366,-243.01015954338746,41637.631916931365,0.0,synthetic projection; local uncertainty not quantified
+E14001579,West Worcestershire,West Midlands,England,0.12345400081245393,2.6855991010084566,-224.2194624840933,45968.88670617156,0.0,synthetic projection; local uncertainty not quantified
+E14001560,Wakefield and Rothwell,Yorkshire and the Humber,England,0.12398969655252225,2.558710790322117,-227.17225866173237,48457.878483762965,0.0,synthetic projection; local uncertainty not quantified
+E14001156,Central Suffolk and North Ipswich,Eastern,England,0.11249408149504908,2.5576767855711457,-239.15181923023093,43982.91532756295,0.0,synthetic projection; local uncertainty not quantified
+E14001316,Kingswinford and South Staffordshire,West Midlands,England,0.10146057396848718,2.4400954776204333,-248.64565941371134,41580.57539102156,0.0,synthetic projection; local uncertainty not quantified
+E14001483,South Derbyshire,East Midlands,England,0.11078338163010118,2.3838956890696603,-233.83692367392058,46471.57261873968,-25.951073993708626,synthetic projection; local uncertainty not quantified
+E14001133,Bristol North East,South West,England,0.10607701574220135,2.363749655463989,-265.78490107182995,44876.58644264471,66.82592320986599,synthetic projection; local uncertainty not quantified
+E14001443,Ribble Valley,North West,England,0.11286164415538219,2.34458600623404,-242.25262767728478,48137.13118447922,0.0,synthetic projection; local uncertainty not quantified
+E14001578,West Suffolk,Eastern,England,0.11399124669463401,2.287294867890016,-230.8407227156251,49836.70811091736,-5.561544591450494,synthetic projection; local uncertainty not quantified
+E14001130,Brighton Pavilion,South East,England,0.11914354544251024,2.260105728066498,-181.51634059972235,52715.916765733156,0.0,synthetic projection; local uncertainty not quantified
+E14001530,Suffolk Coastal,Eastern,England,0.09669157690947604,2.138746071850709,-230.60632540564177,45209.470250858925,0.0,synthetic projection; local uncertainty not quantified
+E14001572,Wells and Mendip Hills,South West,England,0.08900528648005071,2.125389153581064,-248.09321867780164,41877.17168410588,0.0,synthetic projection; local uncertainty not quantified
+E14001225,Enfield North,London,England,0.1105102020019435,2.037684960366706,-204.52002740578047,54233.21276418306,0.0,synthetic projection; local uncertainty not quantified
+E14001441,Redditch,West Midlands,England,0.08255417530513726,1.7571364829449119,-239.12063254517085,46982.22141900938,0.0,synthetic projection; local uncertainty not quantified
+E14001247,Glastonbury and Somerton,South West,England,0.06993317488628514,1.7052931828806883,-243.3301667770543,41009.47308553103,0.0,synthetic projection; local uncertainty not quantified
+E14001170,Chorley,North West,England,0.07449410131598846,1.6077488961712392,-228.53610469530585,46334.41297542909,0.0,synthetic projection; local uncertainty not quantified
+E14001542,Tewkesbury,South West,England,0.07053630336058148,1.5511072119646983,-234.67250177971817,45474.80845713895,0.0,synthetic projection; local uncertainty not quantified
+E14001146,Bury St Edmunds and Stowmarket,Eastern,England,0.07117601881781127,1.431680915133796,-215.44995384700837,49715.001482128166,0.0,synthetic projection; local uncertainty not quantified
+E14001157,Chatham and Aylesford,South East,England,0.06352977410021693,1.2760448313579649,-224.48883369835164,49786.475003866944,0.0,synthetic projection; local uncertainty not quantified
+E14001276,Hayes and Harlington,London,England,0.07340244807161367,1.202761325037462,-256.00321349610005,61028.27430814458,515.7557706454072,synthetic projection; local uncertainty not quantified
+E14001514,Staffordshire Moorlands,West Midlands,England,0.049841594710888816,1.1613436108323028,-237.23187577430699,42917.18165579671,0.0,synthetic projection; local uncertainty not quantified
+E14001154,Castle Point,Eastern,England,0.04888060651238707,1.1064977032559382,-232.8579850273108,44175.96744082961,0.0,synthetic projection; local uncertainty not quantified
+E14001302,Ipswich,Eastern,England,0.0538910053733082,1.0982575706009186,-324.22634024409746,49069.55054616323,466.7211750783109,synthetic projection; local uncertainty not quantified
+E14001597,Worcester,West Midlands,England,0.04383533608275567,0.9621422569025131,-244.24101407741287,45560.1401645923,0.0,synthetic projection; local uncertainty not quantified
+E14001177,Colne Valley,Yorkshire and the Humber,England,0.03688857331270273,0.8170049856279669,-239.1731221202635,45150.97699722042,0.0,synthetic projection; local uncertainty not quantified
+E14001321,Leeds North East,Yorkshire and the Humber,England,0.03471707261125087,0.7314937193183753,-226.7745873753493,47460.52043153718,0.0,synthetic projection; local uncertainty not quantified
+E14001569,Waveney Valley,Eastern,England,0.01870481707187382,0.45632373516141617,-251.30140726896298,40990.23484995216,0.0,synthetic projection; local uncertainty not quantified
+E14001602,Wythenshawe and Sale East,North West,England,0.020425902502570786,0.4335807321690015,-227.93588761391484,47109.802136247046,0.0,synthetic projection; local uncertainty not quantified
+E14001330,Lewes,South East,England,0.018297182406113565,0.39985086202537246,-228.96694289726028,45760.01740607107,0.0,synthetic projection; local uncertainty not quantified
+E14001455,Runcorn and Helsby,North West,England,0.014796879490312914,0.33978401719493606,-237.9493715729291,43547.89731567586,0.0,synthetic projection; local uncertainty not quantified
+E14001472,Shipley,Yorkshire and the Humber,England,0.01317931178829476,0.30025300201860783,-228.96016559097234,43894.02170732664,0.0,synthetic projection; local uncertainty not quantified
+E14001185,Crewe and Nantwich,North West,England,0.012263440811678478,0.24503104473720944,-221.11352580322364,50048.51864722185,0.0,synthetic projection; local uncertainty not quantified
+E14001390,North East Cambridgeshire,Eastern,England,0.00873133840691968,0.1932194036621588,-230.93578243912825,45188.72453506943,0.0,synthetic projection; local uncertainty not quantified
+E14001491,South Ribble,North West,England,0.004517472874579015,0.09959174863497264,-229.0335841067874,45359.91120244935,0.0,synthetic projection; local uncertainty not quantified
+E14001189,Dagenham and Rainham,London,England,0.0016032310390413453,0.028853469927284495,-201.302224219516,55564.583500069566,0.0,synthetic projection; local uncertainty not quantified
+E14001088,Bexhill and Battle,South East,England,-0.003226189653818663,-0.07672940878721497,-241.28629970570856,42046.32493344881,-0.0,synthetic projection; local uncertainty not quantified
+E14001375,Newark,East Midlands,England,-0.0063327616963774576,-0.1177141333060417,-211.63659710878753,53797.80251121661,-0.0,synthetic projection; local uncertainty not quantified
+E14001291,Honiton and Sidmouth,South West,England,-0.011927361525374049,-0.2877313850965103,-244.7403216172672,41453.11267094966,-0.0,synthetic projection; local uncertainty not quantified
+E14001308,Keighley and Ilkley,Yorkshire and the Humber,England,-0.014403913911475212,-0.3358527022607921,-239.09236599861583,42887.592728941236,-0.0,synthetic projection; local uncertainty not quantified
+E14001301,Ilford South,London,England,-0.024394815432740746,-0.4368387415383124,-194.51238628256442,55843.983404116705,-138.47560578884358,synthetic projection; local uncertainty not quantified
+E14001598,Worsley and Eccles,North West,England,-0.022788813433240518,-0.4919553461578091,-236.32592548113823,46322.93075219542,-0.0,synthetic projection; local uncertainty not quantified
+E14001451,Rother Valley,Yorkshire and the Humber,England,-0.027001873073939447,-0.6507739609696733,-237.83531361044294,41491.93835860584,-0.0,synthetic projection; local uncertainty not quantified
+E14001571,Wellingborough and Rushden,East Midlands,England,-0.03306527079028154,-0.6587268835689373,-230.39047560135816,50195.72088987194,-103.1980456549414,synthetic projection; local uncertainty not quantified
+E14001325,Leeds West and Pudsey,Yorkshire and the Humber,England,-0.038413660979412435,-0.8281143582263663,-335.12666900866424,46386.90369007224,-543.9591132862887,synthetic projection; local uncertainty not quantified
+E14001127,Bridlington and The Wolds,Yorkshire and the Humber,England,-0.036299364394690434,-0.8539789292913704,-234.4887344470316,42506.15928523149,-0.0,synthetic projection; local uncertainty not quantified
+E14001544,Thirsk and Malton,Yorkshire and the Humber,England,-0.040501790112660134,-0.878699750097668,-224.68256914355436,46092.86631543748,-0.0,synthetic projection; local uncertainty not quantified
+E14001459,Salford,North West,England,-0.049900939437718166,-0.9887757719059748,-219.52065674638996,50467.39701310499,-0.0,synthetic projection; local uncertainty not quantified
+E14001126,Bridgwater,South West,England,-0.050479555379822266,-1.0469220849174605,-339.60476251230006,48217.10813732818,-1051.514256690528,synthetic projection; local uncertainty not quantified
+E14001464,Selby,Yorkshire and the Humber,England,-0.058337948536496986,-1.103991106736743,-233.45664561493848,52842.77036337415,-0.0,synthetic projection; local uncertainty not quantified
+E14001564,Warrington North,North West,England,-0.05305451228586368,-1.145045299810521,-232.61302807645293,46333.98547170404,-0.0,synthetic projection; local uncertainty not quantified
+E14001575,West Dorset,South West,England,-0.04984060816211473,-1.1552533893043302,-235.41509027774967,43142.57687841775,-0.0,synthetic projection; local uncertainty not quantified
+E14001084,Bedford,Eastern,England,-0.06068928506303212,-1.2327108040667767,-223.3238783332807,49232.37864291854,-0.0,synthetic projection; local uncertainty not quantified
+E14001092,Birmingham Edgbaston,West Midlands,England,-0.08384395569600656,-1.533178976112342,-183.92989906755113,54686.34582285257,-0.0,synthetic projection; local uncertainty not quantified
+E14001147,Calder Valley,Yorkshire and the Humber,England,-0.07778825343798948,-1.5509544546480074,-215.98061062613687,50155.085602203384,-0.0,synthetic projection; local uncertainty not quantified
+E14001166,Chichester,South East,England,-0.08475972499481099,-1.6333711981528878,-216.78788344748773,51892.50618026219,-0.0,synthetic projection; local uncertainty not quantified
+E14001585,Wigan,North West,England,-0.0875895982235978,-1.823250196920073,-223.6730247272494,48040.36131275818,-0.0,synthetic projection; local uncertainty not quantified
+E14001155,Central Devon,South West,England,-0.08146381508895222,-1.8746731404143815,-234.5231341427154,43454.9433353194,-34.38950071552936,synthetic projection; local uncertainty not quantified
+E14001504,Southport,North West,England,-0.10919632891038078,-2.5352516894782613,-239.8678931256638,43071.19855735218,-0.0,synthetic projection; local uncertainty not quantified
+E14001248,Gloucester,South West,England,-0.1380272759906825,-2.790124091175387,-221.9531646390224,49469.941651425324,-0.0,synthetic projection; local uncertainty not quantified
+E14001144,Bury North,North West,England,-0.13736238483294677,-2.986025933735838,-226.20588652235753,46001.73872605711,-0.0,synthetic projection; local uncertainty not quantified
+E14001232,Exmouth and Exeter East,South West,England,-0.13909419532743403,-3.0645904641708293,-230.57015990670467,45387.53120641457,-0.0,synthetic projection; local uncertainty not quantified
+E14001140,Broxtowe,East Midlands,England,-0.14837620825460476,-3.1079891280951317,-216.02276869999264,47740.25974329701,-0.0,synthetic projection; local uncertainty not quantified
+E14001145,Bury South,North West,England,-0.14726182048310238,-3.1663283384663496,-230.69708069591985,46508.70179636218,-0.0,synthetic projection; local uncertainty not quantified
+E14001368,Middlesbrough South and East Cleveland,North East,England,-0.1335553289861679,-3.1963120126705364,-240.24158734114098,41784.19642911572,-0.0,synthetic projection; local uncertainty not quantified
+E14001112,Bolton West,North West,England,-0.14088110696728395,-3.260644722480803,-237.119657745101,43206.518636012916,-0.0,synthetic projection; local uncertainty not quantified
+E14001487,South Holland and The Deepings,East Midlands,England,-0.1708561581433399,-3.314828528924174,-221.78546726864084,51542.985301502515,-0.0,synthetic projection; local uncertainty not quantified
+E14001431,Portsmouth North,South East,England,-0.15614879046785338,-3.374400659580036,-237.091137367558,46274.52582565788,-0.0,synthetic projection; local uncertainty not quantified
+E14001250,Goole and Pocklington,Yorkshire and the Humber,England,-0.1760750624857365,-3.5978958972047486,-219.79887013289843,48938.34271929087,-0.0,synthetic projection; local uncertainty not quantified
+E14001501,Southend East and Rochford,Eastern,England,-0.1722131981519629,-3.6000084621030095,-219.71516151928085,47836.88704202697,-0.0,synthetic projection; local uncertainty not quantified
+E14001193,Derby North,East Midlands,England,-0.16186486354262158,-3.6778171380449978,-238.68260655663153,44011.123301432934,-0.0,synthetic projection; local uncertainty not quantified
+S14000027,Na h-Eileanan an Iar,Scotland,Scotland,-0.1729678799097788,-3.7296306047163243,-280.6381867290882,46376.67861558497,-0.0,synthetic projection; local uncertainty not quantified
+E14001374,New Forest West,South East,England,-0.16237525387317595,-3.7618985468686867,-250.50506283806382,43163.113478520885,-0.0,synthetic projection; local uncertainty not quantified
+E14001273,Harwich and North Essex,Eastern,England,-0.2015638340387207,-3.889717927308803,-208.01275920258075,51819.653199937195,-0.0,synthetic projection; local uncertainty not quantified
+E14001228,Erewash,East Midlands,England,-0.1936331092148977,-4.3707453711870805,-247.36607540109142,44302.079570082016,-0.0,synthetic projection; local uncertainty not quantified
+S14000095,Livingston,Scotland,Scotland,-0.21000273356156923,-4.524566121713858,-272.8645565225046,46413.89426352829,-28.39454979306252,synthetic projection; local uncertainty not quantified
+E14001064,Aldridge-Brownhills,West Midlands,England,-0.20101612093080778,-4.618562629062771,-237.46834956484693,43523.52389158774,-0.0,synthetic projection; local uncertainty not quantified
+E14001239,Folkestone and Hythe,South East,England,-0.22213411599292673,-4.714023212431514,-220.85138361802035,47121.98179404996,-0.0,synthetic projection; local uncertainty not quantified
+E14001163,Chester North and Neston,North West,England,-0.21655569895863183,-4.7156677398633,-224.48570827151542,45922.594827452675,-0.0,synthetic projection; local uncertainty not quantified
+E14001522,Stoke-on-Trent South,West Midlands,England,-0.20272253488382824,-4.768694422747595,-242.04172954086542,42511.118749149144,-0.0,synthetic projection; local uncertainty not quantified
+E14001285,Hexham,North East,England,-0.22411470209419007,-4.783502475097705,-238.91555331931787,46851.59112196602,-0.0,synthetic projection; local uncertainty not quantified
+E14001222,Ellesmere Port and Bromborough,North West,England,-0.22644955455950838,-4.910292708891067,-229.90904743043106,46117.32293463405,-0.0,synthetic projection; local uncertainty not quantified
+E14001497,South West Norfolk,Eastern,England,-0.23397767246010748,-4.9752589599902395,-223.80875623205787,47028.24000553461,-0.0,synthetic projection; local uncertainty not quantified
+E14001329,Leigh and Atherton,North West,England,-0.2608875173309278,-5.021847889832375,-226.7642333126922,51950.50169861596,-10.84249432443817,synthetic projection; local uncertainty not quantified
+E14001129,Brighton Kemptown and Peacehaven,South East,England,-0.24428811614202936,-5.262437075114613,-228.2330336093184,46421.09970250027,-11.62962961971542,synthetic projection; local uncertainty not quantified
+E14001079,Bassetlaw,East Midlands,England,-0.25985359920297213,-5.432870551266914,-219.63573793917553,47829.88969659433,-0.0,synthetic projection; local uncertainty not quantified
+E14001381,Newton Abbot,South West,England,-0.24894377650855856,-5.637647230045346,-231.24768658010385,44157.38806462288,-0.0,synthetic projection; local uncertainty not quantified
+E14001287,High Peak,East Midlands,England,-0.26140975573594655,-5.71355989298246,-239.25273316401126,45752.518680519424,-0.0,synthetic projection; local uncertainty not quantified
+E14001595,Wolverhampton South East,West Midlands,England,-0.3013696672658616,-5.887402817379582,-484.46086977341264,51188.8988428344,-230.16227366673067,synthetic projection; local uncertainty not quantified
+E14001151,Canterbury,South East,England,-0.32275534935661215,-5.957104266387049,-182.82190014316487,54179.90602879971,-0.0,synthetic projection; local uncertainty not quantified
+E14001380,Newcastle-under-Lyme,West Midlands,England,-0.2675139467649323,-5.993207264173003,-243.09281875925686,44636.19143694779,-0.0,synthetic projection; local uncertainty not quantified
+E14001429,Poole,South West,England,-0.2980101988435334,-6.031791147538306,-218.31856747787424,49406.58447120758,-0.0,synthetic projection; local uncertainty not quantified
+E14001073,Barking,London,England,-0.33078524625797134,-6.042586534791818,-197.32044625279045,54742.32670949539,-3.34716556351476,synthetic projection; local uncertainty not quantified
+E14001509,St Helens North,North West,England,-0.2754379581005002,-6.074234950183698,-230.90552662726904,45345.29210006446,-0.0,synthetic projection; local uncertainty not quantified
+E14001577,West Lancashire,North West,England,-0.2697670136675839,-6.10927891927854,-231.4826770348614,44156.931977078784,-0.0,synthetic projection; local uncertainty not quantified
+E14001499,Southampton Itchen,South East,England,-0.2885814952861815,-6.1845167007780075,-252.22724741856933,46661.931602493394,-0.0,synthetic projection; local uncertainty not quantified
+E14001107,Blyth and Ashington,North East,England,-0.3036322889634681,-6.331545990709263,-217.89155032694373,47955.47397255106,-0.0,synthetic projection; local uncertainty not quantified
+E14001601,Wyre Forest,West Midlands,England,-0.30714525289361805,-6.444350348020057,-218.22797835238393,47661.166185352486,-0.0,synthetic projection; local uncertainty not quantified
+E14001350,Makerfield,North West,England,-0.3225488840576102,-6.54245483236302,-224.0005803218738,49300.895813920535,-0.0,synthetic projection; local uncertainty not quantified
+E14001450,Rossendale and Darwen,North West,England,-0.3203376190074924,-6.5754467896521405,-226.5256233345711,48717.23994658608,-0.0,synthetic projection; local uncertainty not quantified
+E14001243,Gainsborough,East Midlands,England,-0.3085632533690285,-6.601014411975505,-226.79225690574933,46744.82346368395,-0.0,synthetic projection; local uncertainty not quantified
+E14001428,"Pontefract, Castleford and Knottingley",Yorkshire and the Humber,England,-0.3057613858077442,-6.717741731403316,-232.0002235767372,45515.50179108651,-0.0,synthetic projection; local uncertainty not quantified
+E14001398,North Shropshire,West Midlands,England,-0.3643024092370422,-6.729621876890844,-210.26851390470526,54134.157297609374,-10.109412908056441,synthetic projection; local uncertainty not quantified
+E14001391,North East Derbyshire,East Midlands,England,-0.318432414115778,-6.987726323594195,-234.19753879435842,45570.24694006471,-0.0,synthetic projection; local uncertainty not quantified
+E14001408,Norwich North,Eastern,England,-0.3275454893460323,-7.059800780845608,-243.13567971818827,46395.854431858286,-0.0,synthetic projection; local uncertainty not quantified
+E14001554,Truro and Falmouth,South West,England,-0.31410743167446714,-7.181691503203846,-230.59422885878857,43737.249300438445,-0.0,synthetic projection; local uncertainty not quantified
+E14001548,Tiverton and Minehead,South West,England,-0.3166812664145162,-7.350965662484007,-240.83627103150283,43080.22659263853,-0.0,synthetic projection; local uncertainty not quantified
+E14001216,East Thanet,South East,England,-0.3538860656818174,-7.402342724224604,-215.7977008243461,47807.30626315158,-0.0,synthetic projection; local uncertainty not quantified
+E14001342,Loughborough,East Midlands,England,-0.3426456087443626,-7.449544326422573,-236.92871920361316,45995.512440813705,-0.0,synthetic projection; local uncertainty not quantified
+E14001307,Jarrow and Gateshead East,North East,England,-0.3303306706251834,-7.514137840361401,-231.69564013697575,43961.22052098205,-0.0,synthetic projection; local uncertainty not quantified
+E14001377,Newcastle upon Tyne Central and West,North East,England,-0.43500084803750066,-7.631439677651164,-191.9322365390188,57001.151343882084,-8.623415783320757,synthetic projection; local uncertainty not quantified
+E14001106,Blaydon and Consett,North East,England,-0.34844874157368944,-7.721989412626804,-232.64908130371126,45124.21902624145,-0.0,synthetic projection; local uncertainty not quantified
+E14001500,Southampton Test,South East,England,-0.37878694107752586,-7.773449097632109,-259.5303550619143,48728.297608960886,-0.0,synthetic projection; local uncertainty not quantified
+E14001171,Christchurch,South West,England,-0.3245546632386382,-7.795334732799431,-244.60311961466658,41634.4742545886,9.01207897318144,synthetic projection; local uncertainty not quantified
+E14001584,Widnes and Halewood,North West,England,-0.33507867280364995,-7.834504711890365,-258.12784197716013,42769.60511557339,-3.091142224257966,synthetic projection; local uncertainty not quantified
+E14001444,Richmond and Northallerton,Yorkshire and the Humber,England,-0.39602551379169193,-7.973357803506544,-222.8719604523669,49668.59929671371,-0.0,synthetic projection; local uncertainty not quantified
+E14001389,North Durham,North East,England,-0.3666168315579208,-8.157607120069713,-233.48414164745924,44941.71221557772,-0.0,synthetic projection; local uncertainty not quantified
+E14001604,York Central,Yorkshire and the Humber,England,-0.45376369361797775,-8.233773361730663,-188.99229323173248,55110.053882100154,-0.0,synthetic projection; local uncertainty not quantified
+E14001150,Cannock Chase,West Midlands,England,-0.38468496099169963,-8.30316101959139,-231.7668767377399,46329.941101230215,-0.0,synthetic projection; local uncertainty not quantified
+E14001165,Chesterfield,East Midlands,England,-0.37050358692975777,-8.376453797705881,-232.77012846527882,44231.55620236695,-0.0,synthetic projection; local uncertainty not quantified
+E14001493,South Shropshire,West Midlands,England,-0.42099427596674177,-8.459990398038796,-212.93135009769085,49762.97326109698,-0.0,synthetic projection; local uncertainty not quantified
+E14001346,Luton South and South Bedfordshire,Eastern,England,-0.42524649640387624,-8.469244188134029,-224.69661818226018,50210.67842153786,-0.0,synthetic projection; local uncertainty not quantified
+E14001152,Carlisle,North West,England,-0.42738520605070934,-8.627660540401004,-224.3278091178455,49536.62746110372,-0.0,synthetic projection; local uncertainty not quantified
+E14001087,Beverley and Holderness,Yorkshire and the Humber,England,-0.39341112800521144,-8.634127536604586,-237.48224858547584,45564.664911114145,-5.39368961101342,synthetic projection; local uncertainty not quantified
+E14001194,Derby South,East Midlands,England,-0.4499470841929809,-8.750442500453527,-309.2962964577798,51419.92352611432,-80.09060007133198,synthetic projection; local uncertainty not quantified
+E14001379,Newcastle upon Tyne North,North East,England,-0.41802512075691145,-8.768369458365536,-223.12969396873612,47674.21385946404,-0.0,synthetic projection; local uncertainty not quantified
+E14001365,Mid Norfolk,Eastern,England,-0.437239839724136,-9.0460841175029,-232.0193918835022,48334.70859265374,-0.0,synthetic projection; local uncertainty not quantified
+E14001413,Nuneaton,West Midlands,England,-0.4461835081472049,-9.272764976011615,-224.86450628295646,48117.63366174698,-0.0,synthetic projection; local uncertainty not quantified
+E14001515,Stalybridge and Hyde,North West,England,-0.42921254904915496,-9.41487422049231,-231.30859782971814,45588.77144794306,-0.0,synthetic projection; local uncertainty not quantified
+E14001244,Gateshead Central and Whickham,North East,England,-0.45179902683184914,-9.464137296252085,-256.7661441981458,47738.00428812113,-6.909204177903117,synthetic projection; local uncertainty not quantified
+E14001400,North Warwickshire and Bedworth,West Midlands,England,-0.4167081411664859,-9.546001082857122,-234.94738946645805,43652.639209817164,-0.0,synthetic projection; local uncertainty not quantified
+E14001190,Darlington,North East,England,-0.4215774045416336,-9.59867658885136,-244.82966945546573,43920.36762977159,-0.0,synthetic projection; local uncertainty not quantified
+E14001091,Birkenhead,North West,England,-0.4680999466894096,-9.68314333908861,-212.91191135169916,48341.73473398853,-0.0,synthetic projection; local uncertainty not quantified
+E14001468,Sheffield Hallam,Yorkshire and the Humber,England,-0.4942116237797543,-9.68455592210131,-212.71068427834052,51030.901959263254,-0.0,synthetic projection; local uncertainty not quantified
+E14001320,Leeds East,Yorkshire and the Humber,England,-0.48156102250145394,-9.79136213215615,-219.68221288488365,49182.22980640689,-0.0,synthetic projection; local uncertainty not quantified
+E14001396,North Norfolk,Eastern,England,-0.4299455423719793,-10.003022200623427,-230.00545113725522,42981.56434614165,-0.0,synthetic projection; local uncertainty not quantified
+E14001183,Cramlington and Killingworth,North East,England,-0.4611418950322687,-10.01818076920698,-227.20673706650683,46030.50250896718,-0.0,synthetic projection; local uncertainty not quantified
+E14001066,Amber Valley,East Midlands,England,-0.4454784650934029,-10.094351379706232,-239.29965593916984,44131.46009450359,-0.0,synthetic projection; local uncertainty not quantified
+E14001261,Halesowen,West Midlands,England,-0.42447274061096024,-10.117936108463361,-245.23740082293386,41952.502571735065,-5.216418518964888,synthetic projection; local uncertainty not quantified
+E14001135,Bristol South,South West,England,-0.4976186423382619,-10.2197614708748,-239.00847476353337,48691.80594443623,-11.524703685416165,synthetic projection; local uncertainty not quantified
+E14001352,Manchester Central,North West,England,-0.5682020026772788,-10.221212848381418,-283.9144810260875,55590.46769750584,1.7124732671156768,synthetic projection; local uncertainty not quantified
+E14001510,St Helens South and Whiston,North West,England,-0.45585835069028874,-10.35987845353056,-237.1484705947718,44002.287549516186,-0.0,synthetic projection; local uncertainty not quantified
+E14001319,Leeds Central and Headingley,Yorkshire and the Humber,England,-0.49315909312814193,-10.384708124527469,-212.95905886514353,47488.9700523559,-0.0,synthetic projection; local uncertainty not quantified
+E14001372,Morecambe and Lunesdale,North West,England,-0.46581428574463,-10.401826455577721,-228.25295339838115,44781.97052545985,-0.0,synthetic projection; local uncertainty not quantified
+E14001418,Ossett and Denby Dale,Yorkshire and the Humber,England,-0.46106237670486044,-10.460793153810638,-235.0771830991459,44075.278989424,-0.0,synthetic projection; local uncertainty not quantified
+E14001524,Stourbridge,West Midlands,England,-0.4404103353366827,-10.470145884889623,-244.7240179878064,42063.43829194177,-0.0,synthetic projection; local uncertainty not quantified
+E14001109,Bolsover,East Midlands,England,-0.49037777240455876,-10.556151641766993,-224.43836090574348,46454.21826495044,-0.0,synthetic projection; local uncertainty not quantified
+E14001409,Norwich South,Eastern,England,-0.522965306872462,-10.562695951090372,-224.87880515814655,49510.58984316187,-0.0,synthetic projection; local uncertainty not quantified
+E14001345,Luton North,Eastern,England,-0.4923004135702245,-10.598035387941927,-225.81116687410574,46452.044699751306,-0.0,synthetic projection; local uncertainty not quantified
+E14001323,Leeds South,Yorkshire and the Humber,England,-0.638286738642166,-10.697718569684433,-245.36382169653908,59665.68801416829,-0.0,synthetic projection; local uncertainty not quantified
+E14001436,Rawmarsh and Conisbrough,Yorkshire and the Humber,England,-0.46931726002588936,-10.815018642237591,-239.2495448976743,43394.95617631124,-0.0,synthetic projection; local uncertainty not quantified
+E14001378,Newcastle upon Tyne East and Wallsend,North East,England,-0.6120349951818352,-10.84020905572621,-214.81553603354615,56459.704055110924,-0.0,synthetic projection; local uncertainty not quantified
+E14001518,Stockton North,North East,England,-0.4947978651944797,-10.922528494112923,-241.0106183567162,45300.67057835264,-0.0,synthetic projection; local uncertainty not quantified
+E14001255,Great Grimsby and Cleethorpes,Yorkshire and the Humber,England,-0.5404380368328945,-11.03909331978771,-226.26004211237174,48956.74138963502,-0.0,synthetic projection; local uncertainty not quantified
+E14001355,Mansfield,East Midlands,England,-0.5449977224144389,-11.294986116324027,-226.75777154096852,48251.29635412153,-0.0,synthetic projection; local uncertainty not quantified
+E14001113,Bootle,North West,England,-0.5653925912997145,-11.335362095359631,-296.3892809379731,49878.65288671898,-54.1031518292428,synthetic projection; local uncertainty not quantified
+E14001484,South Devon,South West,England,-0.5301375098684075,-11.484609351172502,-229.6361838598056,46160.69155319454,-0.0,synthetic projection; local uncertainty not quantified
+E14001318,Lancaster and Wyre,North West,England,-0.5515657966083974,-11.553832638850853,-214.9572730833485,47738.773258122616,-0.0,synthetic projection; local uncertainty not quantified
+E14001336,Lincoln,East Midlands,England,-0.5639401259073262,-11.577759934664444,-265.02338429213523,48708.91511741048,-0.0,synthetic projection; local uncertainty not quantified
+E14001196,Dewsbury and Batley,Yorkshire and the Humber,England,-0.5472257014756678,-11.638153441748566,-221.3158318350859,47019.976512137335,-0.0,synthetic projection; local uncertainty not quantified
+E14001467,Sheffield Central,Yorkshire and the Humber,England,-0.596851511672898,-11.787633228429852,-181.0567163066157,50633.702296860516,-0.0,synthetic projection; local uncertainty not quantified
+E14001541,Telford,West Midlands,England,-0.5668783459325488,-11.981417231641702,-229.0893788071558,47313.1295716404,-0.0,synthetic projection; local uncertainty not quantified
+E14001338,Liverpool Riverside,North West,England,-0.7067610219013225,-12.033019013485784,-203.27623037401406,58735.13713468192,-0.0,synthetic projection; local uncertainty not quantified
+E14001297,Huddersfield,Yorkshire and the Humber,England,-0.6503113572484283,-12.044030327300666,-220.0723053890751,53994.496823404916,-0.0,synthetic projection; local uncertainty not quantified
+E14001075,Barnsley South,Yorkshire and the Humber,England,-0.6080489577187604,-12.169228865951698,-213.8956341811744,49966.10421388503,-0.0,synthetic projection; local uncertainty not quantified
+E14001173,City of Durham,North East,England,-0.6375508114609305,-12.195059773609962,-193.4113420991687,52279.43308983091,-0.0,synthetic projection; local uncertainty not quantified
+E14001097,Birmingham Northfield,West Midlands,England,-0.5991167084450854,-12.201543237340573,-225.95207369990345,49101.715806866065,-0.0,synthetic projection; local uncertainty not quantified
+E14001340,Liverpool Wavertree,North West,England,-0.6385213262478308,-12.28295142260926,-206.6710872424939,51984.356550698634,-0.0,synthetic projection; local uncertainty not quantified
+E14001432,Portsmouth South,South East,England,-0.6447490815048387,-12.291025556132405,-203.80372997542207,52456.898617638275,-0.0,synthetic projection; local uncertainty not quantified
+E14001405,North West Norfolk,Eastern,England,-0.5947108255342094,-12.372935748634445,-226.0533538517829,48065.45815934148,-0.0,synthetic projection; local uncertainty not quantified
+E14001314,Kingston upon Hull North and Cottingham,Yorkshire and the Humber,England,-0.6310274908923034,-12.457615871583933,-234.74655640370267,50653.95316383848,-0.0,synthetic projection; local uncertainty not quantified
+E14001281,Hereford and South Herefordshire,West Midlands,England,-0.5947808738086116,-12.498897331973627,-229.89935176631317,47586.66768844426,-0.0,synthetic projection; local uncertainty not quantified
+E14001198,Doncaster Central,Yorkshire and the Humber,England,-0.693082371383626,-12.696943045972247,-210.0871055785608,54586.55432840483,3.2599489909880313,synthetic projection; local uncertainty not quantified
+E14001574,West Bromwich,West Midlands,England,-0.6058521507457348,-12.71870188166622,-238.72855465472156,47634.74734941777,-0.0,synthetic projection; local uncertainty not quantified
+E14001108,Bognor Regis and Littlehampton,South East,England,-0.6268864349422912,-12.751323180745183,-212.88565175596162,49162.461499596015,-0.0,synthetic projection; local uncertainty not quantified
+E14001180,Coventry East,West Midlands,England,-0.6999906299942499,-12.785233702397996,-256.18707419145005,54749.92841647938,-0.0,synthetic projection; local uncertainty not quantified
+E14001567,Washington and Gateshead South,North East,England,-0.5972078759586006,-12.902089101415118,-225.53855361892025,46287.688084024936,-0.0,synthetic projection; local uncertainty not quantified
+E14001251,Gorton and Denton,North West,England,-0.6261019213569948,-12.941315118455233,-244.7080037805792,48380.08468429372,-0.0,synthetic projection; local uncertainty not quantified
+E14001531,Sunderland Central,North East,England,-0.6031263562196093,-13.046542281436407,-269.9950347749641,46228.82777743973,-0.0,synthetic projection; local uncertainty not quantified
+E14001486,South East Cornwall,South West,England,-0.5814483489225053,-13.088029962145583,-225.73139380707923,44425.964075894095,-0.0,synthetic projection; local uncertainty not quantified
+E14001561,Wallasey,North West,England,-0.6080166034725121,-13.589968531286729,-231.89625642805703,44740.10385474702,-0.0,synthetic projection; local uncertainty not quantified
+E14001492,South Shields,North East,England,-0.5980602075922385,-13.639177778708302,-234.5157987756113,43848.69948141975,-0.0,synthetic projection; local uncertainty not quantified
+E14001425,Peterborough,Eastern,England,-0.771136844788063,-13.66829244558874,-209.4874340116949,56417.93573395023,-0.0,synthetic projection; local uncertainty not quantified
+E14001424,Penrith and Solway,North West,England,-0.6676580981756441,-13.748555841807233,-216.86068647410164,48562.05305181211,-0.0,synthetic projection; local uncertainty not quantified
+E14001199,Doncaster East and the Isle of Axholme,Yorkshire and the Humber,England,-0.6487324742185182,-13.770034075678101,-226.3210914204936,47111.90042473236,-0.0,synthetic projection; local uncertainty not quantified
+E14001104,Blackpool North and Fleetwood,North West,England,-0.6382168478994161,-13.83893162056851,-244.3561837591043,46117.494138842914,-5.96771204371237,synthetic projection; local uncertainty not quantified
+E14001240,Forest of Dean,South West,England,-0.6527164119691437,-13.921218479207669,-244.94658330233665,46886.44265902601,-0.0,synthetic projection; local uncertainty not quantified
+E14001304,Isle of Wight West,South East,England,-0.48751146117853783,-13.987004656306572,-266.6666950087676,34854.6006209217,-0.0,synthetic projection; local uncertainty not quantified
+E14001422,Pendle and Clitheroe,North West,England,-0.6928715794905927,-14.126932596891127,-220.6845057135113,49046.14464169461,-0.0,synthetic projection; local uncertainty not quantified
+E14001440,Redcar,North East,England,-0.6225968780138739,-14.163151585055065,-230.55682983638386,43958.922156198416,-0.0,synthetic projection; local uncertainty not quantified
+E14001317,Knowsley,North West,England,-0.5910361531906668,-14.164608358985395,-259.7126550077165,41726.26155355293,-0.0,synthetic projection; local uncertainty not quantified
+E14001387,North Devon,South West,England,-0.6517851591362609,-14.249364571767927,-225.28143409462845,45741.349086374976,-0.0,synthetic projection; local uncertainty not quantified
+E14001341,Liverpool West Derby,North West,England,-0.6197741030702115,-14.252603972344284,-237.4391404938926,43484.9732913943,-0.0,synthetic projection; local uncertainty not quantified
+E14001099,Birmingham Selly Oak,West Midlands,England,-0.6995784893135906,-14.475830696995368,-196.42868890296592,48327.34673104435,-0.8653398247425608,synthetic projection; local uncertainty not quantified
+E14001219,Eastbourne,South East,England,-0.7055926007434171,-14.812614913157685,-211.37481430353407,47634.57396820979,-0.0,synthetic projection; local uncertainty not quantified
+E14001282,Herne Bay and Sandwich,South East,England,-0.6911306848885214,-14.833987307855173,-225.03929227852637,46591.02576706,-0.0,synthetic projection; local uncertainty not quantified
+E14001452,Rotherham,Yorkshire and the Humber,England,-0.7472238719373232,-14.884641414326154,-220.3933379306114,50200.99921373557,-0.0,synthetic projection; local uncertainty not quantified
+E14001415,Oldham East and Saddleworth,North West,England,-0.7584699729409671,-14.937994975147145,-210.72977971649792,50774.5500117559,-0.0,synthetic projection; local uncertainty not quantified
+E14001508,St Austell and Newquay,South West,England,-0.7181704074369799,-15.040619645205986,-218.11935215726425,47748.724745252635,-0.0,synthetic projection; local uncertainty not quantified
+E14001181,Coventry North West,West Midlands,England,-0.8301604906036496,-15.166833082802965,-214.00415117133738,54735.25594113208,-0.0,synthetic projection; local uncertainty not quantified
+E14001411,Nottingham North and Kimberley,East Midlands,England,-0.7333054732859439,-15.303321423423819,-225.00629663693877,47918.059942433145,-0.0,synthetic projection; local uncertainty not quantified
+E14001367,Middlesbrough and Thornaby East,North East,England,-0.7199956415710717,-15.362924831171746,-263.22729618571833,46865.79212508956,-0.0,synthetic projection; local uncertainty not quantified
+E14001562,Walsall and Bloxwich,West Midlands,England,-0.7621458514841107,-15.368269045926636,-244.0731513859032,49592.1726257205,-0.0,synthetic projection; local uncertainty not quantified
+E14001469,Sheffield Heeley,Yorkshire and the Humber,England,-0.7689273411157824,-15.377246443791208,-269.80891990957736,50004.22825545911,-0.0,synthetic projection; local uncertainty not quantified
+E14001095,Birmingham Hodge Hill and Solihull North,West Midlands,England,-0.7348343155959696,-15.422729115523522,-204.16116715990862,47646.19219411258,-0.0,synthetic projection; local uncertainty not quantified
+E14001068,Ashfield,East Midlands,England,-0.7357641806344714,-15.7954514186856,-230.90960385275238,46580.763102729805,-0.0,synthetic projection; local uncertainty not quantified
+E14001211,Easington,North East,England,-0.6811604361229141,-15.811129360848252,-246.806086591537,43081.074133111164,-0.0,synthetic projection; local uncertainty not quantified
+E14001339,Liverpool Walton,North West,England,-0.7364373014162368,-15.847000984885346,-233.1478365772053,46471.71424540458,-0.0,synthetic projection; local uncertainty not quantified
+E14001148,Camborne and Redruth,South West,England,-0.7627119566604231,-15.984062183729247,-228.2884354583519,47717.028868719935,-3.0954287006721133,synthetic projection; local uncertainty not quantified
+E14001295,Houghton and Sunderland South,North East,England,-0.7538896120168485,-16.14346616125905,-233.0984464371586,46699.36459036451,-0.0,synthetic projection; local uncertainty not quantified
+E14001478,Smethwick,West Midlands,England,-0.7781390156115352,-16.424786851213646,-227.97208312260057,47375.897334950045,-0.0,synthetic projection; local uncertainty not quantified
+E14001242,Fylde,North West,England,-0.8192565891054617,-16.449280059048625,-221.96110763288365,49805.0119011011,-0.0,synthetic projection; local uncertainty not quantified
+E14001328,Leicester West,East Midlands,England,-0.9310129872644087,-16.600460427354573,-356.79413407912773,56083.56414803211,-5.677692214573055,synthetic projection; local uncertainty not quantified
+E14001303,Isle of Wight East,South East,England,-0.580140643160776,-16.614382750890027,-261.1938747787458,34917.97750534536,-0.0,synthetic projection; local uncertainty not quantified
+E14001096,Birmingham Ladywood,West Midlands,England,-1.1308780699737326,-16.64163492128968,-174.2797627953537,67954.74575199327,-0.0,synthetic projection; local uncertainty not quantified
+E14001116,Bournemouth West,South West,England,-0.8550377821506371,-16.724428798490756,-231.61469747698408,51125.081307876855,-0.0,synthetic projection; local uncertainty not quantified
+E14001262,Halifax,Yorkshire and the Humber,England,-0.8294764366501418,-16.791175814003893,-237.95827600729356,49399.544489216525,-0.0,synthetic projection; local uncertainty not quantified
+E14001547,Tipton and Wednesbury,West Midlands,England,-0.8129313517215637,-16.808516454122078,-223.4041172918826,48364.25355803501,-0.0,synthetic projection; local uncertainty not quantified
+E14001114,Boston and Skegness,East Midlands,England,-0.9075032703242425,-16.857433730880807,-209.37646872424622,53834.01084720297,-0.0,synthetic projection; local uncertainty not quantified
+E14001110,Bolton North East,North West,England,-0.8506863488729584,-17.200409548246455,-232.45371539965976,49457.33102963725,-0.0,synthetic projection; local uncertainty not quantified
+E14001427,Plymouth Sutton and Devonport,South West,England,-0.9093714997874125,-17.334292589346386,-256.2317943723779,52460.83710080618,-1.866263986584596,synthetic projection; local uncertainty not quantified
+E14001103,Blackley and Middleton South,North West,England,-0.8030075067619641,-17.33493253826432,-255.6042934126605,46323.08230732614,-0.0,synthetic projection; local uncertainty not quantified
+E14001412,Nottingham South,East Midlands,England,-0.9781666137554904,-17.609376395351518,-162.18312228362873,55548.055297046434,-0.0,synthetic projection; local uncertainty not quantified
+E14001433,Preston,North West,England,-0.9516491212318612,-17.8703017141646,-288.2702969608992,53253.108786493074,-0.0,synthetic projection; local uncertainty not quantified
+E14001274,Hastings and Rye,South East,England,-1.01866198155716,-17.890515428660603,-194.5666940999722,56938.660354372114,-0.0,synthetic projection; local uncertainty not quantified
+E14001102,Blackburn,North West,England,-0.8448758702471226,-17.969473928962923,-228.37452891572113,47017.284623194486,-0.0,synthetic projection; local uncertainty not quantified
+E14001551,Torbay,South West,England,-0.9422322484090668,-18.318443466588647,-229.19043662818552,51436.26149938023,-1.8369038941340534,synthetic projection; local uncertainty not quantified
+E14001327,Leicester South,East Midlands,England,-1.044200529808016,-18.734291727767612,-201.94621505107244,55737.390288436785,-0.0,synthetic projection; local uncertainty not quantified
+E14001299,Hyndburn,North West,England,-0.8098190552136535,-18.76478142131746,-252.49166748501614,43156.327645451296,-0.0,synthetic projection; local uncertainty not quantified
+E14001343,Louth and Horncastle,East Midlands,England,-0.8779249939465423,-18.9202535400561,-218.0822957886264,46401.33347515063,-0.0,synthetic projection; local uncertainty not quantified
+S14000080,Edinburgh South,Scotland,Scotland,-1.1150872737944195,-18.96118724440847,-202.8394492516588,58808.9374057129,-0.13007310045822415,synthetic projection; local uncertainty not quantified
+E14001313,Kingston upon Hull East,Yorkshire and the Humber,England,-0.8634485790317932,-19.28030850090982,-321.9747692422951,44783.960743732285,-0.0,synthetic projection; local uncertainty not quantified
+E14001105,Blackpool South,North West,England,-0.9667962962373562,-19.377366471606482,-238.21851531169636,49893.06971378159,-0.0,synthetic projection; local uncertainty not quantified
+E14001256,Great Yarmouth,Eastern,England,-0.9447343712911219,-19.519150529891863,-220.63633749562678,48400.38350256812,-0.0,synthetic projection; local uncertainty not quantified
+E14001326,Leicester East,East Midlands,England,-0.9539461336084478,-19.524441982214597,-305.79356109151297,48859.072872731835,-0.0,synthetic projection; local uncertainty not quantified
+E14001070,Ashton-under-Lyne,North West,England,-0.9122302303809008,-19.55965492808112,-227.04295707950158,46638.36012113094,-0.0,synthetic projection; local uncertainty not quantified
+E14001506,Spen Valley,Yorkshire and the Humber,England,-0.8530427285033847,-19.608173674332424,-239.9085271579591,43504.445782221854,-0.0,synthetic projection; local uncertainty not quantified
+E14001470,Sheffield South East,Yorkshire and the Humber,England,-1.0195675853945705,-19.803491230144694,-209.23117944105647,51484.23444865085,-0.0,synthetic projection; local uncertainty not quantified
+E14001385,North Cornwall,South West,England,-0.9819067074963819,-19.819151992450653,-212.1755312739817,49543.32596421894,-0.0,synthetic projection; local uncertainty not quantified
+E14001466,Sheffield Brightside and Hillsborough,Yorkshire and the Humber,England,-1.0428684962226409,-20.200625596734437,-255.79818077225082,51625.55442793947,-0.0,synthetic projection; local uncertainty not quantified
+E14001521,Stoke-on-Trent North,West Midlands,England,-0.907039011739952,-20.352309060184893,-291.8526238640669,44566.8847233844,-4.108533753458606,synthetic projection; local uncertainty not quantified
+E14001520,Stoke-on-Trent Central,West Midlands,England,-1.0805848016904338,-20.87811296523688,-269.7302488310245,51756.82320953347,-0.0,synthetic projection; local uncertainty not quantified
+S14000090,Glenrothes and Mid Fife,Scotland,Scotland,-1.2459307752304996,-21.087320376467094,-226.1856264414302,59084.357471086085,0.08618486179704578,synthetic projection; local uncertainty not quantified
+E14001174,Clacton,Eastern,England,-1.0065667660140691,-21.346088361261202,-215.3411701992409,47154.62378769042,-0.0,synthetic projection; local uncertainty not quantified
+E14001416,"Oldham West, Chadderton and Royton",North West,England,-1.0916097551516668,-21.38689752231844,-222.2165959441333,51041.05230842903,-2.101579506245851,synthetic projection; local uncertainty not quantified
+E14001511,St Ives,South West,England,-1.01137841403905,-21.508629501685242,-221.61303432347768,47021.98315145122,-0.0,synthetic projection; local uncertainty not quantified
+E14001098,Birmingham Perry Barr,West Midlands,England,-1.2591090019045126,-21.73993368423829,-197.65575287042583,57916.87408951856,-0.0,synthetic projection; local uncertainty not quantified
+E14001119,Bradford South,Yorkshire and the Humber,England,-1.0400707580280402,-21.923381937346655,-234.4295486887353,47441.16400473192,-2.967942727563815,synthetic projection; local uncertainty not quantified
+E14001118,Bradford East,Yorkshire and the Humber,England,-1.097982485242952,-22.370650913958936,-213.92410497304672,49081.3829899705,-0.0,synthetic projection; local uncertainty not quantified
+E14001204,Dudley,West Midlands,England,-1.1537966916542786,-22.622081895579694,-218.52810570427098,51003.11708621867,-0.48128147301100055,synthetic projection; local uncertainty not quantified
+E14001426,Plymouth Moor View,South West,England,-1.0722893481125941,-23.000772640374333,-238.97746942243342,46619.709906194825,-0.0,synthetic projection; local uncertainty not quantified
+E14001461,Scarborough and Whitby,Yorkshire and the Humber,England,-1.19710772062881,-23.980699543280792,-208.98103375258685,49919.63301438512,-0.0,synthetic projection; local uncertainty not quantified
+E14001397,North Northumberland,North East,England,-1.1594559482561828,-24.014704232541106,-220.47700323034675,48281.083832174074,-0.0,synthetic projection; local uncertainty not quantified
+E14001093,Birmingham Erdington,West Midlands,England,-1.3655667386561088,-24.062319394260616,-241.61310243313548,56751.251460066065,-0.4646363838879036,synthetic projection; local uncertainty not quantified
+E14001100,Birmingham Yardley,West Midlands,England,-1.117343155973155,-24.289384073620866,-221.96570645683704,46001.29639296327,-0.0,synthetic projection; local uncertainty not quantified
+E14001423,Penistone and Stocksbridge,Yorkshire and the Humber,England,-1.1686092812241213,-24.43332523525941,-224.99668312912036,47828.49939465942,-0.0,synthetic projection; local uncertainty not quantified
+E14001272,Hartlepool,North East,England,-1.2351298384047946,-24.74693870606686,-209.32605027307542,49910.40924597252,-0.0,synthetic projection; local uncertainty not quantified
+E14001120,Bradford West,Yorkshire and the Humber,England,-1.4054785355178954,-25.672206722083324,-218.51596682896795,54747.08702422911,1.7409550806106646,synthetic projection; local uncertainty not quantified
+W07000094,Clwyd East,Wales,Wales,-1.647659726821468,-31.661928430928768,-445.7227768384978,52039.1463336125,-78.99539103759575,synthetic projection; local uncertainty not quantified
+W07000097,Gower,Wales,Wales,-1.6442417907573001,-33.9580295117314,-238.28611816291578,48419.823364287615,-0.9109969991662622,synthetic projection; local uncertainty not quantified
+W07000092,Cardiff West,Wales,Wales,-1.8962881671551897,-37.062612399059944,-227.01996586324384,51164.44968146086,-0.20456151014919932,synthetic projection; local uncertainty not quantified
+W07000089,Cardiff East,Wales,Wales,-1.904403810702782,-38.40496180048961,-489.5345136551819,49587.44186743349,-82.7360313606045,synthetic projection; local uncertainty not quantified
+S14000051,Orkney and Shetland,Scotland,Scotland,-0.7370001367594929,-40.86625901119179,-236.44312981930548,18034.44099342823,-0.0,synthetic projection; local uncertainty not quantified
+W07000111,Wrexham,Wales,Wales,-2.050882390017406,-41.327754925565024,-236.05839029797872,49624.81977816671,-0.0,synthetic projection; local uncertainty not quantified
+W07000082,Alyn and Deeside,Wales,Wales,-2.1706593896595563,-41.72026404492648,-229.9694019511849,52028.89865035564,-0.0,synthetic projection; local uncertainty not quantified
+W07000087,Caerfyrddin,Wales,Wales,-2.2892791795427514,-45.119797145472624,-371.48178539067527,50737.798580117524,-0.0,synthetic projection; local uncertainty not quantified
+W07000108,Swansea West,Wales,Wales,-2.265375687135539,-47.37143983147037,-438.8282073409226,47821.55018287152,-52.144162667994145,synthetic projection; local uncertainty not quantified
+W07000110,Vale of Glamorgan,Wales,Wales,-2.222880458774387,-49.15964875404414,-218.78629160966523,45217.58220641315,-0.0,synthetic projection; local uncertainty not quantified
+S14000091,Gordon and Buchan,Scotland,Scotland,-2.8608358609697246,-49.360981813371325,-224.67492521227294,57957.43431089446,-0.0,synthetic projection; local uncertainty not quantified
+W07000101,Monmouthshire,Wales,Wales,-2.3433024086582006,-53.105550920387934,-279.91622556619205,44125.376124449074,-0.0,synthetic projection; local uncertainty not quantified
+W07000107,Rhondda and Ogmore,Wales,Wales,-2.637388910839102,-58.15799569784719,-457.6829228700446,45348.689878195524,-49.85765212246258,synthetic projection; local uncertainty not quantified
+W07000095,Clwyd North,Wales,Wales,-2.8335391654643227,-58.403401029544234,-228.10436348958373,48516.6808013618,-0.0,synthetic projection; local uncertainty not quantified
+S14000074,"Dumfriesshire, Clydesdale and Tweeddale",Scotland,Scotland,-4.474404774475112,-64.63817139208051,-194.93591744867678,69222.32913017273,-0.0,synthetic projection; local uncertainty not quantified
+W07000104,Newport East,Wales,Wales,-3.2415921578902975,-64.78683266730616,-210.12060189394114,50034.73737536371,-0.0,synthetic projection; local uncertainty not quantified
+W07000106,Pontypridd,Wales,Wales,-3.4503457674001523,-65.35973378514986,-221.66102871073056,52790.0829391703,-0.0,synthetic projection; local uncertainty not quantified
+W07000081,Aberafan Maesteg,Wales,Wales,-3.410931499590928,-69.4266502371188,-220.4076825819857,49130.002498194575,-0.0,synthetic projection; local uncertainty not quantified
+W07000112,Ynys Môn,Wales,Wales,-2.6736835271424373,-77.70137741508807,-270.4419931924223,34409.7314113155,-0.0,synthetic projection; local uncertainty not quantified
+W07000086,Bridgend,Wales,Wales,-3.9136808309300175,-81.58956799842218,-256.45926612395255,47967.90725752711,-0.0,synthetic projection; local uncertainty not quantified
+W07000085,"Brecon, Radnor and Cwm Tawe",Wales,Wales,-4.093626340632961,-86.03944235132357,-582.8504616534426,47578.48527094722,-32.177842774907106,synthetic projection; local uncertainty not quantified
+W07000088,Caerphilly,Wales,Wales,-4.254696643013485,-88.2216153867288,-224.2689624365269,48227.37176555395,-0.2943793188953767,synthetic projection; local uncertainty not quantified
+W07000084,Blaenau Gwent and Rhymney,Wales,Wales,-4.439653431256052,-89.56603297348563,-200.16140442747712,49568.49470569193,-0.0,synthetic projection; local uncertainty not quantified
+W07000099,Merthyr Tydfil and Aberdare,Wales,Wales,-5.013506559791693,-92.19406120630633,-205.0455818726407,54379.92962011695,-0.0,synthetic projection; local uncertainty not quantified
+W07000103,Neath and Swansea East,Wales,Wales,-4.762317689823997,-97.85015858189132,-230.21679064297038,48669.49383468181,-0.0,synthetic projection; local uncertainty not quantified
+W07000100,Mid and South Pembrokeshire,Wales,Wales,-5.858929014602965,-103.67886821784421,-278.0672544067326,56510.34888124466,-0.1025843104335003,synthetic projection; local uncertainty not quantified
+W07000093,Ceredigion Preseli,Wales,Wales,-6.2160678408934595,-112.70883674329671,-288.3809461469885,55151.557060703635,-0.0,synthetic projection; local uncertainty not quantified
+W07000102,Montgomeryshire and Glyndwr,Wales,Wales,-5.9442026751277135,-117.05937722475144,-304.10510241848743,50779.38065324724,-0.0,synthetic projection; local uncertainty not quantified

@@ -1,0 +1,24 @@
+{
+  "geography": "2024 Westminster constituencies (650 seats)",
+  "matrix_year": 2025,
+  "matrix_shape": [
+    650,
+    52576
+  ],
+  "original_households": 52576,
+  "cgt_donors": 270,
+  "donors_with_oa_constituency_code": 249,
+  "donors_without_code": 21,
+  "missing_donor_rule": "allocate within region/country in proportion to calibrated constituency household mass",
+  "original_cgt_national_reconciliation_factor": 2.515986937872355,
+  "original_income_national_reconciliation_factor": 0.1853350178155332,
+  "national_reconciliation_rule": "preserve matrix-implied constituency shares for original households, benchmark each outcome to its national simulation aggregate, then add donor totals exactly",
+  "matrix_projection_revenue_bn": 2.1821827123231086,
+  "national_simulation_revenue_bn": 2.1821827123231086,
+  "reconciliation_difference_pct": 0.0,
+  "constituencies_with_negative_cgt_change": 250,
+  "constituencies_donor_majority": 120,
+  "top_10_constituency_revenue_share_pct": 25.59359286138847,
+  "top_50_constituency_revenue_share_pct": 73.54627985149479,
+  "interpretation": "Synthetic small-area projection. Not observed local tax data; sampling, calibration, gains-imputation and donor-location uncertainty are not quantified."
+}

@@ -2,12 +2,36 @@
   "retrieved": "2026-07-26",
   "sources": [
     {
+      "id": "dwp_frs_2024_25",
+      "publisher": "Department for Work and Pensions",
+      "title": "Family Resources Survey: financial year 2024 to 2025",
+      "url": "https://www.gov.uk/government/collections/family-resources-survey--2",
+      "vintage": "Published 26 March 2026",
+      "use": "Survey design, achieved sample and administrative-linkage methodology"
+    },
+    {
       "id": "hmrc_cgt_statistics",
       "publisher": "HM Revenue and Customs",
       "title": "Capital Gains Tax statistics",
       "url": "https://www.gov.uk/government/statistics/capital-gains-tax-statistics",
       "vintage": "2023-24 detailed statistics, updated 24 July 2025",
       "use": "Taxpayer, gains, receipts and size-of-gain validation"
+    },
+    {
+      "id": "hmrc_cgt_quality",
+      "publisher": "HM Revenue and Customs",
+      "title": "Background quality report: Capital Gains Tax statistics",
+      "url": "https://www.gov.uk/government/statistics/background-quality-report-capital-gains-tax-cgt-statistics/",
+      "vintage": "Updated 24 July 2025",
+      "use": "Administrative-data coverage, definitions and revision caveats"
+    },
+    {
+      "id": "peuk_constituency_weights",
+      "publisher": "PolicyEngine UK Data",
+      "title": "Westminster parliamentary constituency calibration weights",
+      "url": "https://github.com/PolicyEngine/policyengine-uk-data",
+      "vintage": "2025 matrix on 2024 constituency boundaries",
+      "use": "Synthetic small-area projection for 650 constituencies"
     },
     {
       "id": "centax_cgt_reform",
@@ -51,4 +75,3 @@
     }
   ]
 }
-

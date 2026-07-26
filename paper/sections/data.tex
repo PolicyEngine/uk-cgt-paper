@@ -1,0 +1,184 @@
+\section{Data}
+\label{sec:data}
+
+\subsection{Family Resources Survey}
+
+The starting microdata are the 2024--25 Family Resources Survey (FRS), the
+UK's principal cross-sectional household survey for income, benefits,
+savings, housing costs and living circumstances. The survey is commissioned
+by the Department for Work and Pensions and covers private households in the
+United Kingdom. The achieved 2024--25 sample is approximately 16,300
+households, below the original fieldwork target of 20,000 because of
+non-contact, refusal and interviewer-recruitment constraints
+\citep{dwp2026frs}. Children, adults, benefit units and households are linked
+within each survey record.
+
+The FRS is well suited to tax--benefit microsimulation because it records the
+joint circumstances needed to calculate liabilities and entitlements:
+earnings and self-employment income, pension and investment income, family
+composition, disability, tenure, rent, mortgage costs and reported benefit
+receipt. It is not designed to measure the annual capital gains of the
+wealthiest taxpayers. Capital gains are rare, episodic and extremely
+right-skewed; a general household sample of this size has little probability
+of observing the individuals responsible for most taxable gains.
+
+The 2024--25 release also introduces administrative benefit and tax-credit
+data in place of selected survey responses. DWP identifies this as a
+methodological break that reduces benefit under-reporting and improves income
+measurement, especially lower in the distribution \citep{dwp2026frs}. The
+paper uses the release as a cross-section and does not interpret differences
+from earlier FRS vintages as economic changes.
+
+\subsection{Enhanced FRS}
+
+PolicyEngine UK Data transforms the raw FRS into an Enhanced FRS suitable for
+population microsimulation. The transformation has four conceptually separate
+parts. First, survey fields are mapped into the person, benefit-unit and
+household inputs required by PolicyEngine UK. Second, variables absent or
+poorly measured in the FRS are imputed from external surveys and
+administrative relationships. Third, monetary variables are uprated from the
+survey period to each policy year. Fourth, household grossing weights are
+calibrated to a registry of national administrative and survey totals.
+
+The analysis uses Enhanced FRS 2024--25 from PolicyEngine UK Data 1.56.13.
+The certified simulation interface creates a separate policy-year dataset for
+2026 through 2030. This matters for CGT because nominal gains and tax
+parameters change across years. All calibration is upstream: the paper does
+not tune weights to reproduce its own policy result.
+
+\subsection{Capital-gains imputation}
+
+Capital gains are imputed in two layers. The body of the distribution uses
+the relationship estimated from UK tax records by \citet{advani2020}.
+Households are cloned into gain and no-gain states. The relative weight on
+the gain clone is chosen to approximate the probability of gains across
+total-income bands. Conditional amounts are drawn from income-band-specific
+quantiles using a fixed random seed, making the build deterministic.
+
+This procedure alone cannot represent the administrative upper tail. A
+spline interpolating ordinary conditional quantiles produced almost no
+multi-million-pound gains, while HMRC attributes most chargeable gains to
+large-gain taxpayers. Reweighting cannot solve a support problem: if no
+microdata record contains a \pounds5 million gain, no weight can create one.
+
+The latest data pipeline therefore appends 270 synthetic CGT donor
+households: 30 donors in each retained HMRC size-of-gain band beginning at
+\pounds12,300. A donor is cloned from an Enhanced FRS household sampled with
+probability related to the tax-record incidence of gains at its income. Its
+first adult receives the HMRC band mean gain and the household enters with a
+band-exact prior weight. Calibration can then adjust donor and ordinary
+household weights against taxpayer-count and gains targets for each HMRC band.
+The small number of relatively heavy donors reflects the sparsity penalty in
+the calibration objective; many very light donors were systematically
+switched off and failed to preserve the top bands.
+
+\subsection{Administrative calibration targets}
+
+The primary external benchmark is HMRC's accredited CGT statistics
+\citep{hmrc2025stats,hmrc2025quality}. Detailed statistics are based mainly on
+Self Assessment returns and report taxpayers, chargeable gains and liabilities
+by gain size, taxable income, asset type, age and region. Summary figures are
+available earlier than the full distribution because returns can be filed and
+amended after the tax year. HMRC warns that the newest detailed years remain
+subject to late-return revisions.
+
+PolicyEngine UK Data uses the 2023--24 outturn of 378,000 taxpayers and
+\pounds65.9 billion of chargeable gains as aggregate targets. Both definitions
+are gated by the annual exempt amount (AEA). This is important: counting every
+person with a positive imputed gain would not match HMRC's taxpayer concept,
+and including sub-AEA gains in the amount target would divide an all-gains
+numerator by an above-AEA taxpayer count. The target implementation reads the
+AEA from PolicyEngine's parameter tree---\pounds6,000 in 2023--24 and
+\pounds3,000 from 2024--25---rather than hard-coding one threshold for all
+years.
+
+The gains amount is projected through the calibration years with
+PolicyEngine's capital-gains uprating factors. Taxpayer count is held fixed
+because there is no administrative forecast basis for applying a nominal
+income index to a headcount. Size-band count and amount targets preserve the
+shape of the distribution. The approach is transparent but approximate:
+applying a later \pounds3,000 gate to a target observed when the AEA was
+\pounds6,000 changes the population concept at the margin.
+
+\subsection{Analysis sample and unit of observation}
+
+The policy-year input has 52,846 households and 113,620 people. Of those
+households, 52,576 belong to the original Enhanced FRS constituency-weight
+universe and 270 are appended CGT donors. National fiscal totals are weighted
+household sums. Individual CGT is first calculated at person level and then
+summed; distributional statistics map household disposable-income changes to
+people or households using the model's standard output definitions.
+
+A modelled CGT taxpayer is a person whose positive gains exceed the
+\pounds3,000 AEA. This is a validation convention rather than a reconstruction
+of every HMRC filing rule. Trusts and non-resident cases represented in HMRC
+aggregates are not separately identified as survey households, while exempt
+gains on main homes and assets held in tax-advantaged accounts remain outside
+the modeled taxable-gains input.
+
+\subsection{Validation}
+
+Table~\ref{tab:data-validation} compares the 2026 baseline with the latest
+HMRC outturn. The model has fewer total gains than the 2023--24 outturn but
+more taxpayers, producing a mean gain well below the administrative mean.
+The upper tail is much more realistic than in the pre-donor dataset: 67.5 per
+cent of modeled gains are attached to people with gains of at least
+\pounds1 million. The median remains only about \pounds9,500.
+
+\begin{table}[ht]
+\centering
+\caption{Capital-gains data validation}
+\label{tab:data-validation}
+\begin{tabular}{lrr}
+\toprule
+Statistic & Model baseline, 2026 & HMRC, 2023--24\\
+\midrule
+CGT taxpayers & 602,482 & 378,000\\
+Chargeable/modelled gains & \pounds58.4bn & \pounds65.9bn\\
+Mean gain & \pounds96,941 & \pounds174,339\\
+Median gain & \pounds9,505 & ---\\
+Baseline CGT liability & \pounds13.3bn & ---\\
+Share of gains attached to gains $\geq$\pounds1m & 67.5\% & about 61\%\\
+\bottomrule
+\end{tabular}
+\begin{minipage}{.92\textwidth}
+\footnotesize\emph{Notes:} Years and concepts are not identical. The model
+uses the \pounds3,000 AEA applying in 2026; the HMRC outturn was realised
+under the 2023--24 AEA. Model gains are the gains of people above the modeled
+AEA. HMRC figures are return-based and include taxpayers not naturally
+represented by private-household survey records.
+\end{minipage}
+\end{table}
+
+The remaining excess breadth is consequential. Revenue is driven primarily
+by the total gains and upper tail, which are administratively constrained.
+The number and survey characteristics of households affected depend on how
+those gains are distributed jointly with income, age, wealth and geography.
+We therefore place more weight on aggregate fiscal totals than on affected
+headcounts or fine distributional cells.
+
+\subsection{Constituency data}
+
+Local analysis uses PolicyEngine UK Data's matrix of calibrated weights for
+the 650 Westminster constituencies on 2024 boundaries. Its 2025 key has shape
+$650\times52{,}576$: rows are seats in the published constituency metadata
+order and columns are original Enhanced FRS households. Each row reweights
+the same national microdata to local demographic, income and administrative
+targets. The matrix is a small-area estimation device, not a sample of
+hundreds of households interviewed in every constituency.
+
+The matrix predates the appended CGT donors. For original households, we
+multiply the matrix by household outcome vectors and preserve the implied
+relative distribution across seats. We benchmark each projected outcome to
+the corresponding national simulation aggregate. For donors, 249 retain an
+OA-derived constituency code and are added to that seat with their calibrated
+national weight. The 21 donors without a code are all in Northern Ireland and
+are distributed over its 18 seats in proportion to calibrated household mass.
+This preserves donor totals exactly.
+
+The method combines multiple modeled layers: survey sampling, imputation of
+gains, synthetic tail construction, national calibration, local calibration,
+donor location and behavioural response. We do not estimate their joint
+uncertainty. Constituency outputs are therefore synthetic projections and
+rankings are descriptive diagnostics, not estimates of observed local tax
+payments.

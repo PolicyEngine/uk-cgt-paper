@@ -28,9 +28,10 @@ Use the requested Python 3.13 Conda environment:
 ```sh
 source /Users/janansadeqian/anaconda3/etc/profile.d/conda.sh
 conda activate python313
-pip install -e ".[simulation,dev]"
+pip install -e ".[simulation,geo,dev]"
 python -m uk_cgt_paper.pipeline
 python analysis/figures.py
+python analysis/constituencies.py
 ./paper/compile.sh
 python -m pytest -q
 python -m ruff check .
@@ -38,6 +39,14 @@ python -m ruff check .
 
 The full simulation requires `HUGGING_FACE_TOKEN` in the environment. The
 lightweight tests and figure build do not.
+
+The constituency build additionally requires the 2025 PolicyEngine UK Data
+constituency-weight matrix, the cached 2026 baseline and central-reform
+microdata outputs, and 2024 Westminster boundary geometry. Paths can be
+overridden with `POLICYENGINE_UK_DATA_STORAGE`, `UK_CGT_SIMULATION_DATA`, and
+`UK_CONSTITUENCY_BOUNDARIES`. Its CSV and map are synthetic small-area
+projections. They are benchmarked to the national model but do not have
+quantified local uncertainty.
 
 ## Interpretation
 
