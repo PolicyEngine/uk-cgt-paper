@@ -1,0 +1,54 @@
+{
+  "retrieved": "2026-07-26",
+  "sources": [
+    {
+      "id": "hmrc_cgt_statistics",
+      "publisher": "HM Revenue and Customs",
+      "title": "Capital Gains Tax statistics",
+      "url": "https://www.gov.uk/government/statistics/capital-gains-tax-statistics",
+      "vintage": "2023-24 detailed statistics, updated 24 July 2025",
+      "use": "Taxpayer, gains, receipts and size-of-gain validation"
+    },
+    {
+      "id": "centax_cgt_reform",
+      "publisher": "Centre for the Analysis of Taxation",
+      "title": "Reforming Capital Gains Tax: Revenue and Distributional Effects",
+      "url": "https://centax.org.uk/wp-content/uploads/2024/10/AdvaniLonsdaleSummers2024_CGTReform.pdf",
+      "vintage": "October 2024",
+      "use": "UK comprehensive-reform comparison and retention-rate elasticity"
+    },
+    {
+      "id": "ifs_green_budget",
+      "publisher": "Institute for Fiscal Studies",
+      "title": "Capital gains tax reform",
+      "url": "https://doi.org/10.1920/re.ifs.2024.0336",
+      "vintage": "October 2024",
+      "use": "Institutional design, concentration and reform interpretation"
+    },
+    {
+      "id": "advani_summers_inequality",
+      "publisher": "University of Warwick",
+      "title": "Capital Gains and UK Inequality",
+      "url": "https://warwick.ac.uk/fac/soc/economics/research/centres/cage/manage/publications/wp465.2020.pdf",
+      "vintage": "2020",
+      "use": "UK tax-record distribution and gains imputation"
+    },
+    {
+      "id": "oecd_capital_gains",
+      "publisher": "OECD",
+      "title": "Taxing capital gains: Country experiences and challenges",
+      "url": "https://doi.org/10.1787/9e33bd2b-en",
+      "vintage": "2025",
+      "use": "Cross-country systems, rationales and policy evidence"
+    },
+    {
+      "id": "agersnap_zidar",
+      "publisher": "American Economic Association",
+      "title": "The Tax Elasticity of Capital Gains and Revenue-Maximizing Rates",
+      "url": "https://doi.org/10.1257/aeri.20200520",
+      "vintage": "2021",
+      "use": "Modern empirical realisation-elasticity evidence"
+    }
+  ]
+}
+

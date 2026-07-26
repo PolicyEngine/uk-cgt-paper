@@ -1,0 +1,53 @@
+"""Certified PolicyEngine simulation construction.
+
+The behavioural CGT formula reads an unreformed baseline branch. A first-class
+Policy simulation modifier registers that branch before applying parameter
+updates; passing a plain reform mapping does not do so in policyengine 4.20.0.
+"""
+
+from pathlib import Path
+
+DATASET = "hf://policyengine/policyengine-uk-data/enhanced_frs_2024_25.h5"
+EXTRA_VARIABLES = {
+    "person": ["capital_gains", "capital_gains_tax"],
+    "household": ["gov_tax", "gov_balance"],
+}
+
+
+def ensure_datasets(years: tuple[int, ...], folder: Path):
+    import policyengine as pe
+
+    datasets = pe.uk.ensure_datasets(
+        datasets=[DATASET], years=list(years), data_folder=str(folder)
+    )
+    return {dataset.year: dataset for dataset in datasets.values()}
+
+
+def make_policy(reform: dict, name: str):
+    from policyengine.core.policy import Policy
+    from policyengine_core.periods import period
+
+    def modifier(simulation):
+        simulation.branches["baseline"] = simulation.baseline
+        for path, dated_values in reform.items():
+            parameter = simulation.tax_benefit_system.parameters.get_child(path)
+            for start, value in dated_values.items():
+                parameter.update(value=value, start=period(start))
+        return simulation
+
+    return Policy(name=name, simulation_modifier=modifier)
+
+
+def run(dataset, policy=None, simulation_id: str | None = None):
+    import policyengine as pe
+
+    simulation = pe.Simulation(
+        **({"id": simulation_id} if simulation_id else {}),
+        dataset=dataset,
+        tax_benefit_model_version="2.89.3",
+        policy=policy,
+        extra_variables=EXTRA_VARIABLES,
+    )
+    simulation.ensure()
+    return simulation
+

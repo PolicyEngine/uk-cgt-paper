@@ -1,0 +1,82 @@
+\section{Results}
+
+\subsection{Baseline validation}
+
+The 2026 baseline contains about 602,000 people with gains above
+the \pounds3,000 annual exempt amount, \pounds58.4 billion of gains and
+\pounds13.3 billion of CGT. Mean gains are approximately \pounds97,000 and
+the median is about \pounds9,500; 67.5 per cent of gains are attached to
+people with at least \pounds1 million of gains. HMRC's latest outturn has
+fewer taxpayers and a higher mean gain. The model is substantially improved
+by upper-tail donors but still spreads liability too broadly, so counts and
+the share affected should not be read as precise estimates.
+
+\subsection{Central fiscal result}
+
+\begin{table}[ht]
+\centering
+\caption{Central rate-only fiscal estimates}
+\begin{tabular}{lrrr}
+\toprule
+Year & Baseline CGT & Reform CGT & Government balance change\\
+ & \multicolumn{3}{c}{\pounds billion}\\
+\midrule
+2026--27 & 13.33 & 15.51 & 2.18\\
+2027--28 & 13.83 & 16.10 & 2.27\\
+2028--29 & 14.33 & 16.69 & 2.36\\
+2029--30 & 14.84 & 17.29 & 2.45\\
+2030--31 & 15.39 & 17.95 & 2.55\\
+\midrule
+Five-year change & & & 11.82\\
+\bottomrule
+\end{tabular}
+\label{tab:budget}
+\end{table}
+
+At the central MTR elasticity of $-0.7$, the reform raises \pounds2.18
+billion in 2026--27, rising to \pounds2.55 billion in 2030--31
+(Table~\ref{tab:budget}). The five-year cash total is \pounds11.82 billion.
+Because the experiment changes only CGT parameters, the change in the modelled
+government balance is almost entirely the change in CGT receipts.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.78\textwidth]{../results/figures/revenue_by_year.png}
+\caption{Government balance change in the central scenario}
+\end{figure}
+
+\subsection{Elasticity sensitivity}
+
+Holding realised gains fixed produces a 2026--27 yield of \pounds10.78
+billion. With an MTR elasticity of $-0.35$, it is \pounds6.01 billion; at
+$-0.7$, \pounds2.18 billion. The large range is not sampling uncertainty.
+It is sensitivity to a behavioural parameter governing how much of the
+potential base is realised in the scoring window.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.78\textwidth]{../results/figures/elasticity_sensitivity.png}
+\caption{First-year revenue sensitivity to the realisation elasticity}
+\end{figure}
+
+The static estimate is closer in concept to a mechanical rate calculation.
+The CenTax estimate of approximately \pounds14 billion concerns a package
+with base broadening and an investment allowance. Comparing its headline
+directly with our central rate-only estimate would attribute differences in
+policy design to model disagreement.
+
+\subsection{Distribution across baseline income}
+
+Average relative household net-income changes are close to zero in the bottom
+four baseline-income quintiles and sharply concentrated in the highest
+quintile: $-0.05$, $-0.03$, $-0.04$, $-0.07$ and $-2.77$ per cent from the
+lowest to highest quintile. These changes include gains that taxpayers choose
+not to realise under the modelled response as well as additional tax paid.
+They are changes in measured cash resources, not a welfare decomposition.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.78\textwidth]{../results/figures/income_change_by_quintile.png}
+\caption{Relative net-income change by baseline income quintile}
+\label{fig:quintiles}
+\end{figure}

@@ -1,0 +1,62 @@
+\section{Data and methods}
+
+\subsection{Microsimulation}
+
+We use PolicyEngine UK 2.89.3 through the certified \texttt{policyengine}
+interface and Enhanced FRS 2024--25 from PolicyEngine UK Data 1.56.13. The
+enhanced data fuse survey and administrative information, impute capital
+gains and calibrate household weights upstream. This repository does not
+locally reweight the data.
+
+One baseline and one reform simulation are run for each year from 2026--27 to
+2030--31. Aggregate tax and government-balance changes use the model's native
+weighted operations. Licensed microdata are not distributed; committed
+aggregate outputs permit figures and the paper to be rebuilt.
+
+The aggregate result-producing run used PolicyEngine UK 2.89.2. Upstream
+2.89.3 changes only package version metadata and states ``No significant
+changes'' in its changelog. PolicyEngine UK Data 1.56.13 is likewise a
+metadata-only release. We label the project with the latest versions while
+recording the result-run version separately in machine-readable metadata.
+
+\subsection{Capital-gains data}
+
+FRS respondents do not provide a tax-record-quality distribution of realised
+gains. PolicyEngine UK Data imputes gains using the relationship between
+income and the probability and amount of gains documented by
+\citet{advani2020}. Its latest pipeline adds synthetic donor households in
+HMRC size-of-gain bands and calibration targets for taxpayer counts and gains
+in each band. This is essential because calibration cannot create a
+multi-million-pound tail if no survey record carries such a gain.
+
+We define a modelled CGT taxpayer as a person with gains above the annual
+exempt amount. Validation reports their weighted count, total gains, mean,
+median, upper-tail share and baseline tax against HMRC statistics. Remaining
+differences are treated as model error, particularly for the breadth and
+income-rank distribution of affected households.
+
+\subsection{Behaviour}
+
+The model changes realised gains according to the relative change in the
+marginal CGT rate. We run elasticities of 0, $-0.35$, $-0.7$ and $-1.4$.
+The static case holds realisations fixed. The central case approximately maps
+the CenTax retention-rate elasticity of one into PolicyEngine's convention.
+The cases are scenarios, not confidence intervals.
+
+A technical implementation detail is load-bearing. PolicyEngine UK's
+behavioural formula compares the reform with an unreformed simulation branch.
+In policyengine 4.20.0, passing an ordinary parameter dictionary after
+simulation construction does not register that baseline branch. The pipeline
+therefore uses a first-class policy modifier that clones and registers the
+unreformed branch before changing parameters. It refuses to write results
+unless static and central yields differ by more than \pounds1 billion.
+
+\subsection{Estimand and limitations}
+
+The fiscal estimand is the weighted change in the modelled government balance.
+The experiment is annual, first-round and partial equilibrium. It excludes
+asset-price changes, saving and investment responses, business restructuring,
+migration beyond the reduced-realisation elasticity, macroeconomic feedback,
+future recapture of deferred gains, and administrative costs. A lower current
+realisation can be timing rather than a permanent loss of tax base; consequently
+the annual cash score is not a welfare estimate.

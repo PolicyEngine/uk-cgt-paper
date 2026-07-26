@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "generated": "2026-07-22",
+    "policyengine_version": "4.20.0",
+    "policyengine_uk_version": "2.89.3",
+    "policyengine_uk_data_version": "1.56.13",
+    "policyengine_uk_data_dataset": "enhanced_frs_2024_25",
+    "result_run_model_version": "2.89.2",
+    "version_equivalence_note": "Latest releases are metadata-only and report no significant changes"
+  },
+  "validation": {
+    "taxpayers": 602481.50,
+    "gains_bn": 58.4053,
+    "mean_gain": 96941.20,
+    "median_gain": 9504.79,
+    "share_gains_over_1m_pct": 67.4758,
+    "baseline_cgt_bn": 13.3268
+  },
+  "budget": [
+    {"year": "2026-27", "baseline_cgt_bn": 13.3268, "reform_cgt_bn": 15.5090, "government_balance_change_bn": 2.1822},
+    {"year": "2027-28", "baseline_cgt_bn": 13.8269, "reform_cgt_bn": 16.0997, "government_balance_change_bn": 2.2728},
+    {"year": "2028-29", "baseline_cgt_bn": 14.3309, "reform_cgt_bn": 16.6938, "government_balance_change_bn": 2.3629},
+    {"year": "2029-30", "baseline_cgt_bn": 14.8379, "reform_cgt_bn": 17.2917, "government_balance_change_bn": 2.4538},
+    {"year": "2030-31", "baseline_cgt_bn": 15.3939, "reform_cgt_bn": 17.9469, "government_balance_change_bn": 2.5530}
+  ],
+  "sensitivity": [
+    {"label": "Static", "elasticity_mtr": 0.0, "revenue_change_bn": 10.7829},
+    {"label": "Lower response", "elasticity_mtr": -0.35, "revenue_change_bn": 6.0115},
+    {"label": "Central", "elasticity_mtr": -0.7, "revenue_change_bn": 2.1822}
+  ],
+  "income_quintiles_2026": [
+    {"group": "Lowest 20%", "average_net_income_change_gbp": -6.80, "relative_change_pct": -0.0475},
+    {"group": "20-40%", "average_net_income_change_gbp": -10.82, "relative_change_pct": -0.0336},
+    {"group": "40-60%", "average_net_income_change_gbp": -20.62, "relative_change_pct": -0.0437},
+    {"group": "60-80%", "average_net_income_change_gbp": -45.34, "relative_change_pct": -0.0700},
+    {"group": "Highest 20%", "average_net_income_change_gbp": -3335.16, "relative_change_pct": -2.7699}
+  ]
+}

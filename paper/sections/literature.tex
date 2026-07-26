@@ -1,0 +1,59 @@
+\section{Literature}
+
+\subsection{Equity, neutrality and the tax base}
+
+A comprehensive-income benchmark treats real accrued gains as income. In
+practice, inflation, double taxation at company and shareholder levels,
+entrepreneurial risk and valuation difficulty complicate that benchmark.
+Preferential taxation may mitigate some problems, but it introduces
+differences across legal forms, assets and remuneration channels. The OECD's
+cross-country review finds widespread preferential treatment and substantial
+variation in rates, exemptions, holding-period rules, treatment at death and
+loss offsets; evidence that broad preferences promote entrepreneurship and
+investment is mixed \citep{oecd2025}.
+
+Realisation taxation creates ``lock-in'': selling an appreciated asset
+accelerates tax that can otherwise be deferred. Theoretical work distinguishes
+this transaction response from saving, portfolio and asset-price effects and
+shows why accrual or retrospective-equivalent designs can improve portfolio
+allocation \citep{auerbach1992}. Symmetric treatment of gains and losses and
+consistent taxation across financial instruments are important to neutrality
+\citep{bradford1995}.
+
+\subsection{Realisation responses}
+
+The empirical literature separates short-run timing from permanent responses.
+Panel studies find pronounced shifting around tax changes and heterogeneous
+avoidance among high-income taxpayers \citep{slemrodshobe1990,auerbach2000}.
+Modern US state-level event studies find that permanent responses are smaller
+than many conventional revenue scores imply and that capital-gains tax cuts do
+not pay for themselves \citep{agersnap2021}. Estimates cannot be imported
+mechanically into the UK: the tax base, death treatment, migration rules,
+asset composition and scope for income conversion differ.
+
+We therefore parameterise, rather than estimate, the behavioural response.
+CenTax uses a central medium-term elasticity of gains with respect to the
+retention rate, $1-t$, of 1.0, with sensitivity from 0.5 to 2.0, in a reform
+that also broadens the base \citep{advani2024reform}. PolicyEngine's parameter
+is instead the elasticity with respect to the marginal tax rate itself.
+Locally,
+\begin{equation}
+\varepsilon_t =
+-\varepsilon_{1-t}\frac{t}{1-t}.
+\end{equation}
+At a 40 per cent rate a retention elasticity of one maps to $-0.67$; our
+central MTR elasticity is $-0.7$. The conversion is local, and applying it to
+a large discrete rate change is an approximation.
+
+\subsection{UK evidence}
+
+Tax-record research demonstrates that taxable gains are much more concentrated
+than annual income and that adding gains changes measured top-income growth
+\citep{advani2020}. The IFS argues that the UK base is structurally flawed:
+simply raising rates worsens lock-in and avoidance, while simply keeping rates
+low preserves inequities and conversion incentives \citep{adam2024}. CenTax
+estimates that a package combining rate equalisation, base broadening and an
+investment allowance could raise about \pounds14 billion annually
+\citep{advani2024reform}. That estimate is not a benchmark for our rate-only
+counterfactual because both the policy and behavioural environment differ.
+

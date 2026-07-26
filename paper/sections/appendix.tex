@@ -1,0 +1,30 @@
+\appendix
+\section{Reproducibility and sensitivity}
+
+The repository records all parameter changes in
+\texttt{uk\_cgt\_paper/reform.py}. The full pipeline downloads one certified
+Enhanced FRS dataset per year through the PolicyEngine interface, registers
+an unreformed branch, runs each elasticity scenario and writes aggregate JSON.
+No access token, licensed microdata or individual record is committed.
+
+\begin{table}[ht]
+\centering
+\caption{Elasticity conventions at selected rates}
+\begin{tabular}{rrr}
+\toprule
+Retention elasticity & Tax rate & Equivalent local MTR elasticity\\
+\midrule
+0.5 & 0.40 & $-0.33$\\
+1.0 & 0.40 & $-0.67$\\
+1.0 & 0.45 & $-0.82$\\
+2.0 & 0.40 & $-1.33$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Declarations}
+
+The analysis uses licensed household data through an authorised access path;
+only non-disclosive aggregates are distributed. The author declares no
+conflict of interest. All errors and interpretations are the author's.
+
