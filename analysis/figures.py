@@ -104,3 +104,52 @@ ax.invert_yaxis()
 fig.tight_layout()
 fig.savefig(OUT / "static_incidence_by_gains_band.png", dpi=200)
 plt.close(fig)
+
+asset_rows = RESULTS["asset_exposure_2022_23"]["rows"]
+fig, ax = plt.subplots(figsize=(7, 4.5))
+asset_labels = [
+    row["asset_type"]
+    .replace("Agricultural/commercial/industrial ", "Agricultural/commercial/\nindustrial ")
+    .replace("Residential land and buildings", "Residential property")
+    for row in asset_rows
+]
+ax.barh(
+    asset_labels,
+    [row["hmrc_gains_share_pct"] for row in asset_rows],
+    color=BLUE,
+)
+ax.set_xlabel("Share of gains before the Annual Exempt Amount (%)")
+ax.set_title("HMRC-reported capital gains by asset type, 2022–23")
+ax.invert_yaxis()
+fig.tight_layout()
+fig.savefig(OUT / "asset_composition.png", dpi=200)
+plt.close(fig)
+
+heterogeneous = RESULTS["heterogeneous_sensitivity_2026"]
+profile_values = {
+    row["profile"]: row["revenue_change_bn"] for row in heterogeneous
+}
+profile_labels = [
+    "Upper tail more\nresponsive",
+    "Homogeneous\ncentral",
+    "Upper tail less\nresponsive",
+]
+profile_revenues = [
+    profile_values["upper_tail_more_responsive"],
+    budget[0]["cgt_change_bn"],
+    profile_values["upper_tail_less_responsive"],
+]
+fig, ax = plt.subplots(figsize=(7, 4))
+bars = ax.bar(
+    profile_labels,
+    profile_revenues,
+    color=[LIGHT_BLUE, BLUE, GREY],
+)
+ax.bar_label(bars, fmt="£%.2fbn", padding=3)
+ax.set_ylabel("2026–27 CGT revenue change (£ billion)")
+ax.set_title("Revenue under gain-size response profiles")
+ax.axhline(0, color="black", linewidth=0.8)
+ax.set_ylim(0, max(profile_revenues) * 1.18)
+fig.tight_layout()
+fig.savefig(OUT / "heterogeneous_sensitivity.png", dpi=200)
+plt.close(fig)

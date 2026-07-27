@@ -49,6 +49,45 @@ $\varepsilon_t=-\varepsilon_{1-t}t/(1-t)$, is reported only as a local
 approximation. It is not used to define the principal response to the large
 discrete rate changes in this paper.
 
+\subsection{Heterogeneous response stress tests}
+
+The homogeneous elasticity is especially consequential because gains are
+concentrated. We therefore add two symmetric, pre-specified profiles indexed
+by baseline realised gains. The ``upper-tail more responsive'' case assigns
+retention elasticities of 0.5, 1.0 and 1.5 to gains up to \pounds100,000,
+between \pounds100,000 and \pounds1 million, and above \pounds1 million.
+The ``upper-tail less responsive'' case reverses those elasticities. These
+profiles are not estimates of causal heterogeneity; they hold the middle-band
+elasticity at one and test whether allocating a common range differently
+across the gains distribution changes the score.
+
+\subsection{Asset exposure and deferred-revenue accounting}
+
+Let $H_a$ denote HMRC gains before the AEA for asset category $a$ and $X$
+the model's static CGT increment. We report
+\begin{equation}
+  s_a=\frac{H_a}{\sum_jH_j}, \qquad X_a=s_aX.
+\end{equation}
+This proportional decomposition describes exposure if the model's gains had
+the published asset mix. It is not an asset-specific tax estimate: categories
+differ in rates, reliefs, holding periods and taxpayer composition.
+
+The annual response model does not distinguish permanent disappearance from
+temporary deferral. To make that omission auditable, we add a stock-flow
+accounting exercise. Let $C_y$ and $S_y$ be the central and static cash
+increments, $q$ the potentially recoverable share of their gap, $h$ an
+annual recapture hazard and $K_y$ the opening deferred-tax stock:
+\begin{align}
+ A_y &= q(S_y-C_y),\\
+ R_y &= hK_y,\\
+ K_{y+1} &= (1-h)K_y+A_y,\\
+ \widetilde C_y &= C_y+R_y.
+\end{align}
+We show a partial/slow case ($q=0.5,h=0.25$) and a full/fast case
+($q=1,h=0.5$). Only the opening stock can be recaptured, avoiding
+same-year double counting. These deliberately mechanical scenarios neither
+predict disposal dates nor change the headline score.
+
 \subsection{Outcomes and decomposition}
 
 The fiscal outcome is

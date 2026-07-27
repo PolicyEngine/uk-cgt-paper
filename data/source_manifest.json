@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-07-26",
+  "retrieved": "2026-07-27",
   "sources": [
     {
       "id": "dwp_frs_2024_25",
@@ -24,6 +24,14 @@
       "url": "https://www.gov.uk/government/statistics/background-quality-report-capital-gains-tax-cgt-statistics/",
       "vintage": "Updated 24 July 2025",
       "use": "Administrative-data coverage, definitions and revision caveats"
+    },
+    {
+      "id": "hmrc_cgt_asset_table",
+      "publisher": "HM Revenue and Customs",
+      "title": "Table 7: Disposals, proceeds and gains by asset type and period of ownership",
+      "url": "https://assets.publishing.service.gov.uk/media/6878ac957ea209168636386f/Table_7_2025_Statistics_by_asset_type_in_the_2022_to_2023_tax_year.ods",
+      "vintage": "2022-23 estimates, published 24 July 2025",
+      "use": "Aggregate asset-composition benchmark and proportional exposure decomposition"
     },
     {
       "id": "peuk_constituency_weights",

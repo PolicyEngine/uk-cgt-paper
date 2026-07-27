@@ -61,6 +61,43 @@
       "government_balance_change_bn": 4.840462359724731
     }
   ],
+  "static_budget": [
+    {
+      "year": "2026-27",
+      "baseline_cgt_bn": 13.32681111444633,
+      "reform_cgt_bn": 24.109683442527086,
+      "cgt_change_bn": 10.782872328080753,
+      "government_balance_change_bn": 10.782872440293762
+    },
+    {
+      "year": "2027-28",
+      "baseline_cgt_bn": 13.82693011972684,
+      "reform_cgt_bn": 25.02645317625111,
+      "cgt_change_bn": 11.199523056524269,
+      "government_balance_change_bn": 11.199522977160584
+    },
+    {
+      "year": "2028-29",
+      "baseline_cgt_bn": 14.330900456297874,
+      "reform_cgt_bn": 25.950060517635613,
+      "cgt_change_bn": 11.619160061337737,
+      "government_balance_change_bn": 11.619159982067627
+    },
+    {
+      "year": "2029-30",
+      "baseline_cgt_bn": 14.837886198053171,
+      "reform_cgt_bn": 26.8792321181134,
+      "cgt_change_bn": 12.041345920060229,
+      "government_balance_change_bn": 12.041346029039307
+    },
+    {
+      "year": "2030-31",
+      "baseline_cgt_bn": 15.393905130100347,
+      "reform_cgt_bn": 27.899146162285774,
+      "cgt_change_bn": 12.505241032185427,
+      "government_balance_change_bn": 12.505241063628906
+    }
+  ],
   "decomposition_2026": {
     "static_cgt_change_bn": 10.782872328080753,
     "behavioural_cgt_change_bn": 4.159514026917534,
@@ -97,6 +134,26 @@
     {
       "elasticity_mtr": -1.4,
       "revenue_change_bn": -3.3527230588810903
+    }
+  ],
+  "heterogeneous_sensitivity_2026": [
+    {
+      "profile": "upper_tail_more_responsive",
+      "elasticities_by_gain_band": {
+        "at_or_below_100k": 0.5,
+        "100k_to_1m": 1.0,
+        "over_1m": 1.5
+      },
+      "revenue_change_bn": 2.396499112315468
+    },
+    {
+      "profile": "upper_tail_less_responsive",
+      "elasticities_by_gain_band": {
+        "at_or_below_100k": 1.5,
+        "100k_to_1m": 1.0,
+        "over_1m": 0.5
+      },
+      "revenue_change_bn": 6.278822568211071
     }
   ],
   "static_incidence_income_deciles_2026": [
@@ -205,5 +262,174 @@
     "receipt_level_ratio": 1.4857267676388615,
     "illustrative_scaled_change_bn": 6.179901330160692,
     "note": "Level scaling only; modelling concepts differ and this is not an OBR policy costing."
-  }
+  },
+  "asset_exposure_2022_23": {
+    "source_year": "2022-23",
+    "source_url": "https://assets.publishing.service.gov.uk/media/6878ac957ea209168636386f/Table_7_2025_Statistics_by_asset_type_in_the_2022_to_2023_tax_year.ods",
+    "source_total_gains_gbp_millions": 81821,
+    "component_sum_gbp_millions": 81820.0,
+    "allocation_assumption": "Model gains and static tax exposure are allocated in proportion to HMRC gains; this is not an asset-level liability estimate.",
+    "rows": [
+      {
+        "asset_type": "Listed shares",
+        "asset_group": "Financial",
+        "hmrc_gains_gbp_millions": 5528.0,
+        "hmrc_gains_share_pct": 6.756294304571009,
+        "model_gains_allocation_bn": 3.946032509901846,
+        "static_tax_exposure_allocation_bn": 0.7285225889712833
+      },
+      {
+        "asset_type": "Unlisted shares",
+        "asset_group": "Financial",
+        "hmrc_gains_gbp_millions": 41654.0,
+        "hmrc_gains_share_pct": 50.90931312637497,
+        "model_gains_allocation_bn": 29.733726151854466,
+        "static_tax_exposure_allocation_bn": 5.489486237519869
+      },
+      {
+        "asset_type": "Other financial assets",
+        "asset_group": "Financial",
+        "hmrc_gains_gbp_millions": 15419.0,
+        "hmrc_gains_share_pct": 18.84502566609631,
+        "model_gains_allocation_bn": 11.006489737730927,
+        "static_tax_exposure_allocation_bn": 2.032035057769215
+      },
+      {
+        "asset_type": "Agricultural/commercial/industrial land and buildings",
+        "asset_group": "Non-financial",
+        "hmrc_gains_gbp_millions": 2666.0,
+        "hmrc_gains_share_pct": 3.2583720361769735,
+        "model_gains_allocation_bn": 1.9030612647247325,
+        "static_tax_exposure_allocation_bn": 0.3513460966348483
+      },
+      {
+        "asset_type": "Residential land and buildings",
+        "asset_group": "Non-financial",
+        "hmrc_gains_gbp_millions": 13037.0,
+        "hmrc_gains_share_pct": 15.93375702762161,
+        "model_gains_allocation_bn": 9.306155179375972,
+        "static_tax_exposure_allocation_bn": 1.7181166773550327
+      },
+      {
+        "asset_type": "Other non-financial assets",
+        "asset_group": "Non-financial",
+        "hmrc_gains_gbp_millions": 3516.0,
+        "hmrc_gains_share_pct": 4.29723783915913,
+        "model_gains_allocation_bn": 2.509813730972303,
+        "static_tax_exposure_allocation_bn": 0.46336566983050514
+      }
+    ]
+  },
+  "recapture_scenarios": [
+    {
+      "scenario": "partial_slow_recapture",
+      "deferral_share": 0.5,
+      "annual_recapture_rate": 0.25,
+      "five_year_central_bn": 22.473571321687633,
+      "five_year_adjusted_cash_bn": 29.206848950503307,
+      "closing_recoverable_stock_bn": 11.104007909434715,
+      "rows": [
+        {
+          "central_change_bn": 4.159514026917534,
+          "static_change_bn": 10.782872328080753,
+          "opening_recoverable_stock_bn": 0.0,
+          "new_recoverable_offset_bn": 3.3116791505816097,
+          "recaptured_bn": 0.0,
+          "adjusted_cash_change_bn": 4.159514026917534,
+          "closing_recoverable_stock_bn": 3.3116791505816097
+        },
+        {
+          "central_change_bn": 4.324969886542255,
+          "static_change_bn": 11.199523056524269,
+          "opening_recoverable_stock_bn": 3.3116791505816097,
+          "new_recoverable_offset_bn": 3.437276584991007,
+          "recaptured_bn": 0.8279197876454024,
+          "adjusted_cash_change_bn": 5.152889674187658,
+          "closing_recoverable_stock_bn": 5.921035947927214
+        },
+        {
+          "central_change_bn": 4.490905961336842,
+          "static_change_bn": 11.619160061337737,
+          "opening_recoverable_stock_bn": 5.921035947927214,
+          "new_recoverable_offset_bn": 3.564127050000448,
+          "recaptured_bn": 1.4802589869818035,
+          "adjusted_cash_change_bn": 5.971164948318645,
+          "closing_recoverable_stock_bn": 8.004904010945857
+        },
+        {
+          "central_change_bn": 4.657719124862974,
+          "static_change_bn": 12.041345920060229,
+          "opening_recoverable_stock_bn": 8.004904010945857,
+          "new_recoverable_offset_bn": 3.691813397598627,
+          "recaptured_bn": 2.0012260027364643,
+          "adjusted_cash_change_bn": 6.658945127599439,
+          "closing_recoverable_stock_bn": 9.69549140580802
+        },
+        {
+          "central_change_bn": 4.840462322028029,
+          "static_change_bn": 12.505241032185427,
+          "opening_recoverable_stock_bn": 9.69549140580802,
+          "new_recoverable_offset_bn": 3.8323893550786994,
+          "recaptured_bn": 2.423872851452005,
+          "adjusted_cash_change_bn": 7.264335173480034,
+          "closing_recoverable_stock_bn": 11.104007909434715
+        }
+      ]
+    },
+    {
+      "scenario": "full_fast_recapture",
+      "deferral_share": 1.0,
+      "annual_recapture_rate": 0.5,
+      "five_year_central_bn": 22.473571321687633,
+      "five_year_adjusted_cash_bn": 43.73620772536171,
+      "closing_recoverable_stock_bn": 14.411934672826703,
+      "rows": [
+        {
+          "central_change_bn": 4.159514026917534,
+          "static_change_bn": 10.782872328080753,
+          "opening_recoverable_stock_bn": 0.0,
+          "new_recoverable_offset_bn": 6.623358301163219,
+          "recaptured_bn": 0.0,
+          "adjusted_cash_change_bn": 4.159514026917534,
+          "closing_recoverable_stock_bn": 6.623358301163219
+        },
+        {
+          "central_change_bn": 4.324969886542255,
+          "static_change_bn": 11.199523056524269,
+          "opening_recoverable_stock_bn": 6.623358301163219,
+          "new_recoverable_offset_bn": 6.874553169982014,
+          "recaptured_bn": 3.3116791505816097,
+          "adjusted_cash_change_bn": 7.636649037123865,
+          "closing_recoverable_stock_bn": 10.186232320563624
+        },
+        {
+          "central_change_bn": 4.490905961336842,
+          "static_change_bn": 11.619160061337737,
+          "opening_recoverable_stock_bn": 10.186232320563624,
+          "new_recoverable_offset_bn": 7.128254100000896,
+          "recaptured_bn": 5.093116160281812,
+          "adjusted_cash_change_bn": 9.584022121618654,
+          "closing_recoverable_stock_bn": 12.221370260282708
+        },
+        {
+          "central_change_bn": 4.657719124862974,
+          "static_change_bn": 12.041345920060229,
+          "opening_recoverable_stock_bn": 12.221370260282708,
+          "new_recoverable_offset_bn": 7.383626795197254,
+          "recaptured_bn": 6.110685130141354,
+          "adjusted_cash_change_bn": 10.768404255004327,
+          "closing_recoverable_stock_bn": 13.494311925338607
+        },
+        {
+          "central_change_bn": 4.840462322028029,
+          "static_change_bn": 12.505241032185427,
+          "opening_recoverable_stock_bn": 13.494311925338607,
+          "new_recoverable_offset_bn": 7.664778710157399,
+          "recaptured_bn": 6.747155962669304,
+          "adjusted_cash_change_bn": 11.587618284697331,
+          "closing_recoverable_stock_bn": 14.411934672826703
+        }
+      ]
+    }
+  ]
 }

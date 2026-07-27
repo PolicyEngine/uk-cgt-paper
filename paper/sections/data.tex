@@ -168,6 +168,31 @@ receipt-level scaling alongside the unscaled estimate. It multiplies the
 policy effect by the ratio of those receipt levels and is not an OBR policy
 costing.
 
+\subsection{Asset composition and wealth information}
+
+HMRC Table 7 supplies a separate asset-level benchmark for 2022--23. It is
+estimated from a sample of Self Assessment returns and reports gains before
+deducting the AEA, so it is not definitionally identical to the calibrated
+model input. The six detailed categories sum to \pounds81.82 billion after
+rounding. Unlisted shares account for \pounds41.65 billion (50.9 per cent);
+other financial assets for 18.8 per cent; residential land and buildings for
+15.9 per cent; listed shares for 6.8 per cent; other non-financial assets for
+4.3 per cent; and agricultural, commercial and industrial property for 3.3
+per cent \citep{hmrc2025stats}. The repository stores these published
+aggregates and checks their sum against HMRC's reported total.
+
+PolicyEngine UK Data also imputes household asset stocks from the Wealth and
+Assets Survey, including property, corporate and financial wealth. These
+variables help calibration and characterize households, but they are not
+owner-level tax bases. They do not reveal acquisition dates, allowable cost,
+accrued unrealised gains, losses carried forward, relief eligibility or the
+identity of a company owner. The ONS itself cautions that business-asset
+measurement is insufficiently developed for headline wealth estimates
+\citep{ons2026was}. Consequently, neither the Enhanced FRS nor public WAS
+data can support a defensible micro-level simulation of an exit charge,
+rebasing at death or a return-on-investment allowance. We use HMRC's asset
+table only for an aggregate exposure decomposition and label it accordingly.
+
 \subsection{Constituency data}
 
 Local analysis uses PolicyEngine UK Data's matrix of calibrated weights for

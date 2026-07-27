@@ -5,14 +5,30 @@ Adam, S., Advani, A., Miller, H., and Summers, A. (2024).
 \newblock Capital gains tax reform.
 \newblock Technical report, Institute for Fiscal Studies.
 
+\bibitem[Advani, 2021]{advani2021principles}
+Advani, A. (2021).
+\newblock Policy forum: The taxation of capital gains---principles, practice,
+  and directions for reform.
+\newblock {\em Canadian Tax Journal}, 69(4):1231--1250.
+
+\bibitem[Advani et~al., 2024a]{advani2024productivity}
+Advani, A., Hughson, H., Inkley, J., Lonsdale, A., and Summers, A. (2024a).
+\newblock The productivity cost of low capital gains tax rates.
+\newblock Technical report, Centre for the Analysis of Taxation.
+
 \bibitem[Advani et~al., 2023]{advani2023rates}
 Advani, A., Hughson, H., and Summers, A. (2023).
 \newblock How much tax do the rich really pay? evidence from the uk.
 \newblock {\em Oxford Review of Economic Policy}, 39(3):406--437.
 
-\bibitem[Advani et~al., 2024]{advani2024reform}
-Advani, A., Lonsdale, A., and Summers, A. (2024).
+\bibitem[Advani et~al., 2024b]{advani2024reform}
+Advani, A., Lonsdale, A., and Summers, A. (2024b).
 \newblock Reforming capital gains tax: Revenue and distributional effects.
+\newblock Technical report, Centre for the Analysis of Taxation.
+
+\bibitem[Advani et~al., 2024c]{advani2024exit}
+Advani, A., Poux, C., and Summers, A. (2024c).
+\newblock Business owners who emigrate: Evidence from companies house records.
 \newblock Technical report, Centre for the Analysis of Taxation.
 
 \bibitem[Advani and Summers, 2020]{advani2020}
@@ -56,6 +72,11 @@ Bradford, D.~F. (1995).
 \newblock Capital gains tax statistics.
 \newblock Updated 24 July 2025.
 
+\bibitem[{HM Revenue and Customs}, 2026]{hmrc2026datalab}
+{HM Revenue and Customs} (2026).
+\newblock About the hmrc datalab.
+\newblock Accessed 27 July 2026.
+
 \bibitem[Hourani and Perret, 2025]{oecd2025}
 Hourani, D. and Perret, S. (2025).
 \newblock Taxing capital gains: Country experiences and challenges.
@@ -77,6 +98,11 @@ Miller, H., Pope, T., and Smith, K. (2024).
 {Office for Budget Responsibility} (2026).
 \newblock Capital gains tax: Forecasts in depth.
 \newblock Updated for the November 2025 Economic and Fiscal Outlook.
+
+\bibitem[{Office for National Statistics}, 2026]{ons2026was}
+{Office for National Statistics} (2026).
+\newblock Wealth and assets survey guide.
+\newblock Published 24 June 2026.
 
 \bibitem[Slemrod and Shobe, 1990]{slemrodshobe1990}
 Slemrod, J. and Shobe, W. (1990).

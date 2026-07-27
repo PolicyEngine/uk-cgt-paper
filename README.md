@@ -12,6 +12,10 @@ bound the central sensitivity range; marginal-tax-rate elasticities are
 reported only as an auxiliary comparison.
 The distinction between this rate-only experiment and comprehensive reforms
 that broaden the tax base is central to the paper.
+The robustness suite also varies responsiveness by gain size, benchmarks
+asset exposure against HMRC Table 7, and reports explicit stock-flow
+recapture scenarios. These extensions diagnose omitted channels; they do not
+turn public household data into an asset-level CGT administrative record.
 
 ## Versions and data
 
@@ -60,3 +64,6 @@ gains are highly responsive to timing, tax-base design, and the tax rate. The
 central behavioural result is therefore a scenario, not a causal forecast.
 See the paper for data validation, elasticity conventions, literature,
 sensitivity analysis, and comparison with HMRC, OBR, IFS and CenTax evidence.
+Exit charges, treatment at death, investment allowances and loss relief are
+not scored because the available microdata lack taxpayer-level basis,
+acquisition, disposal and residence histories.
