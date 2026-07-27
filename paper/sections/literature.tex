@@ -34,22 +34,24 @@ asset composition and scope for income conversion differ.
 We therefore parameterise, rather than estimate, the behavioural response.
 CenTax uses a central medium-term elasticity of gains with respect to the
 retention rate, $1-t$, of 1.0, with sensitivity from 0.5 to 2.0, in a reform
-that also broadens the base \citep{advani2024reform}. PolicyEngine's parameter
-is instead the elasticity with respect to the marginal tax rate itself.
-Locally,
+that also broadens the base \citep{advani2024reform}. Our principal scenarios
+implement that retention-rate convention exactly. PolicyEngine's standard
+parameter instead uses the marginal tax rate. Locally,
 \begin{equation}
 \varepsilon_t =
 -\varepsilon_{1-t}\frac{t}{1-t}.
 \end{equation}
-At a 40 per cent rate a retention elasticity of one maps to $-0.67$; our
-central MTR elasticity is $-0.7$. The conversion is local, and applying it to
-a large discrete rate change is an approximation.
+At a 40 per cent rate a retention elasticity of one maps to $-0.67$. Because
+the conversion is local, our earlier MTR elasticity cases are retained only
+as a comparison and not used for the central score.
 
 \subsection{UK evidence}
 
 Tax-record research demonstrates that taxable gains are much more concentrated
 than annual income and that adding gains changes measured top-income growth
-\citep{advani2020}. The IFS argues that the UK base is structurally flawed:
+\citep{advani2020}. Combining income and gains also reveals declining
+effective average tax rates at the very top of total remuneration
+\citep{advani2023rates}. The IFS argues that the UK base is structurally flawed:
 simply raising rates worsens lock-in and avoidance, while simply keeping rates
 low preserves inequities and conversion incentives \citep{adam2024}. CenTax
 estimates that a package combining rate equalisation, base broadening and an
@@ -57,3 +59,16 @@ investment allowance could raise about \pounds14 billion annually
 \citep{advani2024reform}. That estimate is not a benchmark for our rate-only
 counterfactual because both the policy and behavioural environment differ.
 
+Linked UK company and personal tax records show that owner-managers respond
+strongly through intertemporal extraction and retained profits, without a
+corresponding increase in real business investment \citep{miller2024}. This
+supports separating current cash realisations from economic income and warns
+against interpreting a modeled fall in current gains as a welfare loss.
+
+Official UK policy costings provide a second comparison. For the October 2024
+rate changes, the OBR estimated that behavior reduced the static yield by
+about 58 per cent and assigned the costing high uncertainty. Its score also
+included Income Tax, migration, forestalling and cross-tax interactions that
+our reduced-form rate-only experiment does not identify
+\citep{obr2025cgt}. The comparison is therefore a diagnostic rather than a
+target to which our estimate is calibrated.

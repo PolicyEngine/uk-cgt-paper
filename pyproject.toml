@@ -13,8 +13,8 @@ dependencies = [
 [project.optional-dependencies]
 geo = ["geopandas>=1.0"]
 simulation = [
-  "policyengine==4.20.0",
-  "policyengine-uk==2.89.3",
+  "policyengine[uk]==4.22.3",
+  "policyengine-uk==2.89.2",
 ]
 dev = [
   "pytest>=8",

@@ -72,6 +72,30 @@
       "url": "https://doi.org/10.1257/aeri.20200520",
       "vintage": "2021",
       "use": "Modern empirical realisation-elasticity evidence"
+    },
+    {
+      "id": "obr_forecast_2026",
+      "publisher": "Office for Budget Responsibility",
+      "title": "Forecasts in-depth: Capital Gains Tax",
+      "url": "https://obr.uk/forecasts-in-depth/tax-by-tax-spend-by-spend/capital-gains-tax/",
+      "vintage": "March 2026",
+      "use": "Official same-year receipts benchmark and explanation of forecast volatility"
+    },
+    {
+      "id": "obr_cgt_costing_2025",
+      "publisher": "Office for Budget Responsibility",
+      "title": "Capital Gains Tax supplementary costing information",
+      "url": "https://obr.uk/efo/economic-and-fiscal-outlook-march-2025/",
+      "vintage": "March 2025",
+      "use": "Official behavioural costing assumptions and uncertainty comparison"
+    },
+    {
+      "id": "miller_pope_smith",
+      "publisher": "Review of Economics and Statistics",
+      "title": "Intertemporal Income Shifting and the Taxation of Owner-Managed Businesses",
+      "url": "https://doi.org/10.1162/rest_a_01166",
+      "vintage": "2024",
+      "use": "UK evidence on income shifting, real activity and tax-base interactions"
     }
   ]
 }

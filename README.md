@@ -6,20 +6,25 @@ the main Capital Gains Tax (CGT) rates equal to Income Tax rates.
 
 The central reform changes the basic/higher/additional CGT rates to
 20/40/45 per cent from 2026–27, leaves the £3,000 annual exempt amount and
-tax base unchanged, and applies a behavioural response to realised gains.
+tax base unchanged, and applies an exact net-of-tax retention-rate response
+with elasticity 1.0 to realised gains. Retention elasticities 0.5 and 2.0
+bound the central sensitivity range; marginal-tax-rate elasticities are
+reported only as an auxiliary comparison.
 The distinction between this rate-only experiment and comprehensive reforms
 that broaden the tax base is central to the paper.
 
 ## Versions and data
 
-- PolicyEngine UK: `2.89.3`
+- PolicyEngine bundle: `4.22.3`
+- PolicyEngine UK (certified bundle version): `2.89.2`
 - PolicyEngine UK Data: `1.56.13`
 - Dataset: Enhanced FRS 2024–25
 - Simulation years: 2026–27 to 2030–31
 
 Licensed household microdata and access tokens are never committed. Aggregate
 results are committed so figures and the paper can be reproduced without
-licensed inputs.
+licensed inputs. `python -m uk_cgt_paper.pipeline` is the sole writer of the
+aggregate results contract used by tests, charts and the manuscript.
 
 ## Reproduce
 

@@ -1,7 +1,9 @@
 import pytest
 
+from uk_cgt_paper.behaviour import retention_response_factor
 from uk_cgt_paper.reform import (
     equalisation_reform,
+    equalisation_retention_reform,
     fiscal_year,
     retention_to_mtr_elasticity,
 )
@@ -15,6 +17,12 @@ def test_reform_rates_and_elasticity():
     assert reform["gov.simulation.capital_gains_responses.elasticity"][
         "2026-01-01"
     ] == -0.7
+    retention = equalisation_retention_reform(1.0)
+    assert retention["gov.simulation.capital_gains_responses.elasticity"][
+        "2026-01-01"
+    ] == 1.0
+    with pytest.raises(ValueError):
+        equalisation_retention_reform(-1)
 
 
 def test_elasticity_conversion():
@@ -23,6 +31,12 @@ def test_elasticity_conversion():
         retention_to_mtr_elasticity(1, 1)
 
 
+def test_exact_retention_response_factor():
+    assert retention_response_factor(0.24, 0.45, 1.0) == pytest.approx(
+        (1 - 0.45) / (1 - 0.24)
+    )
+    assert retention_response_factor(0.24, 0.45, 0.0) == pytest.approx(1)
+
+
 def test_fiscal_year():
     assert fiscal_year(2026) == "2026-27"
-

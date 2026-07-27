@@ -5,74 +5,74 @@
 
 The baseline is the legislated UK tax--benefit system in each year. The
 counterfactual sets the basic, higher and additional CGT rates to 20, 40 and
-45 per cent from 2026--27. It leaves the annual exempt amount, reliefs, loss
-rules, asset exemptions, treatment at death and all non-CGT policy unchanged.
-The estimand is therefore a rate-only reform, not a comprehensive redesign.
+45 per cent from 2026--27. In that first year these match the UK-wide
+savings-income rates. They do not reproduce Scotland's earned-income schedule
+and, because subsequently legislated savings and property rates differ, the
+20/40/45 schedule is held fixed after 2026--27 as an illustrative alignment
+benchmark. The reform leaves the annual exempt amount, reliefs, loss rules,
+asset exemptions, treatment at death and all non-CGT policy unchanged.
 
 \subsection{Microsimulation design}
 
-We use PolicyEngine UK 2.89.3 through the certified \texttt{policyengine}
-interface. One baseline and one central reform simulation are run for each
-year from 2026--27 to 2030--31. Additional 2026--27 simulations vary the
-realisation elasticity. Aggregate tax and government-balance changes use
-native weighted operations. Licensed microdata are not distributed; committed
-aggregate outputs permit figures and the paper to be rebuilt.
-
-The aggregate result-producing run used PolicyEngine UK 2.89.2. Upstream
-2.89.3 changes only package version metadata and states ``No significant
-changes'' in its changelog. PolicyEngine UK Data 1.56.13 is likewise a
-metadata-only release. We label the project with the latest versions while
-recording the result-run version separately in machine-readable metadata.
+We use the certified PolicyEngine bundle: policyengine 4.22.3 with
+PolicyEngine UK 2.89.2, applied to Enhanced FRS 2024--25 from PolicyEngine UK
+Data 1.56.13. One baseline and one central reform simulation are run for each
+year from 2026--27 to 2030--31. Every table and figure reads the single JSON
+contract written by the pipeline. Licensed microdata are not distributed, but
+committed aggregate outputs permit the paper to be rebuilt.
 
 \subsection{Realisation response}
 
-The model changes realised gains according to the relative change in the
-marginal CGT rate. We run elasticities of 0, $-0.35$, $-0.7$ and $-1.4$.
-The static case holds realisations fixed. The central case approximately maps
-the CenTax retention-rate elasticity of one into PolicyEngine's convention.
-The cases are scenarios, not confidence intervals.
-
-Let $G_i^0$ denote baseline gains and $t_i^0$ and $t_i^1$ baseline and reform
-marginal rates. PolicyEngine applies the elasticity to the relative marginal
-rate change. In stylised log-linear form,
+The principal scenarios parameterise the elasticity of realised gains with
+respect to the share of a marginal gain retained after CGT:
 \begin{equation}
-\Delta\log G_i \simeq \varepsilon_t\Delta\log t_i.
+\varepsilon_{1-t}=\frac{\Delta\log G_i}{\Delta\log(1-t_i)}.
 \end{equation}
-The model caps responses where necessary to maintain valid gains. The static
-case, $\varepsilon_t=0$, isolates the mechanical rate effect.
-
-A technical implementation detail is load-bearing. PolicyEngine UK's
-behavioural formula compares the reform with an unreformed simulation branch.
-In policyengine 4.20.0, passing an ordinary parameter dictionary after
-simulation construction does not register that baseline branch. The pipeline
-therefore uses a first-class policy modifier that clones and registers the
-unreformed branch before changing parameters. It refuses to write results
-unless static and central yields differ by more than \pounds1 billion.
-
-\subsection{Outcomes}
-
-The central fiscal outcome is
+For baseline and reform marginal rates $t_i^0$ and $t_i^1$, the model applies
+the exact discrete response
 \begin{equation}
-\Delta B_y = \sum_h w_{hy}\left(B_{hy}^{1}-B_{hy}^{0}\right),
+G_i^1/G_i^0=\exp\left\{\varepsilon_{1-t}
+[\log(1-t_i^1)-\log(1-t_i^0)]\right\}.
 \end{equation}
-where $B$ is the modeled government balance and $w$ is the household grossing
-weight. Because only CGT parameters change, $\Delta B_y$ is numerically almost
-identical to the change in CGT liability. The five-year score sums annual cash
-effects without discounting.
+The central elasticity is 1.0 and sensitivity cases are 0.5 and 2.0,
+following the range used by \citet{advani2024reform}. Each person's marginal
+rates are calculated in unreformed and reformed PolicyEngine branches.
 
-Distributional outcomes are changes in household net income grouped by
-baseline income. A behavioral reduction in realised gains lowers measured
-cash income even when it represents deferral rather than loss of economic
-income. Distributional income changes therefore combine extra tax paid and
-gains not realised in the year. They are not equivalent-variation welfare
-measures.
+For comparability with earlier PolicyEngine applications, an auxiliary set
+uses elasticities of 0, $-0.35$, $-0.7$ and $-1.4$ with respect to the
+marginal tax rate:
+\begin{equation}
+G_i^1/G_i^0=(t_i^1/t_i^0)^{\varepsilon_t}.
+\end{equation}
+The familiar local conversion,
+$\varepsilon_t=-\varepsilon_{1-t}t/(1-t)$, is reported only as a local
+approximation. It is not used to define the principal response to the large
+discrete rate changes in this paper.
+
+\subsection{Outcomes and decomposition}
+
+The fiscal outcome is
+\begin{equation}
+\Delta B_y = \sum_h w_{hy}(B_{hy}^{1}-B_{hy}^{0}),
+\end{equation}
+where $B$ is modeled government balance and $w$ is the household grossing
+weight. The five-year score sums annual cash effects without discounting.
+We decompose the first-year score into the mechanical CGT increment with
+realisations fixed and the offset associated with changed realisations.
+
+Distributional incidence uses the static reform only. Household net-income
+loss then measures additional tax on an unchanged realised-gains base.
+Behavioral reductions in cash income are reported separately as timing
+scenarios and are not called tax burdens or welfare losses.
 
 \subsection{Identification and scope}
 
-The fiscal estimand is the weighted change in the modelled government balance.
-The experiment is annual, first-round and partial equilibrium. It excludes
-asset-price changes, saving and investment responses, business restructuring,
-migration beyond the reduced-realisation elasticity, macroeconomic feedback,
-future recapture of deferred gains, and administrative costs. A lower current
-realisation can be timing rather than a permanent loss of tax base; consequently
-the annual cash score is not a welfare estimate.
+The experiment is annual, first-round and partial equilibrium. The elasticity
+captures a reduced-form change in current realisations, not separately
+identified migration, income conversion, asset switching or permanent
+economic activity. It excludes asset-price and macroeconomic feedback,
+administrative costs and future recapture of deferred gains. The OBR
+comparison is therefore informative: its official costing separately allows
+for forestalling, migration, income shifting and interactions with other
+taxes \citep{obr2025cgt}. Neither the central result nor the receipt-scaled
+sensitivity is a causal or official forecast.

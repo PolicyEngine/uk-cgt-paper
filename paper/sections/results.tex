@@ -1,19 +1,27 @@
 \section{Results}
 
-\subsection{Baseline validation}
+\subsection{Baseline validation and scale}
 
-The 2026 baseline contains about 602,000 people with gains above
-the \pounds3,000 annual exempt amount, \pounds58.4 billion of gains and
-\pounds13.3 billion of CGT. Mean gains are approximately \pounds97,000 and
+The 2026 baseline contains about 602,000 people with gains above the
+\pounds3,000 annual exempt amount, \pounds58.4 billion of gains and
+\pounds13.33 billion of CGT. Mean gains are approximately \pounds97,000 and
 the median is about \pounds9,500; 67.5 per cent of gains are attached to
 people with at least \pounds1 million of gains. HMRC's latest outturn has
 fewer taxpayers and a higher mean gain. The model is substantially improved
-by upper-tail donors but still spreads liability too broadly, so counts and
-the share affected should not be read as precise estimates.
+by upper-tail donors but still spreads liability too broadly, so taxpayer
+counts and group incidence should not be read as precise population
+estimates.
+
+The receipts level also matters. The model's \pounds13.33 billion baseline
+is 33 per cent below the OBR's \pounds19.8 billion 2026--27 forecast. Applying
+the ratio of those levels to the central policy effect gives an illustrative
+\pounds6.18 billion first-year change, compared with the unscaled
+\pounds4.16 billion result. The years and concepts differ, and this
+calculation is a scale diagnostic rather than a forecast or an OBR costing.
 
 \subsection{Central fiscal result}
 
-\begin{table}[ht]
+\begin{table}[H]
 \centering
 \caption{Central rate-only fiscal estimates}
 \begin{tabular}{lrrr}
@@ -21,62 +29,104 @@ the share affected should not be read as precise estimates.
 Year & Baseline CGT & Reform CGT & Government balance change\\
  & \multicolumn{3}{c}{\pounds billion}\\
 \midrule
-2026--27 & 13.33 & 15.51 & 2.18\\
-2027--28 & 13.83 & 16.10 & 2.27\\
-2028--29 & 14.33 & 16.69 & 2.36\\
-2029--30 & 14.84 & 17.29 & 2.45\\
-2030--31 & 15.39 & 17.95 & 2.55\\
+2026--27 & 13.33 & 17.49 & 4.16\\
+2027--28 & 13.83 & 18.15 & 4.32\\
+2028--29 & 14.33 & 18.82 & 4.49\\
+2029--30 & 14.84 & 19.50 & 4.66\\
+2030--31 & 15.39 & 20.23 & 4.84\\
 \midrule
-Five-year change & & & 11.82\\
+Five-year change & & & 22.47\\
 \bottomrule
 \end{tabular}
 \label{tab:budget}
 \end{table}
 
-At the central MTR elasticity of $-0.7$, the reform raises \pounds2.18
-billion in 2026--27, rising to \pounds2.55 billion in 2030--31
-(Table~\ref{tab:budget}). The five-year cash total is \pounds11.82 billion.
-Because the experiment changes only CGT parameters, the change in the modelled
-government balance is almost entirely the change in CGT receipts.
+At the central retention-rate elasticity of 1.0, the reform raises
+\pounds4.16 billion in 2026--27, rising to \pounds4.84 billion in
+2030--31 (Table~\ref{tab:budget}). The five-year cash total is
+\pounds22.47 billion. Because the experiment changes only CGT parameters,
+the change in modeled government balance is almost entirely the change in
+CGT receipts.
 
-\begin{figure}[ht]
+\begin{figure}[H]
 \centering
-\includegraphics[width=.78\textwidth]{../results/figures/revenue_by_year.png}
-\caption{Government balance change in the central scenario}
+\includegraphics[width=.82\textwidth]{../results/figures/revenue_by_year.png}
+\caption{Central model estimate and illustrative receipts-level scaling}
+\label{fig:revenue-year}
 \end{figure}
 
-\subsection{Elasticity sensitivity}
+\subsection{Mechanical and behavioural decomposition}
 
-Holding realised gains fixed produces a 2026--27 yield of \pounds10.78
-billion. With an MTR elasticity of $-0.35$, it is \pounds6.01 billion; at
-$-0.7$, \pounds2.18 billion. The large range is not sampling uncertainty.
-It is sensitivity to a behavioural parameter governing how much of the
-potential base is realised in the scoring window.
+Holding realised gains fixed produces a first-year mechanical CGT increase
+of \pounds10.78 billion. The central response reduces realised gains in the
+scoring year by \pounds14.90 billion and offsets \pounds6.62 billion of that
+potential revenue, leaving \pounds4.16 billion. The offset combines timing,
+avoidance and other reduced realisations in the behavioral model; it is not
+an estimate of destroyed economic value.
 
-\begin{figure}[ht]
+\begin{figure}[H]
+\centering
+\includegraphics[width=.78\textwidth]{../results/figures/revenue_decomposition.png}
+\caption{First-year mechanical yield and realisation-response offset}
+\label{fig:decomposition}
+\end{figure}
+
+\subsection{Behavioural sensitivity}
+
+\begin{table}[H]
+\centering
+\caption{First-year sensitivity to the retention-rate elasticity}
+\begin{tabular}{lr}
+\toprule
+Retention-rate elasticity & Revenue change (\pounds billion)\\
+\midrule
+0.5 & 7.20\\
+1.0 (central) & 4.16\\
+2.0 & $-0.64$\\
+\bottomrule
+\end{tabular}
+\label{tab:retention-sensitivity}
+\end{table}
+
+The range in Table~\ref{tab:retention-sensitivity} is parameter sensitivity,
+not sampling uncertainty. At elasticity 2.0, the modeled within-year
+realisation response is large enough to make the rate-only revenue effect
+slightly negative. This is a scenario result, not evidence that the true
+elasticity takes that value. The older local marginal-tax-rate convention is
+retained only as a reproducibility comparison in the appendix.
+
+\begin{figure}[H]
 \centering
 \includegraphics[width=.78\textwidth]{../results/figures/elasticity_sensitivity.png}
-\caption{First-year revenue sensitivity to the realisation elasticity}
+\caption{First-year revenue sensitivity to the retention-rate elasticity}
 \end{figure}
 
-The static estimate is closer in concept to a mechanical rate calculation.
-The CenTax estimate of approximately \pounds14 billion concerns a package
-with base broadening and an investment allowance. Comparing its headline
-directly with our central rate-only estimate would attribute differences in
-policy design to model disagreement.
+\subsection{Static incidence}
 
-\subsection{Distribution across baseline income}
+Because a behavioural reduction in realised gains is not itself a tax
+payment, distributional incidence is reported for the mechanical reform.
+The top baseline-income decile bears \pounds5.09 billion, or 47.2 per cent,
+of the \pounds10.78 billion static increase. Its average increase is
+\pounds1,734 per household, equal to 1.28 per cent of modeled net income.
+Decile estimates below the top are non-monotonic because rare, imputed gains
+remain noisy even after upper-tail calibration.
 
-Average relative household net-income changes are close to zero in the bottom
-four baseline-income quintiles and sharply concentrated in the highest
-quintile: $-0.05$, $-0.03$, $-0.04$, $-0.07$ and $-2.77$ per cent from the
-lowest to highest quintile. These changes include gains that taxpayers choose
-not to realise under the modelled response as well as additional tax paid.
-They are changes in measured cash resources, not a welfare decomposition.
-
-\begin{figure}[ht]
+\begin{figure}[H]
 \centering
-\includegraphics[width=.78\textwidth]{../results/figures/income_change_by_quintile.png}
-\caption{Relative net-income change by baseline income quintile}
-\label{fig:quintiles}
+\includegraphics[width=.8\textwidth]{../results/figures/static_incidence_by_decile.png}
+\caption{Mechanical additional CGT by baseline household-income decile}
+\label{fig:income-deciles}
+\end{figure}
+
+Concentration is clearer when people are grouped by realised gains. Those
+with more than \pounds1 million of gains account for \pounds8.22 billion,
+or 76.2 per cent, of the mechanical tax increase. People between
+\pounds500,001 and \pounds1 million account for a further 10.5 per cent;
+people with gains up to \pounds50,000 account for 2.1 per cent.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.8\textwidth]{../results/figures/static_incidence_by_gains_band.png}
+\caption{Share of the mechanical tax increase by realised-gains band}
+\label{fig:gains-bands}
 \end{figure}

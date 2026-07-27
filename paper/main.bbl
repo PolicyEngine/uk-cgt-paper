@@ -5,6 +5,11 @@ Adam, S., Advani, A., Miller, H., and Summers, A. (2024).
 \newblock Capital gains tax reform.
 \newblock Technical report, Institute for Fiscal Studies.
 
+\bibitem[Advani et~al., 2023]{advani2023rates}
+Advani, A., Hughson, H., and Summers, A. (2023).
+\newblock How much tax do the rich really pay? evidence from the uk.
+\newblock {\em Oxford Review of Economic Policy}, 39(3):406--437.
+
 \bibitem[Advani et~al., 2024]{advani2024reform}
 Advani, A., Lonsdale, A., and Summers, A. (2024).
 \newblock Reforming capital gains tax: Revenue and distributional effects.
@@ -51,10 +56,27 @@ Bradford, D.~F. (1995).
 \newblock Capital gains tax statistics.
 \newblock Updated 24 July 2025.
 
-\bibitem[Perret, 2025]{oecd2025}
-Perret, S. (2025).
+\bibitem[Hourani and Perret, 2025]{oecd2025}
+Hourani, D. and Perret, S. (2025).
 \newblock Taxing capital gains: Country experiences and challenges.
 \newblock Technical Report OECD Taxation Working Papers 72, OECD.
+
+\bibitem[Miller et~al., 2024]{miller2024}
+Miller, H., Pope, T., and Smith, K. (2024).
+\newblock Intertemporal income shifting and the taxation of business
+  owner-managers.
+\newblock {\em Review of Economics and Statistics}, 106(1):184--201.
+
+\bibitem[{Office for Budget Responsibility}, 2025]{obr2025cgt}
+{Office for Budget Responsibility} (2025).
+\newblock Costing of changes to the main, badr and ir rates of capital gains
+  tax.
+\newblock Supplementary forecast information, January 2025.
+
+\bibitem[{Office for Budget Responsibility}, 2026]{obr2026cgt}
+{Office for Budget Responsibility} (2026).
+\newblock Capital gains tax: Forecasts in depth.
+\newblock Updated for the November 2025 Economic and Fiscal Outlook.
 
 \bibitem[Slemrod and Shobe, 1990]{slemrodshobe1990}
 Slemrod, J. and Shobe, W. (1990).
