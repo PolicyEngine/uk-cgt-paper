@@ -1,4 +1,4 @@
-# Equalising UK capital gains tax and income tax rates
+# Taxing Gains Like Income: Evidence from UK Microsimulation
 
 This repository contains a reproducible PolicyEngine UK microsimulation and
 paper estimating the first-round fiscal and distributional effects of setting
