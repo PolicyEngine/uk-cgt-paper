@@ -17,8 +17,11 @@ def test_results_contract_and_versions():
     assert len(result["budget"]) == 5
     assert len(result["retention_sensitivity_2026"]) == 3
     assert len(result["mtr_sensitivity_2026"]) == 4
+    assert len(result["heterogeneous_sensitivity_2026"]) == 2
     assert len(result["static_incidence_income_deciles_2026"]) == 10
     assert len(result["static_incidence_gains_bands_2026"]) == 6
+    assert len(result["asset_exposure_2022_23"]["rows"]) == 6
+    assert len(result["recapture_scenarios"]) == 2
 
 
 def test_headline_calculations_reconcile():
@@ -57,3 +60,13 @@ def test_sensitivity_ordering_and_distribution_totals():
     assert sum(row["share_additional_tax_pct"] for row in gains_bands) == pytest.approx(
         100
     )
+    assets = result["asset_exposure_2022_23"]["rows"]
+    assert sum(row["hmrc_gains_share_pct"] for row in assets) == pytest.approx(100)
+    assert sum(
+        row["static_tax_exposure_allocation_bn"] for row in assets
+    ) == pytest.approx(result["decomposition_2026"]["static_cgt_change_bn"])
+    for scenario in result["recapture_scenarios"]:
+        assert scenario["rows"][0]["recaptured_bn"] == 0
+        assert scenario["five_year_adjusted_cash_bn"] >= scenario[
+            "five_year_central_bn"
+        ]

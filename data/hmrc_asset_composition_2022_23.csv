@@ -1,0 +1,7 @@
+asset_type,asset_group,disposals_thousands,proceeds_gbp_millions,gains_gbp_millions,source_table
+Listed shares,Financial,543,22398,5528,7.2
+Unlisted shares,Financial,228,59423,41654,7.2
+Other financial assets,Financial,433,50231,15419,7.2
+Agricultural/commercial/industrial land and buildings,Non-financial,17,5340,2666,7.5
+Residential land and buildings,Non-financial,204,45497,13037,7.5
+Other non-financial assets,Non-financial,18,5179,3516,7.5

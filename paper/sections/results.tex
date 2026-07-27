@@ -101,6 +101,43 @@ retained only as a reproducibility comparison in the appendix.
 \caption{First-year revenue sensitivity to the retention-rate elasticity}
 \end{figure}
 
+\subsection{Response heterogeneity and asset exposure}
+
+The distribution of responsiveness matters independently of the average
+elasticity. Assigning the highest elasticity to gains above \pounds1 million
+reduces the first-year yield to \pounds2.40 billion. Reversing that profile
+raises it to \pounds6.28 billion, compared with \pounds4.16 billion under a
+homogeneous elasticity of one. The exercise does not identify which profile
+is true; it shows that a scalar elasticity masks economically important
+composition.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.78\textwidth]{../results/figures/heterogeneous_sensitivity.png}
+\caption{First-year revenue under gain-size response profiles}
+\label{fig:heterogeneous}
+\end{figure}
+
+HMRC's asset composition explains why the upper-tail response is not a minor
+detail. Unlisted shares comprise 50.9 per cent of 2022--23 gains before the
+AEA, while all financial assets comprise 76.5 per cent. Proportionally
+allocating the \pounds10.78 billion static model exposure would associate
+\pounds5.49 billion with unlisted shares and \pounds2.03 billion with other
+financial assets. Those amounts are exposure diagnostics, not liabilities:
+the model has no asset-level rate, relief, basis or holding-period record.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.82\textwidth]{../results/figures/asset_composition.png}
+\caption{HMRC gains before the AEA by asset type, 2022--23}
+\label{fig:assets}
+\begin{minipage}{.9\textwidth}
+\footnotesize\emph{Source and notes:} HMRC CGT statistics, Table 7. Sample
+estimates from Self Assessment returns; categories sum to \pounds81.82
+billion after rounding. These figures are not model outputs.
+\end{minipage}
+\end{figure}
+
 \subsection{Static incidence}
 
 Because a behavioural reduction in realised gains is not itself a tax
@@ -130,6 +167,35 @@ people with gains up to \pounds50,000 account for 2.1 per cent.
 \caption{Share of the mechanical tax increase by realised-gains band}
 \label{fig:gains-bands}
 \end{figure}
+
+\subsection{Deferred-revenue accounting}
+
+The core five-year score is \pounds22.47 billion and assumes no explicit
+recapture. Under partial/slow recapture, the accounting exercise yields
+\pounds29.21 billion over five years and leaves an \pounds11.10 billion
+recoverable stock. Under full/fast recapture it yields \pounds43.74 billion
+and leaves \pounds14.41 billion. The first-year estimate is unchanged because
+there is no opening stock.
+
+\begin{table}[H]
+\centering
+\caption{Illustrative recapture accounting, 2026--27 to 2030--31}
+\begin{tabular}{lrrr}
+\toprule
+Scenario & Recoverable share & Annual hazard & Five-year cash change\\
+ & & & (\pounds billion)\\
+\midrule
+Core score: no recapture & 0 & 0 & 22.47\\
+Partial/slow & 0.50 & 0.25 & 29.21\\
+Full/fast & 1.00 & 0.50 & 43.74\\
+\bottomrule
+\end{tabular}
+\begin{minipage}{.9\textwidth}
+\footnotesize\emph{Notes:} Mechanical stock-flow scenarios, not forecasts.
+The partial/slow and full/fast cases leave closing recoverable stocks of
+\pounds11.10 billion and \pounds14.41 billion respectively.
+\end{minipage}
+\end{table}
 
 \subsection{Exploratory constituency allocation}
 

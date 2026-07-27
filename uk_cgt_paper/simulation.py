@@ -33,7 +33,12 @@ def ensure_datasets(years: tuple[int, ...], folder: Path):
     return {dataset.year: dataset for dataset in datasets.values()}
 
 
-def make_policy(reform: dict, name: str, response_basis: str = "mtr"):
+def make_policy(
+    reform: dict,
+    name: str,
+    response_basis: str = "mtr",
+    elasticity_profile: str | None = None,
+):
     from policyengine.core.policy import Policy
     from policyengine_core.periods import period
 
@@ -47,6 +52,12 @@ def make_policy(reform: dict, name: str, response_basis: str = "mtr"):
             )
         elif response_basis != "mtr":
             raise ValueError(f"unknown response basis: {response_basis}")
+        if elasticity_profile is not None:
+            from .extensions import gain_size_elasticity_variable
+
+            simulation.tax_benefit_system.update_variable(
+                gain_size_elasticity_variable(elasticity_profile)
+            )
         for path, dated_values in reform.items():
             parameter = simulation.tax_benefit_system.parameters.get_child(path)
             for start, value in dated_values.items():
