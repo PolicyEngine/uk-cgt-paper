@@ -6,7 +6,7 @@
     52576
   ],
   "original_households": 52576,
-  "allocation_method": "project isotonic-smoothed national static CGT burden by baseline household income decile through constituency weights, then scale shares to the central behavioural national total",
+  "allocation_method": "project isotonic-smoothed national static CGT burden by baseline household income decile through constituency weights, then scale shares to the central exact-retention behavioural national total",
   "raw_static_cgt_per_household_by_income_decile": [
     27.063623843342242,
     34.82092169866588,
@@ -31,10 +31,10 @@
     461.76230886685465,
     1734.3864948934115
   ],
-  "matrix_projection_revenue_bn": 2.1821827123231086,
-  "national_simulation_revenue_bn": 2.1821827123231086,
-  "reconciliation_difference_pct": 0.0,
-  "top_10_constituency_revenue_share_pct": 4.220302881959479,
-  "top_50_constituency_revenue_share_pct": 14.86255867087963,
+  "matrix_projection_revenue_bn": 4.159514026917529,
+  "national_simulation_revenue_bn": 4.159514026917529,
+  "reconciliation_difference_pct": 1.1463770890478097e-14,
+  "top_10_constituency_revenue_share_pct": 4.220302881959478,
+  "top_50_constituency_revenue_share_pct": 14.862558670879633,
   "interpretation": "Income-profile allocation, not a direct estimate of local CGT. It deliberately does not use synthetic donor locations."
 }

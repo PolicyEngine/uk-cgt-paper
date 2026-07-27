@@ -48,8 +48,8 @@ BOUNDARIES = Path(
 )
 INPUT = SIM_DATA / "enhanced_frs_2024_25_year_2026.h5"
 BASELINE = SIM_DATA / "enhanced_frs_2024_25_baseline_2026.h5"
-REFORM = SIM_DATA / "enhanced_frs_2024_25_burnham_e07_2026.h5"
-STATIC = SIM_DATA / "enhanced_frs_2024_25_burnham_e000_2026.h5"
+REFORM = SIM_DATA / "cgt_paper_pe4223_uk2892_retention_e100_2026.h5"
+STATIC = SIM_DATA / "cgt_paper_pe4223_uk2892_mtr_e000_2026.h5"
 WEIGHTS = UK_DATA / "parliamentary_constituency_weights.h5"
 CONSTITUENCIES = UK_DATA / "constituencies_2024.csv"
 OUT = ROOT / "results" / "constituencies"
@@ -207,7 +207,7 @@ def main() -> None:
         "allocation_method": (
             "project isotonic-smoothed national static CGT burden by baseline "
             "household income decile through constituency weights, then scale "
-            "shares to the central behavioural national total"
+            "shares to the central exact-retention behavioural national total"
         ),
         "raw_static_cgt_per_household_by_income_decile": raw_means,
         "fitted_static_cgt_per_household_by_income_decile": fitted_means.tolist(),

@@ -21,12 +21,13 @@ microsimulation. The counterfactual changes the basic, higher and additional
 CGT rates to 20, 40 and 45 per cent from 2026--27 and holds the \pounds3,000
 annual exempt amount fixed. We report a static estimate and behavioural
 scenarios rather than presenting one elasticity as known. The contribution is
-methodological as much as numerical: the code records the elasticity
-conversion, verifies that the PolicyEngine behavioural branch is active,
-validates the capital-gains distribution against administrative benchmarks,
-separates rate-only estimates from broader reforms, and develops a
-constituency projection that exposes rather than conceals the uncertainty
-created by sparse upper-tail gains.
+methodological as much as numerical: the code implements the exact finite
+change in the net-of-tax retention rate, decomposes mechanical and
+realisation-response effects, validates receipts and the capital-gains
+distribution against administrative and OBR benchmarks, separates rate-only
+estimates from broader reforms, and reports static incidence by income and
+gain size. An exploratory constituency allocation exposes rather than
+conceals the uncertainty created by sparse upper-tail gains.
 
 Three findings organise the paper. First, gains and revenue are concentrated
 in a very small upper tail. Second, the static first-year yield is large.
@@ -40,5 +41,6 @@ tax setting, and the literature section places the experiment in the UK and
 international evidence. Section~\ref{sec:data} documents the survey,
 administrative benchmarks, upper-tail construction and validation.
 The empirical framework then defines the counterfactual and behavioural
-scenarios. National results are followed by the constituency application in
-Section~\ref{sec:geography}, discussion and conclusions.
+scenarios. National results are followed by discussion and conclusions.
+The exploratory constituency application is reported in
+Appendix~\ref{sec:geography}.

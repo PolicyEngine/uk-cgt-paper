@@ -1,38 +1,209 @@
 {
   "metadata": {
-    "generated": "2026-07-22",
-    "policyengine_version": "4.20.0",
-    "policyengine_uk_version": "2.89.3",
+    "generated": "2026-07-27",
+    "policyengine_version": "4.22.3",
+    "policyengine_uk_version": "2.89.2",
     "policyengine_uk_data_version": "1.56.13",
-    "policyengine_uk_data_dataset": "enhanced_frs_2024_25",
-    "result_run_model_version": "2.89.2",
-    "version_equivalence_note": "Latest releases are metadata-only and report no significant changes"
+    "dataset": "hf://policyengine/policyengine-uk-data/enhanced_frs_2024_25.h5",
+    "years": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030
+    ],
+    "principal_response_basis": "retention rate",
+    "principal_retention_elasticity": 1.0,
+    "policy_schedule": "20/40/45, matching the 2026-27 UK-wide savings-income schedule; held fixed as an illustrative schedule thereafter"
   },
   "validation": {
-    "taxpayers": 602481.50,
-    "gains_bn": 58.4053,
-    "mean_gain": 96941.20,
-    "median_gain": 9504.79,
-    "share_gains_over_1m_pct": 67.4758,
-    "baseline_cgt_bn": 13.3268
+    "taxpayers": 602481.5026191771,
+    "gains_bn": 58.40527857456025,
+    "mean_gain": 96941.19789678867,
+    "median_gain": 9504.79296875,
+    "share_gains_over_1m_pct": 67.4757627498131,
+    "baseline_cgt_bn": 13.32681111444633
   },
   "budget": [
-    {"year": "2026-27", "baseline_cgt_bn": 13.3268, "reform_cgt_bn": 15.5090, "government_balance_change_bn": 2.1822},
-    {"year": "2027-28", "baseline_cgt_bn": 13.8269, "reform_cgt_bn": 16.0997, "government_balance_change_bn": 2.2728},
-    {"year": "2028-29", "baseline_cgt_bn": 14.3309, "reform_cgt_bn": 16.6938, "government_balance_change_bn": 2.3629},
-    {"year": "2029-30", "baseline_cgt_bn": 14.8379, "reform_cgt_bn": 17.2917, "government_balance_change_bn": 2.4538},
-    {"year": "2030-31", "baseline_cgt_bn": 15.3939, "reform_cgt_bn": 17.9469, "government_balance_change_bn": 2.5530}
+    {
+      "year": "2026-27",
+      "baseline_cgt_bn": 13.32681111444633,
+      "reform_cgt_bn": 17.486325141363864,
+      "cgt_change_bn": 4.159514026917534,
+      "government_balance_change_bn": 4.159513984043701
+    },
+    {
+      "year": "2027-28",
+      "baseline_cgt_bn": 13.82693011972684,
+      "reform_cgt_bn": 18.151900006269095,
+      "cgt_change_bn": 4.324969886542255,
+      "government_balance_change_bn": 4.324969893132507
+    },
+    {
+      "year": "2028-29",
+      "baseline_cgt_bn": 14.330900456297874,
+      "reform_cgt_bn": 18.821806417634715,
+      "cgt_change_bn": 4.490905961336842,
+      "government_balance_change_bn": 4.49090592335791
+    },
+    {
+      "year": "2029-30",
+      "baseline_cgt_bn": 14.837886198053171,
+      "reform_cgt_bn": 19.495605322916145,
+      "cgt_change_bn": 4.657719124862974,
+      "government_balance_change_bn": 4.657719250884277
+    },
+    {
+      "year": "2030-31",
+      "baseline_cgt_bn": 15.393905130100347,
+      "reform_cgt_bn": 20.234367452128375,
+      "cgt_change_bn": 4.840462322028029,
+      "government_balance_change_bn": 4.840462359724731
+    }
   ],
-  "sensitivity": [
-    {"label": "Static", "elasticity_mtr": 0.0, "revenue_change_bn": 10.7829},
-    {"label": "Lower response", "elasticity_mtr": -0.35, "revenue_change_bn": 6.0115},
-    {"label": "Central", "elasticity_mtr": -0.7, "revenue_change_bn": 2.1822}
+  "decomposition_2026": {
+    "static_cgt_change_bn": 10.782872328080753,
+    "behavioural_cgt_change_bn": 4.159514026917534,
+    "realisation_response_offset_bn": -6.623358301163219,
+    "realised_gains_change_bn": -14.904018857489914
+  },
+  "retention_sensitivity_2026": [
+    {
+      "elasticity_retention": 0.5,
+      "revenue_change_bn": 7.2048346484128185
+    },
+    {
+      "elasticity_retention": 1.0,
+      "revenue_change_bn": 4.159514026917534
+    },
+    {
+      "elasticity_retention": 2.0,
+      "revenue_change_bn": -0.6371139897843399
+    }
   ],
-  "income_quintiles_2026": [
-    {"group": "Lowest 20%", "average_net_income_change_gbp": -6.80, "relative_change_pct": -0.0475},
-    {"group": "20-40%", "average_net_income_change_gbp": -10.82, "relative_change_pct": -0.0336},
-    {"group": "40-60%", "average_net_income_change_gbp": -20.62, "relative_change_pct": -0.0437},
-    {"group": "60-80%", "average_net_income_change_gbp": -45.34, "relative_change_pct": -0.0700},
-    {"group": "Highest 20%", "average_net_income_change_gbp": -3335.16, "relative_change_pct": -2.7699}
-  ]
+  "mtr_sensitivity_2026": [
+    {
+      "elasticity_mtr": 0.0,
+      "revenue_change_bn": 10.782872328080753
+    },
+    {
+      "elasticity_mtr": -0.35,
+      "revenue_change_bn": 6.011503236404953
+    },
+    {
+      "elasticity_mtr": -0.7,
+      "revenue_change_bn": 2.1821827123231086
+    },
+    {
+      "elasticity_mtr": -1.4,
+      "revenue_change_bn": -3.3527230588810903
+    }
+  ],
+  "static_incidence_income_deciles_2026": [
+    {
+      "decile": 1,
+      "average_additional_tax_gbp": 27.063624743627287,
+      "additional_tax_m": 99.05255690456845,
+      "relative_to_income_pct": 0.16143923266843443
+    },
+    {
+      "decile": 2,
+      "average_additional_tax_gbp": 34.82092088591028,
+      "additional_tax_m": 116.61762997408654,
+      "relative_to_income_pct": 0.12465924071463645
+    },
+    {
+      "decile": 3,
+      "average_additional_tax_gbp": 126.5150861120213,
+      "additional_tax_m": 368.167195930231,
+      "relative_to_income_pct": 0.33447902714279754
+    },
+    {
+      "decile": 4,
+      "average_additional_tax_gbp": 259.6069453347573,
+      "additional_tax_m": 889.5355558381711,
+      "relative_to_income_pct": 0.6662209303558307
+    },
+    {
+      "decile": 5,
+      "average_additional_tax_gbp": 63.99864756001157,
+      "additional_tax_m": 192.29300918501133,
+      "relative_to_income_pct": 0.12988752432147677
+    },
+    {
+      "decile": 6,
+      "average_additional_tax_gbp": 401.35520192906966,
+      "additional_tax_m": 1281.4604058849313,
+      "relative_to_income_pct": 0.7464291553214519
+    },
+    {
+      "decile": 7,
+      "average_additional_tax_gbp": 303.2353847289847,
+      "additional_tax_m": 1010.2503243560955,
+      "relative_to_income_pct": 0.5305726530721467
+    },
+    {
+      "decile": 8,
+      "average_additional_tax_gbp": 164.57109999761755,
+      "additional_tax_m": 427.14543917650593,
+      "relative_to_income_pct": 0.2092153290932097
+    },
+    {
+      "decile": 9,
+      "average_additional_tax_gbp": 461.7623301266088,
+      "additional_tax_m": 1297.9122081986623,
+      "relative_to_income_pct": 0.5287741478989336
+    },
+    {
+      "decile": 10,
+      "average_additional_tax_gbp": 1734.386455473098,
+      "additional_tax_m": 5089.3940723687965,
+      "relative_to_income_pct": 1.2848745398281995
+    }
+  ],
+  "static_incidence_gains_bands_2026": [
+    {
+      "band": "At or below AEA",
+      "people": 69407040.93955196,
+      "additional_tax_bn": 0.0,
+      "share_additional_tax_pct": 0.0
+    },
+    {
+      "band": "\u00a33,001\u2013\u00a350,000",
+      "people": 535139.9990730286,
+      "additional_tax_bn": 0.22994424408225614,
+      "share_additional_tax_pct": 2.1324952859122277
+    },
+    {
+      "band": "\u00a350,001\u2013\u00a3100,000",
+      "people": 25402.51029908657,
+      "additional_tax_bn": 0.19202698560487472,
+      "share_additional_tax_pct": 1.7808518895730416
+    },
+    {
+      "band": "\u00a3100,001\u2013\u00a3500,000",
+      "people": 23844.687756568193,
+      "additional_tax_bn": 1.0074466741999804,
+      "share_additional_tax_pct": 9.343027011238814
+    },
+    {
+      "band": "\u00a3500,001\u2013\u00a31 million",
+      "people": 7860.865623474121,
+      "additional_tax_bn": 1.135578537676986,
+      "share_additional_tax_pct": 10.531317659393153
+    },
+    {
+      "band": "Over \u00a31 million",
+      "people": 10233.439867019653,
+      "additional_tax_bn": 8.217875886516653,
+      "share_additional_tax_pct": 76.21230815388273
+    }
+  ],
+  "obr_benchmark": {
+    "obr_cgt_2026_27_bn": 19.8,
+    "model_cgt_2026_27_bn": 13.32681111444633,
+    "receipt_level_ratio": 1.4857267676388615,
+    "illustrative_scaled_change_bn": 6.179901330160692,
+    "note": "Level scaling only; modelling concepts differ and this is not an OBR policy costing."
+  }
 }

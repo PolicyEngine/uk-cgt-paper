@@ -2,15 +2,25 @@
 
 The behavioural CGT formula reads an unreformed baseline branch. A first-class
 Policy simulation modifier registers that branch before applying parameter
-updates; passing a plain reform mapping does not do so in policyengine 4.20.0.
+updates; passing a plain reform mapping does not register that branch.
 """
 
 from pathlib import Path
 
 DATASET = "hf://policyengine/policyengine-uk-data/enhanced_frs_2024_25.h5"
 EXTRA_VARIABLES = {
-    "person": ["capital_gains", "capital_gains_tax"],
-    "household": ["gov_tax", "gov_balance"],
+    "person": [
+        "capital_gains",
+        "capital_gains_before_response",
+        "capital_gains_tax",
+    ],
+    "household": [
+        "gov_tax",
+        "gov_balance",
+        "household_net_income",
+        "household_income_decile",
+        "household_wealth_decile",
+    ],
 }
 
 
@@ -23,12 +33,20 @@ def ensure_datasets(years: tuple[int, ...], folder: Path):
     return {dataset.year: dataset for dataset in datasets.values()}
 
 
-def make_policy(reform: dict, name: str):
+def make_policy(reform: dict, name: str, response_basis: str = "mtr"):
     from policyengine.core.policy import Policy
     from policyengine_core.periods import period
 
     def modifier(simulation):
         simulation.branches["baseline"] = simulation.baseline
+        if response_basis == "retention":
+            from .behaviour import retention_change_variable
+
+            simulation.tax_benefit_system.update_variable(
+                retention_change_variable()
+            )
+        elif response_basis != "mtr":
+            raise ValueError(f"unknown response basis: {response_basis}")
         for path, dated_values in reform.items():
             parameter = simulation.tax_benefit_system.parameters.get_child(path)
             for start, value in dated_values.items():
@@ -44,10 +62,9 @@ def run(dataset, policy=None, simulation_id: str | None = None):
     simulation = pe.Simulation(
         **({"id": simulation_id} if simulation_id else {}),
         dataset=dataset,
-        tax_benefit_model_version="2.89.3",
+        tax_benefit_model_version=pe.uk.model,
         policy=policy,
         extra_variables=EXTRA_VARIABLES,
     )
     simulation.ensure()
     return simulation
-

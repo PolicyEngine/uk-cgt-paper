@@ -4,7 +4,8 @@
 The repository records all parameter changes in
 \texttt{uk\_cgt\_paper/reform.py}. The full pipeline downloads one certified
 Enhanced FRS dataset per year through the PolicyEngine interface, registers
-an unreformed branch, runs each elasticity scenario and writes aggregate JSON.
+an unreformed branch, runs each elasticity scenario and writes the sole
+aggregate JSON contract used by the tests, figures and manuscript.
 No access token, licensed microdata or individual record is committed.
 
 The constituency program reads the original-household calibration matrix,
@@ -40,8 +41,23 @@ Retention elasticity & Tax rate & Equivalent local MTR elasticity\\
 \end{tabular}
 \end{table}
 
-\section{Declarations}
-
-The analysis uses licensed household data through an authorised access path;
-only non-disclosive aggregates are distributed. The author declares no
-conflict of interest. All errors and interpretations are the author's.
+\begin{table}[ht]
+\centering
+\caption{Auxiliary local marginal-tax-rate elasticity convention}
+\begin{tabular}{rr}
+\toprule
+MTR elasticity & First-year revenue change (\pounds billion)\\
+\midrule
+0.00 & 10.78\\
+$-0.35$ & 6.01\\
+$-0.70$ & 2.18\\
+$-1.40$ & $-3.35$\\
+\bottomrule
+\end{tabular}
+\begin{minipage}{.9\textwidth}
+\footnotesize\emph{Notes:} These estimates reproduce the local MTR convention
+used in earlier drafts. They are not the principal specification because a
+local elasticity conversion is not exact for the large discrete rate changes
+studied here.
+\end{minipage}
+\end{table}
