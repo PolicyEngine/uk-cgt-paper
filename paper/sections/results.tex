@@ -130,3 +130,26 @@ people with gains up to \pounds50,000 account for 2.1 per cent.
 \caption{Share of the mechanical tax increase by realised-gains band}
 \label{fig:gains-bands}
 \end{figure}
+
+\subsection{Exploratory constituency allocation}
+
+Figure~\ref{fig:cgt-map} allocates the central national yield across the 650
+Westminster constituencies using their calibrated household-income profiles.
+It deliberately excludes the inherited locations of synthetic upper-tail CGT
+donors. The map is an allocation of the national scenario, not an estimate of
+observed local CGT payments; Appendix~\ref{sec:geography} documents the
+construction and regional aggregates.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.72\textwidth]{../results/constituencies/additional_cgt_map.png}
+\caption{Income-profile allocation of national CGT yield, 2026--27}
+\label{fig:cgt-map}
+\begin{minipage}{.9\textwidth}
+\footnotesize\emph{Notes:} 2024 Westminster constituencies. The colour scale
+is capped at the 95th percentile. Values apply isotonic-smoothed national
+static exposure by household-income decile through calibrated local weights,
+then scale to the central national behavioural total. They are not observed
+constituency tax data.
+\end{minipage}
+\end{figure}
